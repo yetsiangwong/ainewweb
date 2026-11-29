@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-11-28T13:45:21+08:00"
+    "lastUpdated": "2026-11-29T12:53:46+08:00"
   },
   "issues": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+        "AI Companies: Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
+        "Models & Products: Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
+        "Industry & Funding: Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+        "AI Companies: Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+          "summary": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs The Decoder",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
+          "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
+          "summary": "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms www.tokenpost.com",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BRHZlcEN4YWVkcS1IRmRKNHA4NDhDVWFPLXJsY0ZDMUpnMzRqS2RmbUN2WDhTWWpLdzFFS25uVzk5dW4wUXF6Tlc5SmZWdHNnVlpRSzdPT1F0RTg?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+          "summary": "Google News: global AI reported this AI-related development within the latest monitoring window.",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times",
+          "summary": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News Hindustan Times",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tVMk4xTTdqanZ2SHVLVUZWTGxZZmFSZDJxWGx4bk5zMjRQVnBrOHEweWZYd3VudzFmQlluM1J5dnp4Xzh1QV85ZU1oemFvWEtWM1N0bmZBek5aTmhveXJmbGpiZGl6ZDNiQi1ZVG1iSFY5MUZQLXJqS3J5Wm90ODNNdVJWRE4xQWZMYUNCbk8wT05yTXJ2OTBsV0hWbk5JTVZVNFZBaFh0T2pyNHphQk15Ni1WT29RNXUtRmZBQWtETUR0SGQta21vVTNGUmNITUFOOURtb2ZYbHpPNGhZVkNuaXRkWXRlcHdGUtIB8gFBVV95cUxQT2RwakxwVFEzUWpwdVdrWlVoYXNvMC1jLTNyRUJHSXFPMDZjLUllT3ZVaDRta0FGdTlFQVNCdnNrX0JfX1p3aWsydEM4cVBfTzlyWnZGQjAzVmh1WHNGVi1TdUtpQ05walBiNWl2NW9VcmhlWUJkNlVhRUZ6cE9uU3JuOUhPYlRva3BwWXp3YkV3RG9sUlYzZWl3dnRyOFVhbGpyaklSWmJVd2dPWnZGN1doTWRyMmw5NkZ5Q2J4c2wzSVlVdW45dE9seHN1M2xtX2xmU04wekRxeC1zUWNnNXprUVpiTWJuUVlhNVJBOGh6QQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training - PPC Land",
+          "summary": "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training PPC Land",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2F4M29XNF9iTFctUHIyUzdfb2tkdDhqU21hdjdYUlhhbF9hMlluY0YzdkJzQVJVYlM3ZVFKZ3JiSDlodDZSeXVYMTdNd1BfV2xKVmNGYTFRTjRTVWdtYXFWVXN4UVlKaXpaeFhiMk9xb3djVERUWnlUS3lNU0dtbzZBT2FkZ0xrcUkzZmJyY3dtWUtra3c?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Japan's JERA Targets Meta and Anthropic With AI Data Centers - Coinpaper",
+          "summary": "Japan's JERA Targets Meta and Anthropic With AI Data Centers Coinpaper",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmc2LV9HeWFEN0h6bW1USk9kdVBrZ3VYWTBVbm00a1I0dy1xMFM2N1VSdHNWeWtBbXdrM1VyUmtZbmdwSGZxcVZvNFVYUmhEVS0tYkpPcnRGOHUzLVpwTW5MenVfR2ZNcDVDS3hqdmpqS3d0eGRMTkZxdTlYM05zZjZCOFZZMS1ueldNMEhFckt6YzIwZ3Voa2tCc0FTLXk3UnlRTQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google DeepMind Aims to Measure AI Reliability - Brief IA",
+          "summary": "Google DeepMind Aims to Measure AI Reliability Brief IA",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1k2QlZYUDVPZ1Q1UlB6NVBsSGc2LVdZcUlkRDNqWE1OcFFxOW9CUE9SWXNBVEMxUkZSc2ZjaFZZOVpkTDduN2JFVzlEWGhkOS14QVFlUWhvNEpkR2pRRmsyYnBUcjNkMjI2WVBrRGdaSmQtYXUxVGhqZmJEWG94ZW45bEotZ2s?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+        "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
+        "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
+        "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+        "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times",
+        "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training - PPC Land",
+        "Japan's JERA Targets Meta and Anthropic With AI Data Centers - Coinpaper",
+        "Google DeepMind Aims to Measure AI Reliability - Brief IA"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
@@ -2404,86 +2484,6 @@
         "Google Tops AI Smarts Ranking as OpenAI Slashes Prices - PYMNTS.com",
         "Google, Amazon and Meta Lined Up $325B as Capex Outran Cash - FourWeekMBA",
         "Meta Took 57% of the Ad Growth at Google, Meta and Amazon - FourWeekMBA"
-      ]
-    },
-    {
-      "date": "2026-10-29",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: The ‘Zuck has entered the building … Meta says its new AI models on par with OpenAI, Anthropic - IOL",
-        "Models & Products: Meta AI Director Rohit Patel Exits After Eight Years to Launch Ndoc, an AI-Native Rival to Microsoft Office and Google Workspace - BigGo Finance",
-        "Models & Products: Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding - MarkTechPost",
-        "Models & Products: Google DeepMind’s Genie 4 world model adds sound and live steering - The Next Web",
-        "Models & Products: Ex-Meta director Rohit Patel has launched Ndoc, an AI-powered workspace that combines document creation, presentations, spreadsheets and data analysis into a single platform. The startup aims to challenge Microsoft Office and Google Workspace with an - Instagram"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "The ‘Zuck has entered the building … Meta says its new AI models on par with OpenAI, Anthropic - IOL",
-          "summary": "The ‘Zuck has entered the building … Meta says its new AI models on par with OpenAI, Anthropic IOL",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObkJ1bGh2OUlkRmZaMW51b3dXN2NRTU1YOVFvY0xqTW5rMVlNZ043N0NEQjZpNHJzSUtJU25iYVF0aW1nUGhLa2dEbFNiXzV1aHNhRU05dHRmc0J2R0VZSVZJUUhUUnMzVzlQZWdmZU9fV191amg0d0NCWE16YjBtUDRCRDZ5OXppUmZxVVZ4UW13clEtQmR6a0EtZ0pnX0gwNlZnQWZlZjV3ZHVBSFNVdWlhZk44ckxKSTRWUU0xQkEzQmw4QTZSQlY5OFd2T29Oa195TnljMDl0aXFsaHBQbFNxN3E3a2Y5?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Meta AI Director Rohit Patel Exits After Eight Years to Launch Ndoc, an AI-Native Rival to Microsoft Office and Google Workspace - BigGo Finance",
-          "summary": "Meta AI Director Rohit Patel Exits After Eight Years to Launch Ndoc, an AI-Native Rival to Microsoft Office and Google Workspace BigGo Finance",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLVElMMjg3dHF4VHY3ZldfYWRaMUo0U3BlVWNxS3pEZ3hxQjliVlgwVmpyeGdMZUFSRkF5YmRhUUEwelktN0NXZXJseC0wdlJzWEtTQ2RlRXlxSW9vNTkzdExwMjZDMEdVTTJHWWdPSEY5SDRZb1E?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding - MarkTechPost",
-          "summary": "Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding MarkTechPost",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY21KQXJSR1VScHZxM0FFQWdRYVRheFY2QkxWUGZaSXd5SVNEaDBfMEFaTGVCbWRjY1lxYUJGRkFGV1lFNUw4SjUzMUxoRkYtckg3QXk1TDRnVTJ3MEpsNVdxVHg4cTlleHBnSkRSYWd3VHFmTThyellEcnRGN0pvT0d3OEdISVoyRDU1Ti1BcmvSAZABQVVfeXFMTWNtSkFyUkdVUnB2cTNBRUFnUWFUYXhWNkJMVlBmWkl3eUlTRGgwXzBBWkxlQm1kY2NZcWFCRkZBRldZRTVMOEo1MzFMaEZGLXJIN0F5NUw0Z1UydzBKbDVXcVR4OHE5ZXhwZ0pEUmFnd1RxZk04cnpZRHJ0RjdKb09HdzhHSElaMkQ1NU4tQXJr?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind’s Genie 4 world model adds sound and live steering - The Next Web",
-          "summary": "Google DeepMind’s Genie 4 world model adds sound and live steering The Next Web",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hbEIxRXQ4U2U5WXZGdUpMX00zMHduclYxNzIxSlVuQTRTeEN0UUJxNXlwYnJURkdhRWIxS2hDUmJTZjZvMDY0aFdybEI1bVhrbF9kb250OVFsSTV0Wm1pdVB1LXltVHFySGtIVEtaWC0?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Ex-Meta director Rohit Patel has launched Ndoc, an AI-powered workspace that combines document creation, presentations, spreadsheets and data analysis into a single platform. The startup aims to challenge Microsoft Office and Google Workspace with an - Instagram",
-          "summary": "Ex-Meta director Rohit Patel has launched Ndoc, an AI-powered workspace that combines document creation, presentations, spreadsheets and data analysis into a single platform.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqYTRCanloZ0VBNGI5SEpDQV9DSVl2UnAyR1ZIX0R2OVN0b0tBTDlYRnRCaHRJaU1KMmJKR3VGeWJac2RqNXUwRFJmal9kY1JlR0E?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "AI Funding Ambitions Face Wall Street Scrutiny: Anthropic IPO, Meta Equity Plan - News and Statistics - IndexBox",
-          "summary": "AI Funding Ambitions Face Wall Street Scrutiny: Anthropic IPO, Meta Equity Plan - News and Statistics IndexBox",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdm00QXNiaXVkWXJaWnNyc2tCbkQ1NTg3S0ZFY0c1X21POTZpdmprSlRYOEF4dzFfR1hVa1BaUXBBMHhYUHFuM1pwRW5nOUkwaTZXUTFuTHVBUGFWcjhfa0tQLTNkOE04MkhhRktmZUoyVG9ta1Rtdkp3Uld5NkN2OXpocVVGemJpcFQ4U0RYLWpRWXlxX1hoVHZIRnFlZEJOeUlQUV9YUDFwU3gz?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Genie 4 World Model Adds Audio - Technology Org",
-          "summary": "Google DeepMind Genie 4 World Model Adds Audio Technology Org",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjhHbHg1a3dPX0V3dmdTSjhjOHdtTngwX2ZpcHNEcktuVmxXakM5aFNNc0NtMEpaZlpUX1REbHJMNEtzMDdOeHBGRlZ2S2Y0bHpBOVR3dVUzajk5ZV9OQXVlTW1ObzQ3R18tbnRKQWpvUGdKbXZWSVl5NTAwQjEtNzV5UTE5dnRNYVRBMTZYWTlNNkhH?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Previews Genie 4 World Model - Dataconomy",
-          "summary": "Google DeepMind Previews Genie 4 World Model Dataconomy",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHhVdnVQR29WZ3NRRFFPZ3NvVDVNNzRNY3lYWFFOYmE2TGFIOW9ObVhhSUdXd1FjMlRTaW9nMjhtSjFPVHRLZFBoeXREUjdFcVFlUkJWRXZMdXY4ZkxQb041V2hhcER0b2ZNT09DZ3pjQU5nYmVULXNVR0pMaGRyQ2NzQTFIdw?oc=5"
-        }
-      ],
-      "discordShort": [
-        "The ‘Zuck has entered the building … Meta says its new AI models on par with OpenAI, Anthropic - IOL",
-        "Meta AI Director Rohit Patel Exits After Eight Years to Launch Ndoc, an AI-Native Rival to Microsoft Office and Google Workspace - BigGo Finance",
-        "Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding - MarkTechPost",
-        "Google DeepMind’s Genie 4 world model adds sound and live steering - The Next Web",
-        "Ex-Meta director Rohit Patel has launched Ndoc, an AI-powered workspace that combines document creation, presentations, spreadsheets and data analysis into a single platform. The startup aims to challenge Microsoft Office and Google Workspace with an - Instagram",
-        "AI Funding Ambitions Face Wall Street Scrutiny: Anthropic IPO, Meta Equity Plan - News and Statistics - IndexBox",
-        "Google DeepMind Genie 4 World Model Adds Audio - Technology Org",
-        "Google DeepMind Previews Genie 4 World Model - Dataconomy"
       ]
     }
   ]
