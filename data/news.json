@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-11-29T12:53:46+08:00"
+    "lastUpdated": "2026-11-30T13:30:16+08:00"
   },
   "issues": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
+        "Models & Products: Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
+        "Models & Products: Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
+        "AI Companies: Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
+        "Industry & Funding: Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
+          "summary": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals Livemint",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWNaOHR3TENCMHprVTBDZWhab3h2WEhpMzBHSEl0QzZaSkhKeHlPeGRUY0hCUE1WYkRZcDhIb0RjVUl4a2JfSjd3SEtYVDhyb1lQejRUcm9TR1hkSDFIbkpxSXk4dU5ZX3RrVmh4MnlWVXNORmFoRzk3T1ZRbTRWWTFuUGc0cU9IZkxJM2Y5YTlaOVd6Slp1cERSRHQ4U0VZd09vbC1BM2Q2U1BlRDZOYkpsbnZMcUt3N2Vkck5LR0M0T1hHakRhUUZqcWg4bTBFVjVxTENzWjUzcVnSAeABQVVfeXFMTU81d0x1ZnZWRW1EaEs2WTBOTTg0NjV5ZFc3YkkxeC1LSHU0TVJfOVptSVhLbEpRRnRkUkFGYUlZR1ZKNUVYWnVjdFhDZno5MjMxV0VfYlhkUnMxR1dKUWFLUkdnczB4VU9HYlY5UFFZcW1DZEF5RE83aV9maEZhZzVIQkxfMUd6bTlXcnNDSUFpamR3SE5MZjVwNkJZN0J1VS01c0xvX0hEQW90TVZxSjhVOVprNDZPeUd6cWpXLWZIcDNCSTNXYldUWmhwMEpLd0ZBNUNnNFdpNVZWUkRYcTc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
+          "summary": "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions Inkorr",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Q9IByAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Qw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
+          "summary": "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement www.tokenpost.com",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TklGblc4LV9aTEE1RDRxbXVhZE8tWExYQ2VsTHZEUm4zRTdvdElSN3phLTZwbFhaaXRISjVyU3RaQ0lvZ1F6MTJveS1qaFdJcmdDSzdhbXU2aVE?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
+          "summary": "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes Traders Union",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlV5NlFEY2luY3JHTEJ0cEV1dWpFRnRFRlVIeTZBLUxwSVFXdTdEaXpubDNTT2g1VEo1NEg2T3ZUOXJlcTZ1ZFJlU1Z0OTRFTUN5X21PMXA1VTNTWVc1Yjd2ckM0MVhtNVdMRUhwMGtGbEZDZ2hWb2F4bk1TZkU0X3FLWEdlSXFYQThWdEtURHQzZDg?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance",
+          "summary": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins Yahoo Finance",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlA3TFNkdjVlSEdwT0xzS29pLUNsR3p2WW5xRlFmbVpGTC0zdTgzN0JOUVhEZlhEQ19tSG44b1FGMENma1lNMm0yaDBBV1U0VUsyZlZ2bE9sMFExQ2VBQ0RCZDREZ1BRazRjVGRxc2JzaHRvS1pCNW9jbldNeGNpb2pIb2V6cFZCNVdBbHBKemFQU2dsaElXUA?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star - BigGo Finance",
+          "summary": "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star BigGo Finance",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oWko4MGJWNTFQaUx1SUtURHBxODFTX0lnTHhZUDZ3ZEJqaUVsTS1vQzVPczFaQXQ1bDh1dTNSd1o2eFFQeXBzZE1qbHRJT0dvSG1sRVNKREh1VUc1VWFZRXJucDlxRy1KdENacU1QbHBKOFVfR2c?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
+          "summary": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much Startup Fortune",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance",
+          "summary": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself BigGo Finance",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
+        "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
+        "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
+        "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
+        "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance",
+        "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star - BigGo Finance",
+        "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
+        "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
@@ -2404,86 +2484,6 @@
         "Google, Anthropic and others to support new AI crawling opt-out standard - SiliconANGLE",
         "Wikimedia Takes on the AI Copyright Debate: What It Wants From OpenAI - Analytics Insight",
         "Google DeepMind’s Alexandre Moufarek on AI and Gaming - AI Magazine"
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Microsoft’s AI Agent Gatekeeper Draws OpenAI, Anthropic and Meta - Microsoft (NASDAQ:MSFT) - Benzinga",
-        "Models & Products: Google DeepMind unveils Genie 4: Why Sundar Pichai calls it ‘our most realistic and interactive world model' - CNBC TV18",
-        "Policy & Regulation: Anthropic sued over Elvis catalog — and the 274-song copyright battle shows the AI industry's 'fair use' excuses are getting old - TechRadar",
-        "AI Companies: Meta Capex Up to $145B vs Google’s Search Defense [2026] - shattered.io",
-        "Policy & Regulation: Anthropic warns AI models could soon copy themselves in small devices - ABC7 Bay Area"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Microsoft’s AI Agent Gatekeeper Draws OpenAI, Anthropic and Meta - Microsoft (NASDAQ:MSFT) - Benzinga",
-          "summary": "Microsoft’s AI Agent Gatekeeper Draws OpenAI, Anthropic and Meta - Microsoft (NASDAQ:MSFT) Benzinga",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0t1WGo1ZEJfVnRkMUUzbzJUdVdJRG5BYVVRdDRBa2xNbFpIand2MGt1Qng1VHBLbGlfMEVxLXhlN2F5dG5FVWpfdFRvVFh2NE0wLThDQVFtV3ZyODJ6Ui00end4TWVTdmdJcFNKYUJWbGlEZ2dVMGdPanotM2lwUU1XamsteTdLbFFObFlrZHRqaTA1a1lVSVM1Vy1SZ3o0eHZOYUxLQVp2RTNZU3hrbGJCYw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind unveils Genie 4: Why Sundar Pichai calls it ‘our most realistic and interactive world model' - CNBC TV18",
-          "summary": "Google DeepMind unveils Genie 4: Why Sundar Pichai calls it ‘our most realistic and interactive world model' CNBC TV18",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHNCLWw0ZHRxUHlOeHR3VnhMaVBJUUxyU1QzMkZRQUR6MVVGOEdJMXVmNkl2QnNBU3lxNV9lWjA5bjVaUmczTG1qQ0xhRjhDRmJacnZLbDJHcVNTRHpqZnIzczlDYzJwZzRBV0doVUNiUHR0S2JOU2Y4S29PTGlIMVduemQyNmg3WkNQSzdQTjZRbkhnTFFMVDR5c2o5RDEtQm13dGtsN1hvaGpzSm9BVnZ5T1U5Q2l0dTREaGRDekRORk5kYzlmdE5xTUUxZUhGR1UyQkc5a1dkcE9mUUNhSU8tT1hQUGNoRmfSAe8BQVVfeXFMTThiWV8zRWZtNE9UVnpxQ21fVzVJb0wyNjktWVd4clA5WHkwRGY4WENjWkx6aDllYVpzeWtFMEsxa0dIV1lPZVVyVzYtTlAwZ2s2RGFNY3Y0NGFxemFWOXFqV0tNTzY5YUtfbFNkU1Q1cFZVYndsYlg3V3prc3JRblZycl9xbTRxMFZ3ZVlzWFN3VDNub3BhMjdmaFVPN0FkdXlwM3R0YkE2NWhpeXRLX2phbDZhMTVJMDJhQnFrdjRTdUxUcFFBR3NxTlhkRHE0NFlQWDB3V1dDM1F3ODRyQjZOWWFVYzRCWkFxV3NNd2c?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Anthropic sued over Elvis catalog — and the 274-song copyright battle shows the AI industry's 'fair use' excuses are getting old - TechRadar",
-          "summary": "Anthropic sued over Elvis catalog — and the 274-song copyright battle shows the AI industry's 'fair use' excuses are getting old TechRadar",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa2Z3VjdTZ0RCOVBWZTJRRkduZU16TUYtaVdfR0lJS2hMbXFnZzdSMHBoZW5sV25CVndXUEtXeTVPMDVDTWhhTTZIajZhUEZOMzJOTWE3WWNlVDI1YlZzYV9BNVFZaU9QbjRUQi1JYXB3ak9QR2Q0dkNBZ0pZTmUyWmVUMnBmd3NYNHJKbi1sT2JYX3l4dG5LTzh0ZWxjc2dyaGUzazhwNXFQbzZuMEFtNFhsUEdBSExsaTdpR1dlVzhWZk1oYV9UbWlXdjBGa0RzTzhrVVdEbnBrMVY5TTZjUVQzckQ0ZnN5Ul94dkNXX3JPd3BQb0c0Q3FWYVZKLTEt?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Meta Capex Up to $145B vs Google’s Search Defense [2026] - shattered.io",
-          "summary": "Meta Capex Up to $145B vs Google’s Search Defense [2026] shattered.io",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1pPM0puamt5b29ELVY0eXRaQ1ZrYjBQUjJhNjVEYzBZY1dLU1hVZ2lHbFFFU2lyZUdyZHVVTC00Z0VDYllXRTU0RHNUdEducFdvV09xbU15TFhvZFBpNXpmOG9Fb29keEpudXFqclVFOG9xRUd5NUxLSHd3Rlp4WkNjSjRjcXlX?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Anthropic warns AI models could soon copy themselves in small devices - ABC7 Bay Area",
-          "summary": "Anthropic warns AI models could soon copy themselves in small devices ABC7 Bay Area",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMingtBVV95cUxQd3hFaGVFT1lnRU9VYm9PUjByV3VxbnpWckpiMXJUQTJ5YTRiTG4wWFpUMndlMGpobURxZE0yZ3R6WTNNemZjWW5KdmNsVGdueXRTVndEbjdna1BzT3Yxemg3MVltOHZuc1ZLUHNheTRnaW5fZW1FeGhfby1PZGZGMTF6eHV3MkhzRVBITGtfREdpek9GUDVmZnlvaHhad1lPcmJXT0ZMVHF6TDUwYVpOd0xZekg4ZGlQWXpOdHdJYWdMdTNnSkFkcjdfTkoxVnVvWG51NXhnaXZXRnZFLTZ3SkF1RlgtdndMWFRPajFKMFVfaXpITWxua3pGTXk4VUxvVzIyS2h2a3dUeEVaeC1kQjN2WE55VGQ1VlBnYUEtdlpIRVB6TGd1bkhDbkc1Q0RfMmdfNkJ1dTVFUWlCdEs0ZTZST2ZuUU1ZSlV0bjFxTlFDZnBQWjBRVDlKcmdLeHY1MjRIdmNPeDlwdHhQR1pxMU0zSTlpRG9DUWVHMjh1dGV1SFhuYUl0T0xpZHZDdEhNT01ic0RKcHlSelZzMVZzMHJWTlB6VWwxZWR6VE9ib0lHSkE1QllMOHZPUHFXclpoQS01UlVaanpoZmxGd0RtZmZkYTBmLWZKTnV0ZkRxRkhhNFZ2dG5tc1VwTnAxeFZ1azFsN2FOcC1XeVJJU2tOcUlLWmEwWmhBcTVReVlrUTJWMWxGSWFlMWs0end1UFloZkVCNlBRamZ2cW83UFBQMVcwbC10dWZRTkc2a2s5M1FfMHlRdWJ3dHJpWUxsNDZoWjRpdG5lT3F1dG5nOVlvZmduSzJnYkNsR3I3aDlxc01paVJYOUdjYjN0d2lWcWZnaWk2amlvbzdtOURCeFMyMmUwZ1F2UXltcFA2ZkZyc3FhRU43cUtZaUw4T2xUUktFdHM5REVQbWQ1a1N3REhBYWd6ZUZBdEtZdEtuaUpsTk5Ya0ZXOGJfUjdkTnkwODY5YXpNaHdTczFWME81M1hYcDFfZ1pZVkJrMVlhUE90ckJxdXRpem9VWFpQNnE2V0o3SHE2VzhsSm1VRFNkNWdvSnhIemxvNTdRUFA3WThrZlcyNUpZVnQ4RGxCYmYzMlNFMGdzNkRCdVVOUVBiV0gyQ1U3UVhNODdXZjBQM2FteEJqbDA0dUk1aHlBRWl4MU10MGMxdkNBbUVGZEtBRkJVTUN6T2hUaEg1Qnh2M08tcGJHNGFUVnBhUUc2MlAxSU5BdUVwWmNFbXRHa1BsUFoxdVVUUk1nRWZ1TkZnQUxUa2VacWhranhHcWE0Q2t4b2kyYndLVGhqTTJmamJuWDRJSF9mV0xQWktiSTJ4RmFTTmRYZjJsODQzd1BXMm14NjdUbWpsX05GQWZESmgxRnptalIzMXlURFV6U2F6aFBBcFd2Y2c5eHFOaWVfa0dGbzNTTkdIdVozSVdPZjdkc1VMb1ZYMm05RW5EV3BSLXViWmZXVmRNNHR3TlhMVGVYWlVaQjRoT0JMUWpHUnlvdlVJMS05VUMybS14N3dsQVNfd3l5NWhLWS1yZ3dkb1pGeWk0blg3bHdiTU51TkRMUk1Pb2ZrVlVRZ3VyYV9qVnpUaFFqOE5Lc1VCRm91WTRwLUQzTDlIZUVIX0M0REZiUTRxQkkwTUY3WnBlV1o2Rms2cDFoT0w0N2s4S3p6dDN3R2Q2dWVVdzlWNEp2X1YwWkE5YUdWQ3JjTU5nVE5JZllKYmxMUUVJS0FMeTc4RENGbGJWWnppeGprUGZDclRKbUh3a0txem13QlNQTGpNNHlmTjJTTXdINlNVR1NoQ1k1Y0hUSm50SU1JMHBwNHd4MGFtdV84c3hnMWRodkJ3UzdPV01vZUoyZHVjTWZsZ3FsSHo4dmkwMEVoR3duc1lUaTZ5SU1LX3ZKMXNORTR6cG93?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google Tops AI Smarts Ranking as OpenAI Slashes Prices - PYMNTS.com",
-          "summary": "Google Tops AI Smarts Ranking as OpenAI Slashes Prices PYMNTS.com",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjFkLTNGNTRuazhTTFlkZUNnVEhKc0x6UVNWXzVXNUJHN05fODNIU2E0OTdaQnhJZmVEYWliNHd4NHg5MnBWVHJHVFBNd1gtM09kOVUycFpsTm83ckcybkJsellhSFZBdzRMZFUtUXJId2lhS1k5M1l1Y2V6S00tNXU0OEtKRFJUTVRuaTNxUEdsWk1Qa3ROMS1GdkZleTN3cWU0VzFNY3N0OGNQSzZiam1B?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google, Amazon and Meta Lined Up $325B as Capex Outran Cash - FourWeekMBA",
-          "summary": "Google, Amazon and Meta Lined Up $325B as Capex Outran Cash FourWeekMBA",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ19ZZGxtdGJGRUVoSmMxWEF6VVBXM0lKcGxhVWQzLXdkVWctQWEyMHByVFA3QlhUXzVEYy00aWhabTZRMW5PYXUtOVVHWDNHVUp2N3NKaXlqTDdpT1BoOTBqbjBFTnloZ1UzT1V1R1ZiYTVvdGw3VS0zcmhLcDVuX2pNcEJ6d2tZQ1NwYzh3?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Meta Took 57% of the Ad Growth at Google, Meta and Amazon - FourWeekMBA",
-          "summary": "Meta Took 57% of the Ad Growth at Google, Meta and Amazon FourWeekMBA",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlE2OExGMC1tN2ltVU9HaHE2SE52MXdUSkliY2RiR2lTUDJLU0pMQ3kwZW1QdHJjN0ROckFhM0NrU1hqTmxOMVBIdFFSSlhQQXFLMUE4QzgxZDhmMkw2eU1MVFJZbVd1ZkludmwzOVdLVU9lWXJPNi1veUFjTWthTjRKSjBsUkRTb3VR?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Microsoft’s AI Agent Gatekeeper Draws OpenAI, Anthropic and Meta - Microsoft (NASDAQ:MSFT) - Benzinga",
-        "Google DeepMind unveils Genie 4: Why Sundar Pichai calls it ‘our most realistic and interactive world model' - CNBC TV18",
-        "Anthropic sued over Elvis catalog — and the 274-song copyright battle shows the AI industry's 'fair use' excuses are getting old - TechRadar",
-        "Meta Capex Up to $145B vs Google’s Search Defense [2026] - shattered.io",
-        "Anthropic warns AI models could soon copy themselves in small devices - ABC7 Bay Area",
-        "Google Tops AI Smarts Ranking as OpenAI Slashes Prices - PYMNTS.com",
-        "Google, Amazon and Meta Lined Up $325B as Capex Outran Cash - FourWeekMBA",
-        "Meta Took 57% of the Ad Growth at Google, Meta and Amazon - FourWeekMBA"
       ]
     }
   ]
