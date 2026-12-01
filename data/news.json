@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-11-30T13:30:16+08:00"
+    "lastUpdated": "2026-12-01T21:26:25+08:00"
   },
   "issues": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Nvidia strengthens national security safeguards, as Anthropic delays next-generation AI models - KWXX - Hawaii",
+        "Policy & Regulation: Anthropic pauses frontier model releases, seeks AI regulation - Computerworld",
+        "Models & Products: OpenAI and Anthropic employees reportedly fear some unreleased models are too risky to ship - Digg",
+        "Models & Products: Anthropic pushes next AI model to January, moves 100 staff to safety work - Business Standard",
+        "Industry & Funding: Anthropic CEO Dario Amodei wants speed limit on process that Google DeepMind chief praised for leap in AI - The Times of India"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Nvidia strengthens national security safeguards, as Anthropic delays next-generation AI models - KWXX - Hawaii",
+          "summary": "Nvidia strengthens national security safeguards, as Anthropic delays next-generation AI models KWXX - Hawaii",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0ZlWmgxS3NWZFFXblJPUEV2NHlReFprLXhMUG82dHptZUxrb3h6a2VlaUgyOC13bFJuMVhiZ0xuemJrWk1WSWU1b3NZTXJuenNHSFV2UENzem9Ma2VkTUJlMEpwTUdHbGRyODV0Ti1jWkllZkdpQnQyNkxOYzZQWnNPRGJNcXRHdmx6RXNzU0xENlNqZzF1aEZzRWIxNVJJZ2NHU2lxYTV4ZGJUYUptb0dEVkdGRXdJM05mb1JoaEE4WHc3?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Anthropic pauses frontier model releases, seeks AI regulation - Computerworld",
+          "summary": "Anthropic pauses frontier model releases, seeks AI regulation Computerworld",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI and Anthropic employees reportedly fear some unreleased models are too risky to ship - Digg",
+          "summary": "OpenAI and Anthropic employees reportedly fear some unreleased models are too risky to ship Digg",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE94emtBWmhCWXBXaWJxcXloNE10V0lkSVNTN3VMSVE4eFFPV1M2emRxdXF1SmJDR1AyR2tBSmNwbzlmQQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Anthropic pushes next AI model to January, moves 100 staff to safety work - Business Standard",
+          "summary": "Anthropic pushes next AI model to January, moves 100 staff to safety work Business Standard",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZTdWZWZJanhCSzVPZEppYWk1QURqMXhoNS1GNkpFcEp0VTlnN1hJc0w3R08way00RnBzVTZUajNUclpYQ1l5Y3Vrb2tSU2d1Y0cwM29NQk1nUk43SUtCV0FLbklhZEw2LXBhSjk1dUdXamdXdlo2OWd6VkNoc3FBSzZ6ZklBOWlVa0dWY2h5QTFGZmdPaFNpX2dBcERJOXVXU1pmbC1WZ25kOFBvOWdvemhzdlhiNXB6NWNoblo2dVg3cDctYWhySkxHMF9xdVpOTWtPa1lxM0hkMGlJUWxyaXpPZzJldW0waXdfemM5N3d5XzTSAfgBQVVfeXFMUElWSU5iSWg0eHpweEpNWWxVYzBfWC1Sb01FR0tINlJnZUNOenZteVhoM2k5Ni1UY19LeWw4dXRuUVdvY2lfc3N2ZVQ0RFE5cTl1VlhrQVcyVUxhU0R2R1pLc3ozeGRhSV9hV3p4ZlNRNGFRR1ZhMGtadk54Q3BHWnJkZDV1eWpzam1zdWZsYW9xY1BHTGdDZ2pyM1VJM05ZRjE1NkNlcTRiY2NCVFpTaGZGcGtYdTcxQ0FkZjAzWU1mMlVqbjFTdFFkeTlITmptb3lRVFE0d1E1M21Hd01UZTk5akdYY3VsSzVSRF93YjR3el9IWVNUbEU?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic CEO Dario Amodei wants speed limit on process that Google DeepMind chief praised for leap in AI - The Times of India",
+          "summary": "Anthropic CEO Dario Amodei wants speed limit on process that Google DeepMind chief praised for leap in AI The Times of India",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMFdhN3V4d25XekVtSHRkZllKN2tJdFRkdWVJQUItQ0hSY3NkcVNOSlJmbnZ6NHZ3UTR2T1BucG5FM1Z5ZEtsUXhSdkVUakJjOHF4eEpGY1p2R2dQQnJpQ0EySDJMVHd5UDcybWFmalItWmxYQ1FYWDYtSDFTRTVGb3N6aGNNN2QzZ25HMnhKLVZreVhlTUZteS0yWWxvbUNKZ2ZoT0hib1pGUmlubUlkMEFpRkZ1alQ2a0U4am40S2hSRkFoRDV6RklfRUh5ei1CczYyMWRUSzlCUWJfdVp3dlJzclE3NW1HeTRUMXdiX3hPcm8zX1B3QWduaUctUVotZVNYSm82cmx0OVJTRVZDRUdIV2pCUkxfNnVuMVlhdWN6aEJZODVkMdIBrgJBVV95cUxQdTM0ZktVTWxMcktycE9GVWJkT1hsTlpwdnlCdVhVM2wwdlBZckNxaTJDY3VqWm4weHhLX0RiTmEwM0JGbldiSy1OVXZfdlBfalV2Z1NoQUJVblBycmxZRDF3cEo4ZnNpdnBCbE1DcW1WN3k1Z3RSVGYzTDVQNlAteFdySjJzVUdFbjdLUllxQUlhZnl6VTFUYnFlNUFBRG5XUzItVHVDU09GZ2JndDdBMzllZnkxWklNX2NMTDZRRDV4bG0yZXFnU2d2TEo2a01uWFo2OVZiSElpRmlmeVhRTmg3bUdPaHYwVGhOcGZia19HOE56MDNnRmF3MzM0bE1zNW9wcVJhNjRMckZaTHJDZE05Q2QwTFJVdEExbzBSck9WWlhfdmdFYmVpNWNnZw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks - BigGo Finance",
+          "summary": "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks BigGo Finance",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQlpyZmVHSmxxSG03bzNLOXJlTktMNFJqTkE3aW5tS0M4ZUlpekptN1oxMGVRYjVkX2JDSjg3czFmLWNpekFJMG9yRFZqUVdjcUhPVTFWZThoQnlFWEtRNDBiaE9OclRFV1RmOTAzQWFsQnVOakE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Anthropic delays the training of its latest AI model over safety concerns - PBS",
+          "summary": "Anthropic delays the training of its latest AI model over safety concerns PBS",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXN5emFLRnlZTFQ5RDlRbjlvdTUxaS1QcHlsMFNzRjcyQXpEbFJiZHNTcFUyVkRRMW05OU9ZMjM5ekQxb2o1eTdBcWIybjlXZTUyeDJ3MDU5R2xKR3RNcjNRaEY1VTl1c0dPOU9MaktYNzZ2d1c5YmU0bDVHYnQ4V1FMQXBWSnd6Z0V3SjVGakdxamtUWl9VdV9jSzN4d21hd3lRVlpYNE1Ca1FpY1E?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling - TradingView",
+          "summary": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling TradingView",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMzlyT3Y2Mk5oUXRzOEpSYzlUUEhFQWZKV2t5bEZfQkotNzdvOUsxd055WWVzbXNjZk5pRlEzSk1DeXplb2NBZ3E3TzVublRXTWl5ejBPNFgwV3RVdGZpVkFFdV90SU0zUU80VkEwTFFoODV5ZUF4djg0eHFWaF9sZ0NPVnE1SU5GWUhOS3d2ZEVUSkM0N0hBdHFwYmh0YV8zbHgyTW5xeGx2NDdxVW1WbDlJOVZJRFdfLUMtRnFqdw?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Nvidia strengthens national security safeguards, as Anthropic delays next-generation AI models - KWXX - Hawaii",
+        "Anthropic pauses frontier model releases, seeks AI regulation - Computerworld",
+        "OpenAI and Anthropic employees reportedly fear some unreleased models are too risky to ship - Digg",
+        "Anthropic pushes next AI model to January, moves 100 staff to safety work - Business Standard",
+        "Anthropic CEO Dario Amodei wants speed limit on process that Google DeepMind chief praised for leap in AI - The Times of India",
+        "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks - BigGo Finance",
+        "Anthropic delays the training of its latest AI model over safety concerns - PBS",
+        "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling - TradingView"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
@@ -2404,86 +2484,6 @@
         "Agentic process evidence",
         "What Can Firms Do in the Face of Model Distillation?",
         "LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute"
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Microsoft Has a Tool That 'Governs and Contains Agents,' Says Satya Nadella — Meta's Muse, OpenAI, Anthropic Are Lining Up - Yahoo Finance",
-        "Policy & Regulation: Amicus Brief: OpenAI and Microsoft Cannot Use Copyright Infringement as a Competitive Advantage - Open Markets Institute",
-        "Industry & Funding: INSEAD establishes Thrive Lab with US$3 million funding from Google.org and Google DeepMind - The Malaysian Reserve",
-        "Industry & Funding: Nvidia, Meta, Anthropic, and SpaceX’s Massive AI Investments and Financing Deals - Tekedia",
-        "Policy & Regulation: Meta, OpenAI Agents’ Cuddly Appearance Sparks Child Safety Fears - Bloomberg Law News"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Microsoft Has a Tool That 'Governs and Contains Agents,' Says Satya Nadella — Meta's Muse, OpenAI, Anthropic Are Lining Up - Yahoo Finance",
-          "summary": "Microsoft Has a Tool That 'Governs and Contains Agents,' Says Satya Nadella — Meta's Muse, OpenAI, Anthropic Are Lining Up Yahoo Finance",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlBQZlcyNy1DYjl2MlpFa01vb2xKWkFmcWQ1cDFUb3FUdndBNFRlRVFvcV9oakc3S3MxT09jbG4yYlZUYlJWWXJYQTluVW5KRVg2RmlKS19rMlhKc0xnWlR3NzIyaU1MOW9YVFZ4YnU0QXlnNTVFWm9tTWxqRmhNZ3JjbGh4NGtHOWU1cWZZdkxNNXl5ZF9TZWktSGJoNllJb3VYZQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Amicus Brief: OpenAI and Microsoft Cannot Use Copyright Infringement as a Competitive Advantage - Open Markets Institute",
-          "summary": "Amicus Brief: OpenAI and Microsoft Cannot Use Copyright Infringement as a Competitive Advantage Open Markets Institute",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dETFVUWHFzeFpKUTFYWDFISmRuN19fTk9SUXNjMHZFYTRjOVBkV2hXR3FhSEZxZ3JkUHlJVkd2a05jdlhRODU5UE9LTmY2Rmk5Sm10WEp6SVpnX0w3SW5aaDE0VE1WRGNDQlVQM184Y0xDOHEzSEpST3h0dm9BRW95dlNYeGMxT3g0LXFjX1E0VVdDNnRQXzNxUEJxaUptM2NLeXFWV0c4OTE4SmU5MHBZaDNqY1U1RGhEcHBsWnBDRk5RbWF3QTFLWQ?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "INSEAD establishes Thrive Lab with US$3 million funding from Google.org and Google DeepMind - The Malaysian Reserve",
-          "summary": "INSEAD establishes Thrive Lab with US$3 million funding from Google.org and Google DeepMind The Malaysian Reserve",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWEQyOW9TOS1YMmZ2eHB5cXZiNDhhV08xQ1dvdjVrTWc1eWtSdmJuWG5DR3ZWU0cwOWxtWFZIUWh3ZDU0MG12em1VTGZMWU0zZ0xhY3QwV3EtOWQxTDBTNW1kWkllamNxWnNZU3lJX0xVQWR3dTFad3RKeWIyLTFfVTVNMEdzNS15eE54TDNTcmhSbFRPZkEtY3JqRnY0a3hzYVZ4d0pVT2JZZ2E2QWMxbnotZFVJLWxybU5QcGJNT0lmMV85VnVmbVpCMk1UdHM?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Nvidia, Meta, Anthropic, and SpaceX’s Massive AI Investments and Financing Deals - Tekedia",
-          "summary": "Nvidia, Meta, Anthropic, and SpaceX’s Massive AI Investments and Financing Deals Tekedia",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckVmUUZ4YXU0bUhHSjcyWno0VXg0T1Vudk1MYTljbXBVa3paS2hBWi1NMjVpdnNGOUtFYUJWbUNrOTJoMkhlZTlGSnJ3SjQzaW82ZVlySTVIQkk3Y1cyNU9QNG0yMFBvQ3JDT3pORi1DRVpxSVYwTnc4Ujc1UW1sVzJtN0NQeE5veU9SWDBYZGdicUxraU5Fd1BwcWZ6Z3NaQXlR?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Meta, OpenAI Agents’ Cuddly Appearance Sparks Child Safety Fears - Bloomberg Law News",
-          "summary": "Meta, OpenAI Agents’ Cuddly Appearance Sparks Child Safety Fears Bloomberg Law News",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaldCWU1ZcEYxcWxCMWNUVTA5ei00bWF2UV9WUjlpWDRyUEM4QlNleld6S1VlWnZyb0xPRU1PMXhxNzNuYlhxSnVhU0JGU2phRUVqQ0xIeHpUdksyTGNmX09rRXoyal9IdGM4anNjY2Y0dXVxYWh4cVdTajQzOXJEOHpGcWdHWlotcE9qd1E0LVNuY3VjUkg4dzU2MFg1SXpza1kyYXhn?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google, Anthropic and others to support new AI crawling opt-out standard - SiliconANGLE",
-          "summary": "Google, Anthropic and others to support new AI crawling opt-out standard SiliconANGLE",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTU1QMktQeEhFWklOeXpIQVhHVWxCbGY3WEpSLUJpR2s3RG0zTFIzckVCa0JncDdhdHRRaUxiLWh4Qkk3V25fczRwODliV3FpNkt5QU1TVzFjak10aW96Z2ZZMFlQWmw0SzlQdGNNejB1SGFyU0FzUjdEbHA0bHNHX3NON2h5VE5rRVpOTVJ0QmFwTmZHYWN5N0d2eXZUNGc5dGh2SVQweUhVWjhS?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Wikimedia Takes on the AI Copyright Debate: What It Wants From OpenAI - Analytics Insight",
-          "summary": "Wikimedia Takes on the AI Copyright Debate: What It Wants From OpenAI Analytics Insight",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDBCT2I5TDU2aVFBNVRwZTY4c2JEclhiUWNWVlhhRHM0SmRtV0F4U0RsWjU1QVRLYkhXeTQ5OTRUX3plUUxYeHVRSW81eDR0VVpfMjhnSmpCUVJiQ2ZNNTlxVVBlWVNTX3h2dTNVMnZ5YnFFbF9Vb2lRUXFLQ3l1RDFXSXN6dHE5Rld2SkkxeFN1b0hkc2NPS1pFS1B0alR4ZEQzMU9kZ1FhY01lNjJFNWhWTUVlYU3SAbcBQVVfeXFMTnAwQk9iOUw1NmlRQTVUcGU2OHNiRHJYYlFjVlZYYURzNEpkbVdBeFNEbFo1NUFUS2JIV3k0OTk0VF96ZVFMWHh1UUlvNXg0dFVaXzI4Z0pqQlFSYkNmTTU5cVVQZVlTU194dnUzVTJ2eWJxRWxfVW9pUVFxS0N5dUQxV0lzenRxOUZXdkpJMXhTdW9IZHNjT0taRUtQdGpUeGREMzFPZGdRYWNNZTYyRTVoVk1FZWFN?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google DeepMind’s Alexandre Moufarek on AI and Gaming - AI Magazine",
-          "summary": "Google DeepMind’s Alexandre Moufarek on AI and Gaming AI Magazine",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVnNiZDlXU3c2WGNSRDlzQXhuWmFSZFRMeld1Q3BiQU81bGtxWWE0MVNPTVEtcmFZYm5VR3dGWXhtRFVPbm8wSl9JcXhFNmdLaXY5R0VaNlc1R1BUMFVjaVZJRy1lODNmWXltbElpVElnNnNSaGZDeG03OTdfZ0pQNWhlT1I1UQ?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Microsoft Has a Tool That 'Governs and Contains Agents,' Says Satya Nadella — Meta's Muse, OpenAI, Anthropic Are Lining Up - Yahoo Finance",
-        "Amicus Brief: OpenAI and Microsoft Cannot Use Copyright Infringement as a Competitive Advantage - Open Markets Institute",
-        "INSEAD establishes Thrive Lab with US$3 million funding from Google.org and Google DeepMind - The Malaysian Reserve",
-        "Nvidia, Meta, Anthropic, and SpaceX’s Massive AI Investments and Financing Deals - Tekedia",
-        "Meta, OpenAI Agents’ Cuddly Appearance Sparks Child Safety Fears - Bloomberg Law News",
-        "Google, Anthropic and others to support new AI crawling opt-out standard - SiliconANGLE",
-        "Wikimedia Takes on the AI Copyright Debate: What It Wants From OpenAI - Analytics Insight",
-        "Google DeepMind’s Alexandre Moufarek on AI and Gaming - AI Magazine"
       ]
     }
   ]
