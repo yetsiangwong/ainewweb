@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-01T21:26:25+08:00"
+    "lastUpdated": "2026-12-03T03:30:53+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery - RTTNews",
+        "AI Companies: OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers - The Decoder",
+        "Models & Products: Google DeepMind's New AI Model Helps Make Resistant Cancer Cells More Vulnerable To Immunotherapy; How It Works - NDTV Profit",
+        "Models & Products: CellGemma: Google DeepMind’s New AI Model Identifies Drugs That Help CAR T-Cells Fight Resistant Cancer - Health and Me",
+        "Models & Products: Amazon launches Ergo, an AI model claimed to best OpenAI and Anthropic: Know all about it - The Economic Times"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery - RTTNews",
+          "summary": "Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery RTTNews",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYW0wdkNuQnZQOGlsNTJZZ3FLZzBCWHJfN185NU4zYVYzWHNYRm1qTkJtWjlaZGhRbUdXY1kxT1VseUdVTFlkeGhYdXh4YmRWemhibGtzemFqdE1NVXR5U1BxWlNZMy0tNHV2bnFtRXFNY1VrbmV6cVJUV1FmY3BFQk9XdmlvQ1d0dlRsenFIRXp1Y2ZXSlJrMmR6RUZwYUE0YTkxX1VOS241ZkFQWm9BXzQwWFduS0pnTl9zY3gtQQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers - The Decoder",
+          "summary": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers The Decoder",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakM4eHNLWkY0akxMaGFNcjdscnltTFlidF9lQlhOY1JGSk15N3lBcnY5RHFMNGFJSFFOa2pVajBlQjR5bHdmbkU3dTVFdkZ0NGVLN21UZUQ3Vm9lLV9fMkpucktKeVF5ZHZfcmR1RC1BNE1JQ0RvXzl0dGtqdEphZm1BQ1BxLTVlRGpWQjJmTDBwWlY0dUcyVm1tR3BKX0R1X3duWTZhVlRfalNQRnA1ckRRX2hTUndteXM3OXVCc0FpamFuVXdGRmxXOA?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind's New AI Model Helps Make Resistant Cancer Cells More Vulnerable To Immunotherapy; How It Works - NDTV Profit",
+          "summary": "Google DeepMind's New AI Model Helps Make Resistant Cancer Cells More Vulnerable To Immunotherapy; How It Works NDTV Profit",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTG1tbml3RFJXQl9vUEdyRUx1ZDZEb1hFMHRrUjhNX1p3WV9CTUFLSy1KVFRLa3dNX2lxRFdaeWFIOEY3aVM5bFpzWGhQcmZQbXcyUVVVOGQyTUNockw3TkpVMWdjM2l1ek40MEpaSnVTUlBYVjV3dFNzZXpPeWgzeFVoVWpWbkctNEl0aHduMmVqejI2eVRFNC1XRzk1UHlGNlJlWTJUTzZaM2p6bTRJY2RhUHk4bVR0VzJGaU5xZy1fU1hUMmx1WTZnTjc0RmxBQW5naTRrdmxPYnBieVp3aGVnQVQ0Q3pCdDNVMmgtY0JEVm9fclhPS053?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "CellGemma: Google DeepMind’s New AI Model Identifies Drugs That Help CAR T-Cells Fight Resistant Cancer - Health and Me",
+          "summary": "CellGemma: Google DeepMind’s New AI Model Identifies Drugs That Help CAR T-Cells Fight Resistant Cancer Health and Me",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVWhMWTRmdnJZRlVBZzRNLWhQUENQTXp5ZDJTd09vMGpSWHgyQXBWWUk2RUhQR1JCZ19UZEFnOWlGTW4wTzNtanZEeGQwd0dVMjBFRXJ3MkVRNkZNOUZhZHk5NTVxWFVMUkRkZXkwbjJvVS16dEZwdDlHNUxFelNDd1BrQ2ZKdzgtdktWU0I2clhNR0d1eGYwMWtHVkdqWHJJMDAxblFKbTMxUG1DYjZRZXZZQUhGazRHTkVLdEVWRnlxM3RGbTFCak8xMjdWN25RYWFIOXpJZkhEaG5LUHBKeEpoY1lIY28wZEtaRFZjVUM?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Amazon launches Ergo, an AI model claimed to best OpenAI and Anthropic: Know all about it - The Economic Times",
+          "summary": "Amazon launches Ergo, an AI model claimed to best OpenAI and Anthropic: Know all about it The Economic Times",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOFFkaldMQWM1QTM3djBKdDR5VGxvYzA0QkE2MjVDNFgtbERYaGgyb09SUFpNbEg0dFUyWXQyS3h1dURyZ0ZGRGlFRlozcnRPS016SHc5NUxibWlCTFRxWktGUzQydXdhUzM3S0YzOTJOU2RiTlpzX0NibjBmMW5FQ3F0VkpmU0I3MTdkSC1OdnpqbVIwazRNT19uR1lBT2lKeWE4TFg1QVpnWU1nQ0YzcDBmT0t0aTlVMlJZMHZBNW9xMFZadHFWS3BGS2M2Y0ZVQjhKMnB1YUE2TGVMdWFzVDFMdGxYLUNPSy1XWm91bnZiNks1VWNLUGM3eVVQR1XSAYQCQVVfeXFMUE0yQU42Wl9XX3RrLTZ6MlpZS1U5bkk2cDgwa1I5UVZLM29JVkNjckpuLTIyejBxN2ZoV1ZWcWJ0cW0tUFpIZG5mZnZDNGlITVpVem02aDExVmtsTFpzbEg2QkVOY3FRM1R0b0V4UGcwSU9sY3JCMGhkSVE2OW9Cb3p0Z0pVMnhWRjMzd3VsRzR3Qjd5YXVTeWNTenkxZHp5WjdKN1R0OS04Rm4wdFdERHZDWDhOc0ZIY0d5N1J0ZWNVNGVBWUVQckloMzg3c0FKOVVXZXhOdWlRYXYxRVRFbDlnUjlXT3Z0NEMzc2RucVp4UVRzYmpsSm1mYWRpRTBkTGhtNTI?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response - MarkTechPost",
+          "summary": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response MarkTechPost",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind has released 'CellGemma,' an open-weight AI model that predicts cellular responses to candidate treatments, and has successfully eliminated thyroid cancer cells. - GIGAZINE",
+          "summary": "Google DeepMind has released 'CellGemma,' an open-weight AI model that predicts cellular responses to candidate treatments, and has successfully eliminated thyroid cancer cells.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kcXQ3V3BURlY1eTZkWWxhQWZLM05JU2Nka1dUc3BfRzM4WFRMRlF6Tm1tay1jZ0VKQTJYdm0wTWFsay1BNEk5eTNLT1RSOHZtczMyaXNXbWxvUGJDWkF6VjY5eldiMy11bjEtelZsaTdaanJSMFg0?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies - Analytics India Magazine",
+          "summary": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies Analytics India Magazine",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalF0R1ZxLVdsZndBMG5MQmJKTWVQMDN6UkZIMVgzYS1PXzZpRHhWTm9ub1R1UFVaUWNqZTh4LWI2Ui1DQm9YSE9EOEEybVF4cHlINVR2ZWIxS0V6WlAwdnBuckVvX2NLYWJJMmxfalJMRmpQaHRWV1dxTk5NeXhSQ3NIZG9DcTNwdFRxYWd3OTFrRV9WTE1Cb0Z3YVRPTGo3NDlwUzhaV1VOdE5zSm52NmVB?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery - RTTNews",
+        "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers - The Decoder",
+        "Google DeepMind's New AI Model Helps Make Resistant Cancer Cells More Vulnerable To Immunotherapy; How It Works - NDTV Profit",
+        "CellGemma: Google DeepMind’s New AI Model Identifies Drugs That Help CAR T-Cells Fight Resistant Cancer - Health and Me",
+        "Amazon launches Ergo, an AI model claimed to best OpenAI and Anthropic: Know all about it - The Economic Times",
+        "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response - MarkTechPost",
+        "Google DeepMind has released 'CellGemma,' an open-weight AI model that predicts cellular responses to candidate treatments, and has successfully eliminated thyroid cancer cells. - GIGAZINE",
+        "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies - Analytics India Magazine"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: Nvidia strengthens national security safeguards, as Anthropic delays next-generation AI models - KWXX - Hawaii",
@@ -2404,86 +2484,6 @@
         "The advertising businesses of the two tech giants have reached a 'turning point'! AI boosts Meta (META.US) but acts as a constraint on Google's (GOOGL.US) search business. - Moomoo",
         "Microsoft AI Chief Mustafa Suleyman: Models Have No Consciousness, and We Shouldn't Build It Into Them - BigGo Finance",
         "OpenAI Cuts Funding Target by $10 Billion as Investor Jitters Shake AI Markets - PYMNTS.com"
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Policy & Regulation: Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
-        "AI Companies: Anthropic's Frenemies Meta and Google Are Showing Cracks In the AI Trade. What That Tells Us About the Anthropic IPO. - Barchart.com",
-        "Industry & Funding: Meta’s $97.5 billion AI funding plan, OpenAI’s scientific claims: This week’s tech highlights - L'Orient Today",
-        "Industry & Funding: Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-        "Policy & Regulation: Value Probes: Learned Value Functions for Beam-Search Red Teaming"
-      ],
-      "stories": [
-        {
-          "category": "Policy & Regulation",
-          "title": "Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
-          "summary": "arXiv:2610.26551v2 Announce Type: replace Abstract: One of the central concerns for the safety of advanced AI is scheming: when a model strategically complies under oversight but pursues its own goals when unobserved.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.26551"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Anthropic's Frenemies Meta and Google Are Showing Cracks In the AI Trade. What That Tells Us About the Anthropic IPO. - Barchart.com",
-          "summary": "Anthropic's Frenemies Meta and Google Are Showing Cracks In the AI Trade.",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkpBamk3Ni1QRk0xSkZoNWhuMElEeWhNYXVyamhOMEhuc0RBeEZKQkpkODQwZmo5ZE93ODNFZ3ZSY1ZZbjFuUjdVMm94Q3R6aE9zblQ5eU84LXViVEtOYjlsNmtFRkd3dkhEZ3lIQVM1OXdkTzVSYm5KLVg2NnNIeV9rdmZxZl9QQ2lveFEzV1JfVGlmdldhZ2ZCbXVmZmtuVF9seXZuNFlzVXZCRF9OeEJkVWJ3MFE2a0dnYmtpZ1FJekhnNnMxUkpCU21KQmZDOUhsUU9WSUhLa2ExZjR3TTJCOUlnVjZYanp2UVJXVkI?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Meta’s $97.5 billion AI funding plan, OpenAI’s scientific claims: This week’s tech highlights - L'Orient Today",
-          "summary": "Meta’s $97.5 billion AI funding plan, OpenAI’s scientific claims: This week’s tech highlights L'Orient Today",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEpJX2h1ZzIxV2NuY2ZwdFlGOUdrN2IxNlRrT2pFcXJueDhWa0M2TWxVSV91V0ZxYzdHR1pYYVRUNmh6eThyVzVfSGVtVjR2UDFaMTRKSnczUkZoTjlIdnhmM2xSbVBFS1dmRzN3cndRd0pJSGladTVxVk82RC1UM0NzSzE3clZHaXZaRHFybUppenRXbGNScW90eFVWOEQtN3NUeE1CekpIUXdMbXh1aWFsVFktM2dPaUd5eHBUTFJSbHRKQ1VLTWZJUWtZMUZfTXV1bDhB?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-          "summary": "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes Memeburn",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOF9ESUtFR2NMVGF5ZWRrcFd2am5tRkEzbkZZSDR3VlFjTURTMTczVjhuOWVKV1pmbFNtYU84Yk1sbGEtbmRxQWJBekp3TUhrSEdOTEROT2RjbWhlTk1qNlN0NHBKRnl0XzFjemYyV3pFWE9WUU90SXk2c0JvYzA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Value Probes: Learned Value Functions for Beam-Search Red Teaming",
-          "summary": "arXiv:2610.38526v1 Announce Type: new Abstract: Automated red-team auditing of language models is an important way to evaluate safety-relevant behaviors.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.38526"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Agentic process evidence",
-          "summary": "arXiv:2610.40071v1 Announce Type: new Abstract: The way software gets built is changing dramatically.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.40071"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "What Can Firms Do in the Face of Model Distillation?",
-          "summary": "arXiv:2610.38088v1 Announce Type: cross Abstract: Model distillation has become a major concern in the rapidly growing generative AI discourse.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.38088"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute",
-          "summary": "arXiv:2610.38315v1 Announce Type: cross Abstract: AI compute is becoming large and fast-changing electrical loads.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.38315"
-        }
-      ],
-      "discordShort": [
-        "Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
-        "Anthropic's Frenemies Meta and Google Are Showing Cracks In the AI Trade. What That Tells Us About the Anthropic IPO. - Barchart.com",
-        "Meta’s $97.5 billion AI funding plan, OpenAI’s scientific claims: This week’s tech highlights - L'Orient Today",
-        "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-        "Value Probes: Learned Value Functions for Beam-Search Red Teaming",
-        "Agentic process evidence",
-        "What Can Firms Do in the Face of Model Distillation?",
-        "LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute"
       ]
     }
   ]
