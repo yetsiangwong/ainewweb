@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-03T03:30:53+08:00"
+    "lastUpdated": "2026-12-04T07:05:22+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Language models as blind estimators of real-world health data",
+        "Industry & Funding: Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia - theopenpress.in",
+        "Industry & Funding: Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
+        "Models & Products: Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
+        "Models & Products: Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Language models as blind estimators of real-world health data",
+          "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.02538"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia - theopenpress.in",
+          "summary": "Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia theopenpress.in",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGZJSHVvb2hyaXRaWjBjc0FILU84RUJONi1NSW13aWNSTXpQM1FGNWtqUE4wT1RDaUozdHRDMWFxRHI5bi1jeDBfeUE0THI2alM5UGxKLVVTQ0g1QmtyWDRfaTBJZlJzeFhZanZNY3RQdDl5cmZNR1E5dEtITmdvNW1VNktRZ0U?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
+          "summary": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock Yahoo Finance",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
+          "summary": "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s The Times of India",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPSnp4dDc3LUZmQ0hWaWxuX0pnb0MzLTRxdDU4bW53WGJuMmpEQ1U2S0lpUmltX2lfRWdMQThXSnY0Q01UbmlrTHNubnFwSXRUcVZIbG5RM0dkQXktaF9EcFRxQUZ2M1E3TWIzQ1lTdnpueUt1RVkySWZOVkc3TmFjLTBfVjY2RlBkZE9Uek43VUljMXJ1S0EtMDBuMlVfSmF1TVVtSVZmV1FFS3lZSkdUNWpzOUQ4elNZeEpSLVk5d0xZTXdZSWZmbU9NRGFra1hRTElsYnZFbExteUlJcDJQWWdIbGg0UDJjRkhSdUVOU2RlNThwSjM5MnlRZ1RyTkhkakM0RjBsTC1IYzZ6NWhtZUV6cU1UNE91YmJEcUdaZDV2QWJVWDhfc0Q2TS1YcmtRdlk1dGtHWnBsemJJd0tmTFpHVVk3NnVISThzUtIB0gJBVV95cUxPdk9lb2lrU2xSc1g1eV9RZWhCal8xUGZGZW85dDZFLXprZGdHRWVFZ0xUeVB4cGloeWR5LUJ6UzNXa3hfcThqX3NfUjFwWWJuR0VPZmxJUkJLUjhOa3Q4SkZmMTU4SWhWTTJQYXRXRDJ2Skwybi13T0I4MlBnRU5XNzlHMmQxUFFqZzJlTUxzRkZjYmRoaDhHMXJkSUZPMWlFNmpGbUNhQ0FFZm5PZUtFcjJOck52TjdkZ2hnZWNoTk1CZF9pMVlvcW5KNzFiRU9HWE1ZVFhaLXhUZU9PdWNnb3ZaWHlCVW5jTTh5cHVRQ0ltWWRuWENiU1FLZlV4Y19XVkJTSlZYazBxMExoRV9qNmswSlowcl9QVGxPN2tWT3ZMUjJsWFcwcU01bHgyM1BfVERNeUE5djF2N0dGbzlGWktOMGQ3bmxmakxoSFR4czE3dw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia",
+          "summary": "Google DeepMind unveils AI model to predict how human cells respond to drugs varindia",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaTFSMjBydVdKRnhMTkJMUTdMUlcyeWJOdTZoMGl3WVcwSlliYzB4MjZXUlF6X3l0TVVZcWNNOUtPM3NJSEt6bWR6dGdyTmtYTGNxTnJjQWxLU3JZZmFlbGQyUENkbVhuMFBJZ0pYc2Job3Y0R0xBYWFJRGVkaHA3al9SNk0wU3FTMF9PLWFWTkRDN25FU3FKOW9mX0w1MWdlRlNBbEZaX0pVZw?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs - MLQ.ai",
+          "summary": "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs MLQ.ai",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3J4cE8zUEpZbnlzQjdDekRyRGx2ZmFEU2ZmcXJ5OEFmUFRYZzJNQ1J3ZWp2c0d1TFppMTY5SjFBcXI2TWRSOTVqVVpVTU9rMWxKT3JBRkZDcUhyaUtvdmh6S1Q2NFNHV1FmYXdCZUlncjd2Vkt4RXg5N2M5YmhzZEJfVVkyZ2FSU1E4S05xMjl4WmQyT1BVQjRTM282d2tsZXZyTVNXTUk5cEdSbVktbFl3UQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models - Crypto Briefing",
+          "summary": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models Crypto Briefing",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUG5Hd0tEclA3d0pJemVHdFBNcTdaekpsWWhyU2cwTE9DWWlwU0JEY1lLenQwQ0dUdzJNMWFmd3U2TnN0aUkxRWZqUVg2MDVEMWJ3UDdYQUhKSDNrSl9Wb0UzSGZkTHpad241XzM1ZF9kMENLVC1xMlllS0RFZmxUTEFIRQ?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition - Kotak Neo",
+          "summary": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition Kotak Neo",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlc0NHEyS1A1UlBtVUZjTWgyMXJWMWNZX3dXdGZTSkE4TDgyLWRWTFV1V1dOX3IzZFljLXZna0NpZjVaX3A4c0lwbFI4UEFjb21xcC0yRW0zaFd4cTlpUlh1Vjkzell4azctOWpGaDdQR0lfWW5aSDRGd1dBT0luVDNIeUltdHJWNkZUQWl3bjdGNXk0OXIxVlFlNXZtVEtzekU4bTIzQjdCYVF4cTl1V2hlRnQyZw?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Language models as blind estimators of real-world health data",
+        "Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia - theopenpress.in",
+        "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
+        "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
+        "Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia",
+        "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs - MLQ.ai",
+        "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models - Crypto Briefing",
+        "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition - Kotak Neo"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery - RTTNews",
@@ -2404,86 +2484,6 @@
         "#e4mXplains: Meta closes the advertising gap with Google as Q3 revenues converge - Exchange4Media",
         "Meta Could Overtake Google Search Ad Revenue In 2026, Bernstein Says: AI Is Driving The Shift - Stocktwits",
         "The SEC Should Block Anthropic’s IPO to Protect the Public - Tech Policy Press"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-        "AI Companies: Microsoft leads big tech with strong cash flow and AI focus amid rising CapEx by Amazon, Google, and Meta. - Pluang",
-        "Industry & Funding: Meta Advertising Revenue Surges 26%, Outpacing Google Search Growth Amid AI Boom - Hokanews",
-        "AI Companies: The advertising businesses of the two tech giants reach a 'watershed moment': AI empowers Meta Platforms but becomes a constraint on Google Search - Moomoo",
-        "AI Companies: The advertising businesses of the two tech giants are at a turning point: AI has propelled Meta, yet it has become a \"tightening noose\" for Google Search. - 富途牛牛"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-          "summary": "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup Stocktwits",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUi1rTmdESUx0bHNtd3BaSFpHTVVNR2UwMkx1TjRpUW9fcFlZb1ZMRDlyMEgta0VsbDB5MVpSakhWZjE4dEdRcGpDY3JwRkhWb2NTcUJxbWhJdFNhZk81a3VrU2hNQVB3V3FMV1J6RWZPdnB6eFVjdE9aRmNKa2dpY3F1UDNyN3FxV1daN0M1U2VIU29CMkcwZi1JMHF2MmROOGxwanpiU2xuSFpjQ0FWdUxHTzhTLXZYcTVXVXllNmhnSG9odExfUDZCVWNMVEE?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Microsoft leads big tech with strong cash flow and AI focus amid rising CapEx by Amazon, Google, and Meta. - Pluang",
-          "summary": "Microsoft leads big tech with strong cash flow and AI focus amid rising CapEx by Amazon, Google, and Meta.",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHM3amJsUC1vczNoRWREWUdOT2ZpQjV2NWFsTndQaE9GeVJrQVM0cVk3MTNlWTA1NmNIdkJwSVFCYnEzdW1OM2NHSXNOeXpPOEo2ekdUMjVlYmstbmtDNWYtQllYX2k3a295WDNLWVdFUEhJZkNuNnp4U3lfYkhTV1JmZzFCVE5mcTQ0bHRRVm5TY2RFejNDblhldzhUQlRwNWtWYXhR?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Meta Advertising Revenue Surges 26%, Outpacing Google Search Growth Amid AI Boom - Hokanews",
-          "summary": "Meta Advertising Revenue Surges 26%, Outpacing Google Search Growth Amid AI Boom Hokanews",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44MmVlckNWX2VGS2RpOTFHMEhNUi1SRnVzN0ZxM0xUcW9MaDhOcGJzUUVKZ0xjTUUtZVprcnFJRXZPbTA3dVJQSFIxMmJ3SEhlYUFpRjZTT2p5YWhkd3pfTjhLUFlNbnYweGFpdUtNN3ZOUUxjTHNkLWEzVFo?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "The advertising businesses of the two tech giants reach a 'watershed moment': AI empowers Meta Platforms but becomes a constraint on Google Search - Moomoo",
-          "summary": "The advertising businesses of the two tech giants reach a 'watershed moment': AI empowers Meta Platforms but becomes a constraint on Google Search Moomoo",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3htcHk5ZUJ2WkI3c3lrTHRPY2s5VllpdldDdDktSEVGbXJDbUFYb1E3X3FfdERxcW10X2R4ZXBfQjF5TjJjRk1hZXV0UkdOcll0RFBYWXNWNEc1UHV0Z1BDS3BXLUh6cHFya3dfVjdNbU05cVJnR053bGI4VkRHcjNXOURad2pwZWlwNnRvRHljNlpDLXFhWHR1dmp0ci0wR3hN?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "The advertising businesses of the two tech giants are at a turning point: AI has propelled Meta, yet it has become a \"tightening noose\" for Google Search. - 富途牛牛",
-          "summary": "The advertising businesses of the two tech giants are at a turning point: AI has propelled Meta, yet it has become a \"tightening noose\" for Google Search.",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXp0cFVUUHA1ci1Ja21EbW51QjRWZllUdUtwQUVMNlNSc0tPWjJqZk9xQzFXaEYtZEhtWUswalpuYThJTzR1QXlheHpkbU9rNEw4T3gwVHk1c19jbmFsMy04UmNzSERVWGllTkRJaUw5c0xxbE9FVm1OVTZIR0ZTOThydW1MVDdueC1KSTRFQWgtZW52ekN2MUgxZGk5Ulox?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "The advertising businesses of the two tech giants have reached a 'turning point'! AI boosts Meta (META.US) but acts as a constraint on Google's (GOOGL.US) search business. - Moomoo",
-          "summary": "The advertising businesses of the two tech giants have reached a 'turning point'!",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVRmeW5nSGpFRkpOWlBKVkJSNV9EV2ZhNVR5Tk96dEZ1TTFpVzZIVW9fQ0JOUW91OXRueTF5WTJ6dWw1cnZBZ2s3bWRhaklfR0xfdHg0R096Y1RidDJhUDdVSzJXQnkyVHRBRThPemVtNDZ1NmJ3cmdjS3ZwU0d5RlFhb3hMU2hTenZncEZZaHNMbjRfY25rVHROaWlpUmY4bkl1UzhpNWw1dw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Microsoft AI Chief Mustafa Suleyman: Models Have No Consciousness, and We Shouldn't Build It Into Them - BigGo Finance",
-          "summary": "Microsoft AI Chief Mustafa Suleyman: Models Have No Consciousness, and We Shouldn't Build It Into Them BigGo Finance",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXRVpGRFYyUTZZcU9STWMtTHBIYVJVM1FqS3JZTDBLVVUwYzA3RERwblRJcDl2MEtDQWp1bFZzUkNLem8tZlpYb2xDaGpVVFdzZ2pES2pvZ1hyNmtjaGNLdWVMd241RDR5MlJ1ZEZQNGJZaDY0MVE?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "OpenAI Cuts Funding Target by $10 Billion as Investor Jitters Shake AI Markets - PYMNTS.com",
-          "summary": "OpenAI Cuts Funding Target by $10 Billion as Investor Jitters Shake AI Markets PYMNTS.com",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFlfRFRVcWY1U2JQWW1wSEpaSEE0NDVYLVRvb21mdnpGRzdnbkh0eW9HSGkxNXhWNkVwX1J1RURXR1QtVG5rTnYyQTY0aEdzN1ZmeVZ1MEt5ZVFXMldQbTh1VEh2OWJQN3dsUTBleUdROTVQaVU5ZzJ5MUI1V0o1Vy1nR1hsanZXN3U2a1BrbzNFZ3RfbDQ0M1ljYllrNzFrOXpUWVZ0Vi1HYnA0N3hqTC1Qb0x5UjJiRzQzampJV3lReFk1VGtsVktfdERWcWNN?oc=5"
-        }
-      ],
-      "discordShort": [
-        "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-        "Microsoft leads big tech with strong cash flow and AI focus amid rising CapEx by Amazon, Google, and Meta. - Pluang",
-        "Meta Advertising Revenue Surges 26%, Outpacing Google Search Growth Amid AI Boom - Hokanews",
-        "The advertising businesses of the two tech giants reach a 'watershed moment': AI empowers Meta Platforms but becomes a constraint on Google Search - Moomoo",
-        "The advertising businesses of the two tech giants are at a turning point: AI has propelled Meta, yet it has become a \"tightening noose\" for Google Search. - 富途牛牛",
-        "The advertising businesses of the two tech giants have reached a 'turning point'! AI boosts Meta (META.US) but acts as a constraint on Google's (GOOGL.US) search business. - Moomoo",
-        "Microsoft AI Chief Mustafa Suleyman: Models Have No Consciousness, and We Shouldn't Build It Into Them - BigGo Finance",
-        "OpenAI Cuts Funding Target by $10 Billion as Investor Jitters Shake AI Markets - PYMNTS.com"
       ]
     }
   ]
