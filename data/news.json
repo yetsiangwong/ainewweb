@@ -3,7 +3,7 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-04T07:05:22+08:00"
+    "lastUpdated": "2026-12-04T20:19:40+08:00"
   },
   "issues": [
     {
@@ -11,19 +11,33 @@
       "label": "Today",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
-        "Models & Products: Language models as blind estimators of real-world health data",
+        "Policy & Regulation: White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+        "Models & Products: Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia - The Hans India",
+        "Risk, Safety & Copyright: Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others - Firstpost",
         "Industry & Funding: Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia - theopenpress.in",
-        "Industry & Funding: Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
-        "Models & Products: Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
-        "Models & Products: Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia"
+        "Research & Open Source: OpenAI, Anthropic, DeepMind Researchers Speak at RESI Event - FourWeekMBA"
       ],
       "stories": [
         {
+          "category": "Policy & Regulation",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+          "summary": "White House Puts Deadlines on AI Safety Pledges, Setting Dec.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5"
+        },
+        {
           "category": "Models & Products",
-          "title": "Language models as blind estimators of real-world health data",
-          "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers.",
+          "title": "Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia - The Hans India",
+          "summary": "Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia The Hans India",
           "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2612.02538"
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTUpNOU5jQVlzdHhkQ3V6VWh2VGJhZ2szWm9CeFRDMzVUNF9zRWM5c0VjTmIwYkNQdzFiYnpLd2lxdXZ6WEx3V1dYb3JZZDFqTFQ4TncwZmtwZnAwR1EzMGYwU010UW5HbVBaRk1QWHVxSnVLMGNkbUt3c2gtcUpMb2hPNVdVM19RVF81dE9QM2xCZVlyVGlRNk1iNjBXdUJqZFFKaDJfcXQxQdIBqgFBVV95cUxNTUpNOU5jQVlzdHhkQ3V6VWh2VGJhZ2szWm9CeFRDMzVUNF9zRWM5c0VjTmIwYkNQdzFiYnpLd2lxdXZ6WEx3V1dYb3JZZDFqTFQ4TncwZmtwZnAwR1EzMGYwU010UW5HbVBaRk1QWHVxSnVLMGNkbUt3c2gtcUpMb2hPNVdVM19RVF81dE9QM2xCZVlyVGlRNk1iNjBXdUJqZFFKaDJfcXQxQQ?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others - Firstpost",
+          "summary": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others Firstpost",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5"
         },
         {
           "category": "Industry & Funding",
@@ -33,57 +47,43 @@
           "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGZJSHVvb2hyaXRaWjBjc0FILU84RUJONi1NSW13aWNSTXpQM1FGNWtqUE4wT1RDaUozdHRDMWFxRHI5bi1jeDBfeUE0THI2alM5UGxKLVVTQ0g1QmtyWDRfaTBJZlJzeFhZanZNY3RQdDl5cmZNR1E5dEtITmdvNW1VNktRZ0U?oc=5"
         },
         {
-          "category": "Industry & Funding",
-          "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
-          "summary": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock Yahoo Finance",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
-          "summary": "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s The Times of India",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPSnp4dDc3LUZmQ0hWaWxuX0pnb0MzLTRxdDU4bW53WGJuMmpEQ1U2S0lpUmltX2lfRWdMQThXSnY0Q01UbmlrTHNubnFwSXRUcVZIbG5RM0dkQXktaF9EcFRxQUZ2M1E3TWIzQ1lTdnpueUt1RVkySWZOVkc3TmFjLTBfVjY2RlBkZE9Uek43VUljMXJ1S0EtMDBuMlVfSmF1TVVtSVZmV1FFS3lZSkdUNWpzOUQ4elNZeEpSLVk5d0xZTXdZSWZmbU9NRGFra1hRTElsYnZFbExteUlJcDJQWWdIbGg0UDJjRkhSdUVOU2RlNThwSjM5MnlRZ1RyTkhkakM0RjBsTC1IYzZ6NWhtZUV6cU1UNE91YmJEcUdaZDV2QWJVWDhfc0Q2TS1YcmtRdlk1dGtHWnBsemJJd0tmTFpHVVk3NnVISThzUtIB0gJBVV95cUxPdk9lb2lrU2xSc1g1eV9RZWhCal8xUGZGZW85dDZFLXprZGdHRWVFZ0xUeVB4cGloeWR5LUJ6UzNXa3hfcThqX3NfUjFwWWJuR0VPZmxJUkJLUjhOa3Q4SkZmMTU4SWhWTTJQYXRXRDJ2Skwybi13T0I4MlBnRU5XNzlHMmQxUFFqZzJlTUxzRkZjYmRoaDhHMXJkSUZPMWlFNmpGbUNhQ0FFZm5PZUtFcjJOck52TjdkZ2hnZWNoTk1CZF9pMVlvcW5KNzFiRU9HWE1ZVFhaLXhUZU9PdWNnb3ZaWHlCVW5jTTh5cHVRQ0ltWWRuWENiU1FLZlV4Y19XVkJTSlZYazBxMExoRV9qNmswSlowcl9QVGxPN2tWT3ZMUjJsWFcwcU01bHgyM1BfVERNeUE5djF2N0dGbzlGWktOMGQ3bmxmakxoSFR4czE3dw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia",
-          "summary": "Google DeepMind unveils AI model to predict how human cells respond to drugs varindia",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaTFSMjBydVdKRnhMTkJMUTdMUlcyeWJOdTZoMGl3WVcwSlliYzB4MjZXUlF6X3l0TVVZcWNNOUtPM3NJSEt6bWR6dGdyTmtYTGNxTnJjQWxLU3JZZmFlbGQyUENkbVhuMFBJZ0pYc2Job3Y0R0xBYWFJRGVkaHA3al9SNk0wU3FTMF9PLWFWTkRDN25FU3FKOW9mX0w1MWdlRlNBbEZaX0pVZw?oc=5"
+          "category": "Research & Open Source",
+          "title": "OpenAI, Anthropic, DeepMind Researchers Speak at RESI Event - FourWeekMBA",
+          "summary": "OpenAI, Anthropic, DeepMind Researchers Speak at RESI Event FourWeekMBA",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck9vMTg4RTUtY3YtcGVzbHVadjMzcUZYdEZ1bS00ZlFmQ3Q3T3Nja3NGWkU3c1JZRlFZd0xORy02b3hVLVEzRlk2T2w3WkRmeDZkX0I4VkJkRzVfdDdXVXhpOHZoM1Vod1dhSEVkNTB0dHpMbDNVMGJxdW9OYXlQRkFHYmQwbUVkaDBIQ0V3?oc=5"
         },
         {
           "category": "Industry & Funding",
-          "title": "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs - MLQ.ai",
-          "summary": "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs MLQ.ai",
+          "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - 24/7 Wall St.",
+          "summary": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock 24/7 Wall St.",
           "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3J4cE8zUEpZbnlzQjdDekRyRGx2ZmFEU2ZmcXJ5OEFmUFRYZzJNQ1J3ZWp2c0d1TFppMTY5SjFBcXI2TWRSOTVqVVpVTU9rMWxKT3JBRkZDcUhyaUtvdmh6S1Q2NFNHV1FmYXdCZUlncjd2Vkt4RXg5N2M5YmhzZEJfVVkyZ2FSU1E4S05xMjl4WmQyT1BVQjRTM282d2tsZXZyTVNXTUk5cEdSbVktbFl3UQ?oc=5"
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFE3SnM0NWNzelFzZ3d3dkNTMlpuT2V0X2ZBSTlnWkFUM2tkSjFkOTV6elZ1U240R2toQnZYOXUzV2pENjB0SmM3aFBpUEhRYmZzUWJKQkpad1ltWlFsYUQ1RVF3UWZUd1lIa2RfaG50QWpxU0dGSG0xRVowSzdtbUYzZTUwZndLTEl4ZEFrN1ZxdkU2MUQ2WFBlOVFsM25VY2c4OA?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+          "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.04538"
         },
         {
           "category": "Models & Products",
-          "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models - Crypto Briefing",
-          "summary": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models Crypto Briefing",
+          "title": "Intelligence as a Resource",
+          "summary": "arXiv:2612.04545v1 Announce Type: new Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades.",
           "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUG5Hd0tEclA3d0pJemVHdFBNcTdaekpsWWhyU2cwTE9DWWlwU0JEY1lLenQwQ0dUdzJNMWFmd3U2TnN0aUkxRWZqUVg2MDVEMWJ3UDdYQUhKSDNrSl9Wb0UzSGZkTHpad241XzM1ZF9kMENLVC1xMlllS0RFZmxUTEFIRQ?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition - Kotak Neo",
-          "summary": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition Kotak Neo",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlc0NHEyS1A1UlBtVUZjTWgyMXJWMWNZX3dXdGZTSkE4TDgyLWRWTFV1V1dOX3IzZFljLXZna0NpZjVaX3A4c0lwbFI4UEFjb21xcC0yRW0zaFd4cTlpUlh1Vjkzell4azctOWpGaDdQR0lfWW5aSDRGd1dBT0luVDNIeUltdHJWNkZUQWl3bjdGNXk0OXIxVlFlNXZtVEtzekU4bTIzQjdCYVF4cTl1V2hlRnQyZw?oc=5"
+          "source": "https://arxiv.org/abs/2612.04545"
         }
       ],
       "discordShort": [
-        "Language models as blind estimators of real-world health data",
+        "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+        "Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia - The Hans India",
+        "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others - Firstpost",
         "Meta Google AI Chips: Meta Nears Deal to Lease 375 MW of Google TPUs, a Big Threat to Nvidia - theopenpress.in",
-        "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
-        "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
-        "Google DeepMind unveils AI model to predict how human cells respond to drugs - varindia",
-        "Meta MTIA vs Microsoft Maia vs OpenAI Chip: Specs - MLQ.ai",
-        "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models - Crypto Briefing",
-        "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition - Kotak Neo"
+        "OpenAI, Anthropic, DeepMind Researchers Speak at RESI Event - FourWeekMBA",
+        "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - 24/7 Wall St.",
+        "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+        "Intelligence as a Resource"
       ]
     },
     {
