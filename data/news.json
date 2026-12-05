@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-04T20:19:40+08:00"
+    "lastUpdated": "2026-12-05T13:29:54+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+        "Research & Open Source: Google DeepMind paper argues AI safety should focus on system design, not hidden goals - Crypto Briefing",
+        "Models & Products: Google DeepMind benchmark finds top AI models stumble on simple tasks when asked to be consistent - Crypto Briefing",
+        "Policy & Regulation: OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
+        "Research & Open Source: Google DeepMind formal-papers: Lean 4 PaperLib and Megatheorems - explainx.ai"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+          "summary": "White House Puts Deadlines on AI Safety Pledges, Setting Dec.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Google DeepMind paper argues AI safety should focus on system design, not hidden goals - Crypto Briefing",
+          "summary": "Google DeepMind paper argues AI safety should focus on system design, not hidden goals Crypto Briefing",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RRDRuck9weUhrd3VYNk1yTDY5MVBQUEVZd0hqUGFUUVRUR3F4aGxpTHNyQTlNYTFvVXBQZFVhTDNzanFNTTlpeUtoQWhjMWxqS3B6RHQyMjFKREF6YUNnd00zbHhrZExlTng3TEsxSEdicDQ2b2c?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind benchmark finds top AI models stumble on simple tasks when asked to be consistent - Crypto Briefing",
+          "summary": "Google DeepMind benchmark finds top AI models stumble on simple tasks when asked to be consistent Crypto Briefing",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pTjBxaEk1Z1dYZmZ1NEVPd19LMER4VURwQXJGS2lPSjJib3ViTU1aZ0dmVVJFaDhpN3VtRlcxMTQ2b05ubHN5ZHBaeFRGbUIyQUIxcVN6QmFWZjBKakgtazVBQUJvZ21ONmFZeE9QLUtwX1VkVUE?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
+          "summary": "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue DD News",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWTZuNFRvQkI3c3VuSEJac1d2X3hYeERxYUhzZVhwWXVCQ0FpbFl6VlFHc29DemdiVzJ5MmhLUVh6cldxNm5DeGxvYzg5dGlMWWxyUFhNVHVDbkVDcURhd2FfbXZ4bEdvdW5FTjdUQ1dWbHRlMG91RGxxVlJUT0JfQzRmcEd3em1GVjdQNFBkVmN0U1lKakpWN1hFRFI2MEZpS212NmIyeUZjNjFtQWkydngyR2RnUjhlbmthT3dn?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Google DeepMind formal-papers: Lean 4 PaperLib and Megatheorems - explainx.ai",
+          "summary": "Google DeepMind formal-papers: Lean 4 PaperLib and Megatheorems explainx.ai",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVF9FTElhTlRCU0RFYl83cGpuNmNnREVlbFpFdkIxbDJCRkFOQjRmbVBaeEJQWXUxaXN6TDQ2ZlFtTGFPX3B0X3VPVngxZ0FjOWZWaWdjaEJaYW9KRGY3TUlxdVdUY1d1UW52bEVTc1NNYkpPamU4ZnpBWWF6UHZqQlNmWjhlOEdfa0E?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Trump Summons Amazon, Google, Meta to Sign Power-Cost Pledge - EnergyNow.com",
+          "summary": "Trump Summons Amazon, Google, Meta to Sign Power-Cost Pledge EnergyNow.com",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTVsbHNyZm0wenJCUVY0UC0xamh1NlRSZ2VTalA0VDctWW11TkkxVnczeXQ1bTVvNk5pbFdRUk9HQ0VpVURoRk1BQlRWTlhhdkpjMDN1Y0lxUmxvZEVMWFRxOWV5UDRjUnlnTmpMcjB6UVJZb2VkMjNlLTFTbEwwc0ZLN05kSWVLdkpuMTR5OWtWN28?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Meta strengthens AI glasses while Google and Samsung prepare their entry - Foro3D",
+          "summary": "Meta strengthens AI glasses while Google and Samsung prepare their entry Foro3D",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0pPRWVjY3E4aHRDUzdWcXlBZ2ZFdlhlU3M3a3dacmNKRjdCV2JoWGNXanVQZTdfWkFRU2M4bUJ4dkVUbFJiNWU4YWJCNEl5MXhJMXFKWUZ4YU9adzVDZTN1WXBBRm56el9CNXdZakN5Qjg5dDVwUFE5Z1NFRDhyOU5CMTlqWEJ3blpIejZHd3Bsc0FCeElTU1FDMnpmLUtTTUdpT0VrVmVjS0k2UHlSek13?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider",
+          "summary": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute Business Insider",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5"
+        }
+      ],
+      "discordShort": [
+        "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
+        "Google DeepMind paper argues AI safety should focus on system design, not hidden goals - Crypto Briefing",
+        "Google DeepMind benchmark finds top AI models stumble on simple tasks when asked to be consistent - Crypto Briefing",
+        "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
+        "Google DeepMind formal-papers: Lean 4 PaperLib and Megatheorems - explainx.ai",
+        "Trump Summons Amazon, Google, Meta to Sign Power-Cost Pledge - EnergyNow.com",
+        "Meta strengthens AI glasses while Google and Samsung prepare their entry - Foro3D",
+        "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
@@ -2404,86 +2484,6 @@
         "OpenAI, Anthropic Seek 1 Narrow Copyright Path [2026] - tech-insider.org",
         "Neuro-Symbolic Meta-Policies for Temporal Knowledge-Graph Memory under Partial Observability",
         "Fine-Tuning VLM for Enhancing AI's Spatial Intelligence: Understanding 3D and 2D Rotations"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Google and Meta Quit Buying Back Stock. Now They Want Your Money. - Business Model Analyst",
-        "Industry & Funding: Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-        "Policy & Regulation: CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak",
-        "Models & Products: A prospective randomized study of patient-centered AI for clinical visit preparation",
-        "Policy & Regulation: Beyond Public Access in LLM Pre-Training Data"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Google and Meta Quit Buying Back Stock. Now They Want Your Money. - Business Model Analyst",
-          "summary": "Google News: frontier labs reported this AI-related development within the latest monitoring window.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUC0yNDJYRTdTb091ZmJQYTZ0QlhEUXI3RFVCdEpKRVFraWxTV19ZWTI0MVJLRnFfZEpKdHo1V2x0QUVucjJDdzBwbVg3UWtxNGQ4WTM5SGtDSVBDdUNJVHFaY1c3NFRVMkF3UG50UTFJc181eVB0aDVmYTRmbDhzaHhR?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-          "summary": "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes Memeburn",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOF9ESUtFR2NMVGF5ZWRrcFd2am5tRkEzbkZZSDR3VlFjTURTMTczVjhuOWVKV1pmbFNtYU84Yk1sbGEtbmRxQWJBekp3TUhrSEdOTEROT2RjbWhlTk1qNlN0NHBKRnl0XzFjemYyV3pFWE9WUU90SXk2c0JvYzA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak",
-          "summary": "arXiv:2610.40926v1 Announce Type: new Abstract: Automated red teaming trains an attacker large language model (LLM) to elicit harmful responses from a victim LLM, but reinforcement learning can collapse attackers onto a narrow set of prompts when attack success is the only reward.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.40926"
-        },
-        {
-          "category": "Models & Products",
-          "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
-          "summary": "arXiv:2610.41437v1 Announce Type: cross Abstract: Patients often arrive at brief, time-constrained clinical visits unsure of what to expect or ask, and millions of adults now turn to general-purpose AI chatbots to prepare beforehand.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2610.41437"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Beyond Public Access in LLM Pre-Training Data",
-          "summary": "arXiv:2505.00020v3 Announce Type: replace Abstract: Using a legally obtained dataset of 34 copyrighted O'Reilly Media books (13,962 paragraphs), we apply the DE-COP membership inference attack to test whether OpenAI models show recognition of non-public (pay-walled) content they were not licensed to train on.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2505.00020"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "#e4mXplains: Meta closes the advertising gap with Google as Q3 revenues converge - Exchange4Media",
-          "summary": "#e4mXplains: Meta closes the advertising gap with Google as Q3 revenues converge Exchange4Media",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFJ2N2s0SlQydHBPM2M0aE1Cd3dieExfQkYtM2FaZHNmanpqUlB3OFZJZmpfR3N5aWxibnROTEN0RFZ5QU5Yc1Y3S3Zpc2wwQ3Q1RGVwczhYalA3dXREbEtEYnA0ZzdFRGNIc3JPWm9Ha25oeHh4YzQzcFQyN2xsMnltZG53TnNOeV85WWE4aHFVV2Zvd1diRGN3dGhLRjBrUjhfX1M4bVNXN0M3Rl81TGU3d0d2SlNaS0dMemFiXzg?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Meta Could Overtake Google Search Ad Revenue In 2026, Bernstein Says: AI Is Driving The Shift - Stocktwits",
-          "summary": "Meta Could Overtake Google Search Ad Revenue In 2026, Bernstein Says: AI Is Driving The Shift Stocktwits",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUFNfSUctRDBhN25hRHhBQXpkYkw3Zm1sSDRrN2V1VjhGYlpHZU9xa0ZBdm9CdXJRTmk4YTRIRGlUSl93c0dGNGNXM2EtNXZVMURJRFVGdmFNVGRPQ1JHQi1haGlQVmZsWUdXenJUR0lXSW5MWG4tSkFETlU5V3FNYTJVME9JQ0FobWVuaHoycEwxeUdQbDZrSlM1VXpBVnlRR3lRVFBDSUFVaHp2LVg3Q1V4UXNrSjRCeFVobkpXYk55MEduVlVnV3R2NHplS0dkM1V3NHh0YnJrTGNab01KX1V2MXgzdVdMWjc0?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "The SEC Should Block Anthropic’s IPO to Protect the Public - Tech Policy Press",
-          "summary": "The SEC Should Block Anthropic’s IPO to Protect the Public Tech Policy Press",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnRSZXZPWWpiNW5fZnliSVdEdzliYXhQSU90TTNKOWNpczRRbXcxNjBxYW5yS0o3Um5Cdy15Uk1oRkpZcGdHbm5ZWDNnX0ctaXBZM21KRFl4T3hsYWZVVGgtbDdEeUU0M2d0MjRza0JoVTdURzQ5dTBiQ1VmQ09rYVBLUXl6QkUxbXc?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Google and Meta Quit Buying Back Stock. Now They Want Your Money. - Business Model Analyst",
-        "Google TPU vs Nvidia GPU: What Meta's TorchTPU Changes - Memeburn",
-        "CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak",
-        "A prospective randomized study of patient-centered AI for clinical visit preparation",
-        "Beyond Public Access in LLM Pre-Training Data",
-        "#e4mXplains: Meta closes the advertising gap with Google as Q3 revenues converge - Exchange4Media",
-        "Meta Could Overtake Google Search Ad Revenue In 2026, Bernstein Says: AI Is Driving The Shift - Stocktwits",
-        "The SEC Should Block Anthropic’s IPO to Protect the Public - Tech Policy Press"
       ]
     }
   ]
