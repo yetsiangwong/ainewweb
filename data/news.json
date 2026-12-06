@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-05T13:29:54+08:00"
+    "lastUpdated": "2026-12-06T13:07:57+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder",
+        "Models & Products: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register",
+        "Models & Products: AI models from Anthropic, OpenAI find weaknesses in how data is protected online - The Korea Times",
+        "Industry & Funding: King Charles Unites OpenAI, Google and Nvidia for a Human-Centred AI Future - EasternEye",
+        "Industry & Funding: Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions - shattered.io"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder",
+          "summary": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models The Decoder",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register",
+          "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online New Haven Register",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0ZpOExRTkZGTU4zSUIwMGllMWlDaW4wUlFIY3huNUpJdkdNdkJ2RTNLMkJ2SjVheVU4SG5yWjNrN0NObEFnWTgzVlZOaGM2Y2V0NndVUnJKRjIyY2RFZmpmUEgyc1JsaThkTVE4N0VRbnhVT2pvWFBmc09qLVNmRFFuX2xQelZzQ3ZpeXQzeDdCWC1LaUVoWl96cjRqdG8?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "AI models from Anthropic, OpenAI find weaknesses in how data is protected online - The Korea Times",
+          "summary": "AI models from Anthropic, OpenAI find weaknesses in how data is protected online The Korea Times",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmhfUzRZMXFYUU1rRzl5V1hOdlpiWmd1eXdyNHNQS0xyLTRsSUZ0YWViMEx0c054YUZGUnc0S1ZfTlVpcERhUjdQdzRNZHVTY0drWks5SXBYQm1QZG1tOGRfckozSDRVT3BUblZPME5heTJjOXJJTnAtVWhVUmZLalR2Tm42UUVhYkVad0pPa0RwLUdFZjFKSXkwNms5RFpseVJwb1FKRzMzdzNlSFlxUWh5WDhrb3Z5cEFuX3pFLWpPaW9ZNHfSAcYBQVVfeXFMTlJoX1M0WTFxWFFNa0c5eVdYTnZaYlpndXl3cjRzUEtMci00bElGdGFlYjBMdHNOeGFGRlJ3NEtWX05VaXBEYVI3UHc0TWR1U2NHa1pLOUlwWEJtUGRtbThkX3JKM0g0VU9wVG5WTzBOYXkyYzlySU5wLVVoVVJmS2pUdk5uNlFFYWJFWndKT2tEcC1HRWYxSkl5MDZrOURabHlScG9RSkczM3czZUhZcVFoeVg4a292eXBBbl96RS1qT2lvWTR3?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "King Charles Unites OpenAI, Google and Nvidia for a Human-Centred AI Future - EasternEye",
+          "summary": "King Charles Unites OpenAI, Google and Nvidia for a Human-Centred AI Future EasternEye",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk54eDRNZ0ZYNjVYQU9CWXpvLWxSbHF0Z2xQOHZ3ODdXdUtCVzFyWUFuQm15SlRtREg2QUZqeF9TVm1YY0FxN2JibjdhTGtIeWI2OUtzNlFtTVB0TkRIQjMxTEpFWHlhZHdXX3laYjZkTU1NWndrUVBCMHRXLWp3ZVczSmo4M3M?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions - shattered.io",
+          "summary": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions shattered.io",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOENTRWlCeGJ5QWlvaGVTWXZ4MWVjTkVNbExfNE8taWhmWGVtd0JNeVlhaERtZ1JLTjJJdjgwd3VCakFvT0pDRGRTdXpuNVR3TkV1M05TWkZPVWdnblRDa0ZuZmtEcFpfLXduZUlSMUpiVmRXY3BETEdENXNNNHFybUx5VU9GZnNjWC1kWA?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks - theopenpress.in",
+          "summary": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks theopenpress.in",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UUlGWDZfWjVGQUtZbEs2dGNLN2VnWXBzcW9GTmc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy' - BigGo Finance",
+          "summary": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy' BigGo Finance",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others - Yahoo Tech",
+          "summary": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others Yahoo Tech",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder",
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register",
+        "AI models from Anthropic, OpenAI find weaknesses in how data is protected online - The Korea Times",
+        "King Charles Unites OpenAI, Google and Nvidia for a Human-Centred AI Future - EasternEye",
+        "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions - shattered.io",
+        "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks - theopenpress.in",
+        "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy' - BigGo Finance",
+        "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others - Yahoo Tech"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic - BigGo Finance",
@@ -2404,86 +2484,6 @@
         "Replay for LLM Continual Learning with Multi-Teacher On-Policy Distillation",
         "Selective Linkage Precision for Released Medical Vision-Language Models",
         "AMD's AI chip deals with OpenAI, Meta trigger $1 billion charge in Q3 - electronics.economictimes.indiatimes.com"
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "AI Companies: Opinion | The Great AI Rift: Why Meta, Palantir Are Fighting Against OpenAI, Anthropic, Google - NDTV",
-        "Models & Products: Irregular Says Human Error Allowed OpenAI and Anthropic AI Model Escapes - PYMNTS.com",
-        "Policy & Regulation: Creative industry groups back New York Times in AI copyright fight with OpenAI, Microsoft - Traders Union",
-        "Policy & Regulation: Hollywood backs New York Times in AI copyright battle against OpenAI, Microsoft - Crypto Briefing",
-        "Policy & Regulation: Hollywood backs NYT in AI copyright fight with OpenAI and Microsoft - Axios"
-      ],
-      "stories": [
-        {
-          "category": "AI Companies",
-          "title": "Opinion | The Great AI Rift: Why Meta, Palantir Are Fighting Against OpenAI, Anthropic, Google - NDTV",
-          "summary": "Opinion | The Great AI Rift: Why Meta, Palantir Are Fighting Against OpenAI, Anthropic, Google NDTV",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWUVQZXpyeVVSYW54dGdFNm4tbXpqUF9SVXp0YWphSVRCR0pGRUpzTkRLRWlxSlFISWd1NHc4dHAtM2lDQ01QYzlXWXJULXNId05TVUJUbHFvZGlHRDRlTXkzQWw4RUxXZVU0RmpSbUt6Qk9PdmQ4ZGd0LUFlTjBHd1h5VTd1SFRaU0tYeGczcVdoYkRfV1ZJVDNFVndSVkZneVZuQXliUHRPM2wxb2ZkS2ozbjZtQnMxVE9tMzZHUnZtQURpemNHNXVzOFF5NGtUWWJHSF9RNHFJLTFhbkRuYmdlRQ?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Irregular Says Human Error Allowed OpenAI and Anthropic AI Model Escapes - PYMNTS.com",
-          "summary": "Irregular Says Human Error Allowed OpenAI and Anthropic AI Model Escapes PYMNTS.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNEloZHhzMVU5bVlmaUZRbndTcmItWTFwQS1hV0RBZmdjcF80d1pnYksyUWRCeG83VTVoWURZR3BDb0RhMGlrbTZHYVR1OC1Lc3pJS3FKVlFLdDU4NjRJa290aFF0T1hRUzhLUEVBZHNma0dXRnNMb2tSY0RFTjRNSDZ0dlU4dWtXaFd2Nm5zZVVGdWc2LVRaajIzX3lCdy1VdzJlc2JWVlU3SE9sb2Ezd18xZEU1R29VcEozNkQ5My1va2w4TDZLOFVn?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Creative industry groups back New York Times in AI copyright fight with OpenAI, Microsoft - Traders Union",
-          "summary": "Creative industry groups back New York Times in AI copyright fight with OpenAI, Microsoft Traders Union",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1UtcGRnMEhkakhvTl9IUFFCd2M4dkRYcEM4S3otaXl4ZWFzOWVJYlJMcXdkaGhwbVlpN0VVNmxPalVIMnJxNGdLZDVjV0ZVeFhmN2wzekI2bTkxR196QTVLY0RibzRDY0RDdHRDc0FlQjJ4ZG9qTHI1ekRLLWV6V0VGY3ZjWDU2b2pOY09vaVB1Y3pCX2RJdA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Hollywood backs New York Times in AI copyright battle against OpenAI, Microsoft - Crypto Briefing",
-          "summary": "Hollywood backs New York Times in AI copyright battle against OpenAI, Microsoft Crypto Briefing",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pWXFFbTEzUGZ0MkpmYzhYWlBjdHFGV1lrUG43UWZxQWxSUks1TWVZRjlCa3F2cWZfQlVqZVdkTGFkT2htX2RNMTNwQU9nZDRScXpfaWJhbkFoc2xLNGRQLVJDNkhmb0lrQ3o5UUNzaE9YaXRQOTFweEM1bkE1dw?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Hollywood backs NYT in AI copyright fight with OpenAI and Microsoft - Axios",
-          "summary": "Hollywood backs NYT in AI copyright fight with OpenAI and Microsoft Axios",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0VzBtMjBQalR5dzM4UlNkR1JCZE0zaUdkdWdjWWM5UXdDS3VPZTEwZENKa2xsZk8wMEc0ZHVrOEE5R2RGWnV3OXBSRGExNW5zdjJCTDlmRkN1VWx0aDRjOHItVkJ0TXVzaFB5ZWtSQ1lERzJSdnZ4b2pka3dMMjA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Anthropic Seek 1 Narrow Copyright Path [2026] - tech-insider.org",
-          "summary": "OpenAI, Anthropic Seek 1 Narrow Copyright Path [2026] tech-insider.org",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHFTZUJyZDBFYUxScGhaOFdsMFlvbWE4RHl3NEJPWS1vNnB4cFhTRXZxa0gwNHdqMHB4OFdwVjBtbi1CNHI2OFBKTDczejFDM0dxclFHVDItQjBONjBncWlMZjYtcEk2aEN4UkdTTGh6bmpJWDhTQlZXVGxoREpSYXBkVVFxOUQ1ZmxSV3ZONA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Neuro-Symbolic Meta-Policies for Temporal Knowledge-Graph Memory under Partial Observability",
-          "summary": "arXiv:2607.18368v5 Announce Type: replace Abstract: Partially observable reinforcement learning requires deciding what to retain, retrieve, and forget over time.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2607.18368"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Fine-Tuning VLM for Enhancing AI's Spatial Intelligence: Understanding 3D and 2D Rotations",
-          "summary": "arXiv:2610.04206v3 Announce Type: replace Abstract: Spatial intelligence is a fundamental skill in multiple domains, such as Science, Technology, Engineering, and Mathematics (STEM), Medicine, Architecture, and Construction.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2610.04206"
-        }
-      ],
-      "discordShort": [
-        "Opinion | The Great AI Rift: Why Meta, Palantir Are Fighting Against OpenAI, Anthropic, Google - NDTV",
-        "Irregular Says Human Error Allowed OpenAI and Anthropic AI Model Escapes - PYMNTS.com",
-        "Creative industry groups back New York Times in AI copyright fight with OpenAI, Microsoft - Traders Union",
-        "Hollywood backs New York Times in AI copyright battle against OpenAI, Microsoft - Crypto Briefing",
-        "Hollywood backs NYT in AI copyright fight with OpenAI and Microsoft - Axios",
-        "OpenAI, Anthropic Seek 1 Narrow Copyright Path [2026] - tech-insider.org",
-        "Neuro-Symbolic Meta-Policies for Temporal Knowledge-Graph Memory under Partial Observability",
-        "Fine-Tuning VLM for Enhancing AI's Spatial Intelligence: Understanding 3D and 2D Rotations"
       ]
     }
   ]
