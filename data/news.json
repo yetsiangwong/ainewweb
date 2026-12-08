@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-07T13:32:41+08:00"
+    "lastUpdated": "2026-12-08T17:15:19+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: OpenAI, Nvidia And Microsoft Back Initiative To Connect AI Agents Across Platforms - Arise News",
+        "Policy & Regulation: OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
+        "Models & Products: Nvidia, Microsoft, OpenAI and Notion want AI agents to skip the repeat briefing - Digg",
+        "Models & Products: Nvidia, Microsoft, OpenAI and Notion pledge shared standards for AI agents - MLQ.ai",
+        "Policy & Regulation: Publishers challenge OpenAI, Microsoft's fair use defence in copyright case over AI training - ETLegalWorld"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Nvidia And Microsoft Back Initiative To Connect AI Agents Across Platforms - Arise News",
+          "summary": "OpenAI, Nvidia And Microsoft Back Initiative To Connect AI Agents Across Platforms Arise News",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUR1VG5ValpNNE1SOG91a1FscWkyWEZVUXdlUk5kUFZmTEJ4d19oeW1tODBPUGZNd3FCcG5xMHctQ3A0OVh3YlVQZk1mTmdzWlJfT0VoekcwMGhSWkRYbXAtY2MxTDIzNzRFSEU4bkxYNWxUNmtfZTFaU2RqZ1lkTU0taHJ1ZnJZbUVFUkM1c3JmckVaRDl1aGN1MnBPVmJIUXdxdE5n?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
+          "summary": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws Tempo.co English",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmRjS3NVVy1acTIyNFdnWV9yeW1acjJUNXlqSV9Gekg5SFdvc09CcTdMV2FrTG5GR1FQN0JORlltQm5QTldjcDlUTUdLLTNCZ19IOVQxNFpfZEVVRjd5N0t2S2dvVGhMbVh2SlE3clc2QlFnWWwtZHBCc2ZYWTEtLTJHUVVSU3BTUFNNbmFlNExjaWFZeTVBWWlMZDdaWUtCR0xvcg?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Nvidia, Microsoft, OpenAI and Notion want AI agents to skip the repeat briefing - Digg",
+          "summary": "Nvidia, Microsoft, OpenAI and Notion want AI agents to skip the repeat briefing Digg",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YVUQ0MW44WC1zY1J5X3MyU0VfaWIxSWJYWWlFOE1nR2M2dk1ZUk05TVBFZURDMDhCM3pPa2ppaW12S3dw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Nvidia, Microsoft, OpenAI and Notion pledge shared standards for AI agents - MLQ.ai",
+          "summary": "Nvidia, Microsoft, OpenAI and Notion pledge shared standards for AI agents MLQ.ai",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmUyVW9jUGZnbjFFVUx0WjJfTTA2ZWx4VURFQkJucDY0cmNXdkV6ZVQxNEJHM1RGaE1pVjFzcUllZFdET2NYclVhVTQ2akR0NkdnZDc5TkJkLTgzdWNLLTRuYjdIZmpZNFhHWFM1Z0F6VTcxci1EZG8xTGh4MTJoaHZZUVY5djNHcGxjOTcxMXVpVXZBdE1qVw?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Publishers challenge OpenAI, Microsoft's fair use defence in copyright case over AI training - ETLegalWorld",
+          "summary": "Publishers challenge OpenAI, Microsoft's fair use defence in copyright case over AI training ETLegalWorld",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ2hJRXR6M1JGM3pzRUFGaFozYlVLNFgwT3N2dXhDalJTcWhnWW5wc1FCYVVHbkFpNkZ6U19kWnRnaThqUGlGNFhtUVN4N2VfTm5aaFcwVHlHeDJiTzBqVXQzcVJEVWRGMjBwRmRWODFaRFIwTlpiS2NxUjB4V1N4LVVQLVJpT1ZIbGp3SEdnTXE3UEhRTG5CN1JNRXRLNjVEak41MlBuRm1wM2FMejA0cnA3VDc5Y1cxRkxpeWdkYmR2LTVaa3VsQ3g3MW94WTFOMklnelRMbXBqenhjNng5dUtJMDY0UmViQmoxeFp0X3BOSF9z0gH6AUFVX3lxTFBSWWdOTHFXY2cxMGFVOVkwT0V5UEtvcGN3a3NZNTQyejBVUW9UeXhCbVJJS0RkMjNDWXF0U2lZYkxpMHl5ZlA2U1BfRjBIZC1BdUdDMzhhNUJ0a1JJaEd4dGU5emFuUzJMdWpibmdYUG5jRkt5YnlMV3lGZlM1U1kybTFaZERMR0YtSFJjSjJQWFlsYnlOVWp4dFRjNzZCYmw4VVhabXhZWEhXWm5zYk8tYjRTYmE4YnctYzJiQzdOdTkza1BWSkU5X0FRa0VfZDA4T0ZucExkcVplX0RyeWRlY1VJbWI2aFVheTBoYjdIR3ltQkV4YTVfWkE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs - CEO Economy",
+          "summary": "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs CEO Economy",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVXJEYl84WU94NmlCQzlhRUJIZHZpRkpKdmJIZWc1V0lTWlEweTIwQVc2cFh3Uk5uWURYT2xnQ0hvT0QzMWJLMEVYY2ZwcUxwbkJBMkJhOTdVc3lDYlFEQjVGQ2ktckNLa2JfWG41dmZTTi01UzU5dklDRDR1STFWS08ycFJUc0hnajhCSElHZnFPRU0?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
+          "summary": "Google Executives Tease Nano Banana 3, Its Latest Image Model OfficeChai",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnBOTTdXNmpxZnAtS2hhcUJOeUljaVJ2b2FnZE9IejhaaXE0eHhuaEpCS0xJTGI5eW1lRE5scXJVN3dFdXBkQS1LTWJCLWxtWndrQXhtZE52RUxHVUk1UlhjSzlQcHB5SmVxRl8wZU9fazV2c2I2SVl3Vk05blgtOGRKekM1ZW5LY2dERzBqaGc?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI and Anthropic reveal AI progress metrics but disagree on when to slow down - Gulf News",
+          "summary": "OpenAI and Anthropic reveal AI progress metrics but disagree on when to slow down Gulf News",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzVhSGdpSk5xbjFaSXA4ZV9ZZ0FhbkNCMVE3cGRsVUNRU3AxOWgteGpPa0FYVGFGVGFfMWx3TVI0MVEwSVJuVXdSYWxHX0NrN0ZYSnNpU1RNSzFUdHpjUjlKUDIxYk12THdVRFBzWnJPQ0haeWI2akI4dFg3R1dYWU4zcVo1UnlCaUpxRTRnbTRudXhic0Z5cXA1aktNRVlSWjZTTkRiNGNGMkRGWmNyU0VrQWpXZmlhbG9hY3ZhMVhvd2fSAdMBQVVfeXFMUGx5QUtGajRWWXZvbFZINnc4aGU2aFU0Rm8yeWFwZzk2Q1RqQnJaZVBnSm5BUm9ST2w5WGlPcEMyai0xdzhmQW1qbEpxWTNUdk9nZVdNQkFQY1RjWkN1RUlRR3pNUmhNWGNZQkIxUmZ5eGQyVHNJc3VuRE1BUU91M0FQYlJCejY0aGR3blhQcGQ0WnZuclo3MXhUUFhNTXd2SmcyX0pzaml0RkoyQW1CdUJpNWgtal82UFh2M28wVl9ad1F6LXpTeHBBM3F1VU1ZX242QQ?oc=5"
+        }
+      ],
+      "discordShort": [
+        "OpenAI, Nvidia And Microsoft Back Initiative To Connect AI Agents Across Platforms - Arise News",
+        "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
+        "Nvidia, Microsoft, OpenAI and Notion want AI agents to skip the repeat briefing - Digg",
+        "Nvidia, Microsoft, OpenAI and Notion pledge shared standards for AI agents - MLQ.ai",
+        "Publishers challenge OpenAI, Microsoft's fair use defence in copyright case over AI training - ETLegalWorld",
+        "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs - CEO Economy",
+        "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
+        "OpenAI and Anthropic reveal AI progress metrics but disagree on when to slow down - Gulf News"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: China Reportedly Targets Google's AI Models After OpenAI and Anthropic Crackdown - Sakshi Post",
@@ -2404,86 +2484,6 @@
         "From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems",
         "Self-Improving Training & Thinking",
         "Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Iterated creation, grading, and revision of data science projects by language models",
-        "Models & Products: Computational Phenomenology of Borderline Personality Disorder: A Comparative Evaluation of LLM-Simulated Expert Personas and Human Clinical Experts",
-        "AI Companies: Canva Affects 1,271 Employees As Meta, Microsoft And Google Offer Voluntary Exits Amid AI Push - The Logical Indian",
-        "AI Companies: After Microsoft and Google, now Meta offers voluntary exit packages to employees: Details - India TV News",
-        "AI Companies: Meta Offers Voluntary Exits to Employees, Follows Microsoft and Google - Gujarat Samachar"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Iterated creation, grading, and revision of data science projects by language models",
-          "summary": "arXiv:2611.05548v1 Announce Type: new Abstract: We evaluate the extent to which agentic AI models can complete an end-to-end data science project, and how this improves with feedback.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.05548"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Computational Phenomenology of Borderline Personality Disorder: A Comparative Evaluation of LLM-Simulated Expert Personas and Human Clinical Experts",
-          "summary": "arXiv:2508.19008v4 Announce Type: replace Abstract: Building on a human-led thematic analysis of clinical life-story interviews (> 150,000 words) with inpatients with Borderline Personality Disorder, this study examines the capacity of large language models (OpenAI's GPT, Google's Gemini, and Anthropic's Claude) to support qualitative clinical analysis.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2508.19008"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Canva Affects 1,271 Employees As Meta, Microsoft And Google Offer Voluntary Exits Amid AI Push - The Logical Indian",
-          "summary": "Canva Affects 1,271 Employees As Meta, Microsoft And Google Offer Voluntary Exits Amid AI Push The Logical Indian",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZREVOTUg5Nm9lUDlWanMzb25mMlJLMzIzWmdlcVBRUGFLaUVnd2dlVUpqQ2Y0WkJKd1JlemVCQ0tJUlNvbVJ1MlZxcVlTVVVTNVhvUVRkWE5yVS1JZ3lwOFp0MWV4c2xGSWdGSWFDMVFrdWw1am9fNlZDSkpNdw?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "After Microsoft and Google, now Meta offers voluntary exit packages to employees: Details - India TV News",
-          "summary": "After Microsoft and Google, now Meta offers voluntary exit packages to employees: Details India TV News",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVnd6aDA5VVh6aDktNXNDOFVJeVlzT3hBR3FmYnJRNEVZaVVPUXFhQWlNdm5QZ3VUaTRaVmdleWRKUVNOR0FudjlBUWZZLV85ZDdsbVFOaUtnb2dCQmktcW5FU1B6YjVldWdKcWJEbnQtWnNBbk9tcklmRkRXZ25NTTZfOTh6LUxmR0lwMHZrbmc0X2tpbmhKeGtSdGJQR1VnanB6QkdRUUVIdG10WXJybUFjX0RVZXkwM0l3UUx0aVp5TEl3eGVEZHozQm1hLTlBRlhDUzVwaXBIeXRYaDk3bjJqa1bSAeoBQVVfeXFMTUhIOTVEVTB5RWx3WDZTZmIxZEx2bVZIWmhRb21XNUZtd0YxaWJFWldkRjFqQ3VERnlYZlJYSVhoQmxTYXk5eWluQ1NBSEh5RXVvc0tvTTNoU3cyRXRGVXZvbmlnYXZOY0w1TnhKUGFZbFJNZ09vZ1JJbWM1MnQyaEgweHk5OHNOZTNUR3JsSWQ1TWk4S0Z6cHFnclpVWVBtanNMU0ZQMFpoOTRiRGtlX2ExenNKODJueE5yOEtyclV3OGZrWnNWbzFBVmxhYk9MQWRURXNtcDZtQkhaV253TGllWHVGOE5GSHBn?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Meta Offers Voluntary Exits to Employees, Follows Microsoft and Google - Gujarat Samachar",
-          "summary": "Meta Offers Voluntary Exits to Employees, Follows Microsoft and Google Gujarat Samachar",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSy1tQk5nRmhDZ3NOXzNidWJpRDlncENwVThlbUwzWTZ5MXNKOUsyMFlHXzlFUkllSkh3RzJJLXB6UWtBRTNERkZCaTBPVHR4Y21BYU01Z3FpV1B5cUJ4V2E0T19FYWc2VDhIZVZ3YnAzYTJTb1BvTVRaZnFxNng1TS1ZTGJJQlhPQ2xFOWJJM0RFWWduTUZkcUh4Nm43OU9KdXNZRUZ2RXlGRzN2SW1ZRVB0RHByLUw1MXdQSi1ubVRaNjhNSFFtZVRGM2thYnB3X3RnMkhMTkNFYVpNUHFqWEVOTUFsb0QtbnZrcERxQXVnQQ?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "After Google and Microsoft, Meta offers voluntary exit packages to employees: Report - Moneycontrol.com",
-          "summary": "After Google and Microsoft, Meta offers voluntary exit packages to employees: Report Moneycontrol.com",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQakM0SWw1UFRVem5ZQmtNbnlOVEJoMG1OSnZ6Y1pfTlQ0dTNCME1xU1ZGNGVrQ2ZFUkdRX2ViQnVBa0pjeTd6eDkwdWlDTENySThyMEZOOEk3QkNsZm16MGJiTG5LV1lnWnlaU3p3d0tGcDlrR0NTZ2hfWWlSaGo1Z294S2JIOENrOXdJc3JzNVNyUldYSzZZV3ZFNUFGSzNIQVNRSDZQTzV3ZDZwakFfTUI2RjhnZkoyNGtLaTk1V0xwM0htYnp0bFkxMW5zUkp2cm5uc1dsczYyVmJFTTFacHlwUdIB6AFBVV95cUxOb2haUE5qRi1lZ3RhcXR5aHFERncxTUw2T1VIMktwSjZvM0tNb0RsVS1LaGQyY1hGZzI0dGFsUDZNdC1HUS1jQW1Ta3EwNE9nUmdKYWZmTXU2MWREZmpKS1pZS1dDTGlSN0NPMGl0OVFzNlo1QlloRmhNYnBZTFFWVlBDaG11U18zU2Y0UmVLRlRCTEN3U0ZRX2U2WTQ3emJoWFd6d0ZnZHVoVjhmcmlzQmFaeVBvbDlwMm5EVnFRUGtKLWFPemZJbW5DZDZfbGV6THA2UjZkOTdraWl6OUpKbWJLTlNWWkZh?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Meta Joins Microsoft And Google In Offering Voluntary Exit Packages To Employees: Report - NDTV",
-          "summary": "Meta Joins Microsoft And Google In Offering Voluntary Exit Packages To Employees: Report NDTV",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkJXLWQ3eWF0aUZ6NXcxa0xXQTFyTU4yb3dkdUkwUWRUeWk5OElOYUwzMUYyWUdCT3hRYWllZ3RYbnRwcVVUdkROaGZRZFNOaGh0T2NmempVSFlDN2NqUEhyNXhBdDBGQzBiRnZLME04eXhYaUtkUUNMSWVFWkN3cGZ4U3BDT2F4TlNSTUV6TEg5dXFGV29YZkFoeXo2YVdwODBEejBMc0R0U04zbVdiaThFUERLU2pyQ1NiRms5aFY1ZFHSAcsBQVVfeXFMUDJmTTI4VWdDTzRZUGlxTkJjSG51M09sSEdVVjhLdklNd01DbC1ZUFFJRHBscHhFSWpOMjFkUkFzVVl2dTFDZDhYUnMyR0FSdFdmTm9fSkFIRVRwc3ZZV2tQSlItd3YxYkItdWhTMTVYUjRvZi0tV3JqYXZOMzdHTjEtZzlsWmxRT3o0NE5LdVlnZldOQklLN3RGT2k0STBQWE93WEw5NkdnYWxHSVBHMkI5YzZTWUwzOHVUYUFYcHllMHVEV3lkdUVKY0U?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Meta joins Microsoft and Google in offering voluntary exits to employees, report says - India Today",
-          "summary": "Meta joins Microsoft and Google in offering voluntary exits to employees, report says India Today",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVlhSmp2ZlhOWGQxdEtKLW43RWNjYzhKR0ZYb2tLMmFRZVlSc0RIRFQyU3hRTzNiQmJ2R2RXN3QwUl96SG9kcE8tNVJyWW80blNwSlNmTnlTNFFleVRIVDVsY3lnRy16b0dXZ2RqQXlGNms1aTZlSHhacVVmeW5OT0RlVVR0M2NBelFnOExuQng2dEhtZ3JqWDY4bTVWLWg3TV9BRF9jMlo4aVo2VHAxQ1F6OUo2M2NLQ3ExbG81T0VGb0FBQmFHX1hsdVlxT1BYb0NqdXdGVWxMZG1HMmfSAeMBQVVfeXFMTm02c0JRY0NVbG50Z05na0RxdGZ3N0JHQ2FJNGRmMWI2TTZRcEJGQ1N0LXdwdmVvNDh4NXFmbFU3NGZjWnJYYklVekljY05VVTB5QWlfa2gwS0Q3VlE4RVFiZTdwY2dOUFFVeVljVmY1NENyQ2pTQ2k2U0tkSUswWk9UMk1nSFZ1bkw5SGgwR1E5Uk1aY0h2bEdLbTdXa1RJMF83MGJaYUNSOXU0YkNuUFZWd09aMS1weUplVWpqaHVOZWJqWU1HN2hud1gxMk9CZ1k4RW5yWWktMmJ4NW04MW1RNE0?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Iterated creation, grading, and revision of data science projects by language models",
-        "Computational Phenomenology of Borderline Personality Disorder: A Comparative Evaluation of LLM-Simulated Expert Personas and Human Clinical Experts",
-        "Canva Affects 1,271 Employees As Meta, Microsoft And Google Offer Voluntary Exits Amid AI Push - The Logical Indian",
-        "After Microsoft and Google, now Meta offers voluntary exit packages to employees: Details - India TV News",
-        "Meta Offers Voluntary Exits to Employees, Follows Microsoft and Google - Gujarat Samachar",
-        "After Google and Microsoft, Meta offers voluntary exit packages to employees: Report - Moneycontrol.com",
-        "Meta Joins Microsoft And Google In Offering Voluntary Exit Packages To Employees: Report - NDTV",
-        "Meta joins Microsoft and Google in offering voluntary exits to employees, report says - India Today"
       ]
     }
   ]
