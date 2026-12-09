@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-08T17:15:19+08:00"
+    "lastUpdated": "2026-12-09T16:53:24+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "AI Companies: CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
+        "AI Companies: Why OpenAI, Google, Meta and xAI Are Getting Access to the CIA's Classified Intelligence on China - International Business Times, Singapore Edition",
+        "AI Companies: CIA Reportedly Briefing OpenAI, Google, Meta on China’s AI Push - JournalArta",
+        "Models & Products: OpenAI’s Brockman Says Dots Runs on Stronger Model Than Meta’s Muse - www.tokenpost.com",
+        "Models & Products: ‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots - Fortune"
+      ],
+      "stories": [
+        {
+          "category": "AI Companies",
+          "title": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
+          "summary": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A Benzinga",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMm0tUGhjZjFwY3BTZXMyX25IdGFDbXVwZHc1cno5R0JodTQ2RzlSMlpwT0pUc0JkS0NKMy1pMzBTcmxYbzJFYV9aalh6eHlEN1ZVcFYzR1RTaXFnZ2xZRnpFVUlOYWhtdjRCazF3a2thWDNxdG9PVUFJWHRibllic21LQW9tM003ajBtVkZWaHVZX1BseUM0cGZzc3BvRmZ5Y2Z3TUJCdEdDQ2xpelZLSGY5ODVHYWNaUXY0c213d29YYkd0TGlUc3V6Ri12ZVQ4MkZkcnk3Ml8wUjl5eGpZNzRHV1ZDdmRPWnRZcnE0dk8zYjhETGxPaW4wMVNhSzhsM2lQMkRPOS1SNU84VWVZZGV3YW9BNDJMeXVvc0hB?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Why OpenAI, Google, Meta and xAI Are Getting Access to the CIA's Classified Intelligence on China - International Business Times, Singapore Edition",
+          "summary": "Why OpenAI, Google, Meta and xAI Are Getting Access to the CIA's Classified Intelligence on China International Business Times, Singapore Edition",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmxiN2tFTV9MTHNvSUszVUx4WTdDREJBbHY5RVB3eE1YYWNndFZaRkp0UnJwQklqQ0dmOHU4QkViNGEzQTM2NGdmWW5oblh2dF9DZm1ONVhyUmZZVlRaVTBScjNrb01sVFAyMUJUbmxxamxxd011LVllRmp0OUhQNE9FazFGN3NkRkd6WFV1T3dNX3V3Vl9lbmdER1pKeTNJOFkzaXgxTEZSczQxMnc?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "CIA Reportedly Briefing OpenAI, Google, Meta on China’s AI Push - JournalArta",
+          "summary": "CIA Reportedly Briefing OpenAI, Google, Meta on China’s AI Push JournalArta",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZ1MnN3Tk9DMmdRWFM0aFVFa0tCaXNPS1pmSXp6UnNkYjJrb2d6YVdjYXY2YkFaVzZOaVljdlBpR1ctR0dtTDJfVFZCUEZrX0RCYmQzSnVzTkZjOVVRQThCZ1JJMk8tVTZGR2tCNVJRUDAzdmFYazJoVlN6VWFZemFIV1RxOFFtbExjY2ZjU3hUTU9hWk0zQnVUZms2Z3JpeGc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI’s Brockman Says Dots Runs on Stronger Model Than Meta’s Muse - www.tokenpost.com",
+          "summary": "OpenAI’s Brockman Says Dots Runs on Stronger Model Than Meta’s Muse www.tokenpost.com",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kQjJfd1VDQ2UwRUpXSWZCd2lxR08xeG1jZ2stUThlZUlzLWxLSGJxUHBWaHRZZ05OT1ZTR3UyVi16eTBOUDdRZGNiUklkT3M3STd4T3VvbmdsX1E?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots - Fortune",
+          "summary": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots Fortune",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind open-sources CellGemma biological foundation model for gene expression prediction - TechGig",
+          "summary": "Google DeepMind open-sources CellGemma biological foundation model for gene expression prediction TechGig",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXNuMzY4M09va3QzV3VHMnVmSG51bk1DaHpvZ3RKRTFrNjlkM2tZR2VBRFhtb2hDSjB1V0xqMFZYa2UxUHU4UlZOVjdlMF9WaU95WUVTWjVGX0xIZFBkNDMxNDByTkpzQUV3cHBwcERZSmNIdlFXLVctZmhhcUZsWDRhS0lsU01sSjhPZldtTXc0WlpuVk85UzJJc0E1NS1OTWk4SkhRejB4NFdHLVk4elJHN2VFXzZuVEN5cTdZdndSdUwzaUE3bHZtbE96eUJS0gHWAUFVX3lxTE1VTS1GZ0xOUzJFMUt0XzU3TThvdDd4bFZSWXFMRUZJRnpucVRtOGNyVkMtQWNqQUFDdGFJelVCU05HTEw0cUxoZkJ1aS10YURfVUtBWWVIT1RKb09vZmZVYmtXQzlfemp5MHkwUlhYMzMydjVlMmFOSHdjNXBsaFdEQ0NMd1BUeFlLWVczY01jbUVVLXJiOEhIRGRKYkNWUHYzR2h0LXdtWUJiQzlURkNCT3U5NkVNVkpfd2ZqdEFEQnRWTVl1X2lxaVpvTEkwR2dZWnZVMXc?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation - Fierce Healthcare",
+          "summary": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation Fierce Healthcare",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQclhRaS1HcEc0c0ZEM2lYNFhmNENzMnNOVDQ2eEFWNXpjeEpfSHhETjdfejBkNUhUTUJmNl9SV1BYNDJYaGtPMW9oNHFTR0RFTFdwZmZud0pLTUhWaGtKd0tPT1pMOUNSN1gyRkhxZ1FqM0NCcVZtSDlLLWpQdWpnY19XamJlYTNyT2hzcENIdjJHX0tyMjg0TW5QajRjMS1vdjdZY2l3NExLcEVPSmcxdG42SWpBN3pvR25ibWMwNXc?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember - Yahoo Finance",
+          "summary": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember Yahoo Finance",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWC1OU1BNbzhlR1Zkc1U0bklnTFYxcFJ6aWswM2Jad0Rqc2plU0ZyNllPckw0QjlRbVJtb0NsRnpRd21yR2Z1amV4emt6MHoyUVo4ZWdsUFpBdXpTLWIxVGRvWUliUGtvMnJfOHJfYVJscmFjS3BtdHpNclRELTVLOGl6Ry1sWVpISGZQWDVaaFFfejZzWnpEbVdQY3E1YUItNDA2TzhtVWtpeFdrM2FvYmw2TlpnTjFtekV3bmx2S2ZVUHBBZks4?oc=5"
+        }
+      ],
+      "discordShort": [
+        "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
+        "Why OpenAI, Google, Meta and xAI Are Getting Access to the CIA's Classified Intelligence on China - International Business Times, Singapore Edition",
+        "CIA Reportedly Briefing OpenAI, Google, Meta on China’s AI Push - JournalArta",
+        "OpenAI’s Brockman Says Dots Runs on Stronger Model Than Meta’s Muse - www.tokenpost.com",
+        "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots - Fortune",
+        "Google DeepMind open-sources CellGemma biological foundation model for gene expression prediction - TechGig",
+        "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation - Fierce Healthcare",
+        "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember - Yahoo Finance"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: OpenAI, Nvidia And Microsoft Back Initiative To Connect AI Agents Across Platforms - Arise News",
@@ -2404,86 +2484,6 @@
         "Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
         "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
         "Google Reveals $548M Qualcomm Stake From AI Acquisition as Nvidia Chip Rivalry Grows - Coinpaper"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-        "Industry & Funding: OpenAI, Google, Meta Face 5 State Levers on AI Data Centers - FourWeekMBA",
-        "Models & Products: Redacting Personal Data: A Speed and Accuracy Comparison of Regex, Presidio and Hybrid Designs",
-        "Policy & Regulation: WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
-        "Policy & Regulation: ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-          "summary": "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup Stocktwits",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUi1rTmdESUx0bHNtd3BaSFpHTVVNR2UwMkx1TjRpUW9fcFlZb1ZMRDlyMEgta0VsbDB5MVpSakhWZjE4dEdRcGpDY3JwRkhWb2NTcUJxbWhJdFNhZk81a3VrU2hNQVB3V3FMV1J6RWZPdnB6eFVjdE9aRmNKa2dpY3F1UDNyN3FxV1daN0M1U2VIU29CMkcwZi1JMHF2MmROOGxwanpiU2xuSFpjQ0FWdUxHTzhTLXZYcTVXVXllNmhnSG9odExfUDZCVWNMVEE?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "OpenAI, Google, Meta Face 5 State Levers on AI Data Centers - FourWeekMBA",
-          "summary": "OpenAI, Google, Meta Face 5 State Levers on AI Data Centers FourWeekMBA",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmEtaEhIYVNDdzhBcmJBc1I2aVUySEh6anlucEYyVVN5REQzbHFRNERtTkdIdnV1VUU2N2QyVDlrOS1qNkV4ODJZeGQxMWU4UTcxZ21lMWVaM3ZGYS1HcXJINnpWZkgzWV9HeDZHT3pOUTBFOUZpREUzUldvMnRBUFl6RFZROUdzVGxOZmpB?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Redacting Personal Data: A Speed and Accuracy Comparison of Regex, Presidio and Hybrid Designs",
-          "summary": "arXiv:2611.07633v1 Announce Type: new Abstract: Many enterprise projects now pass free text to large language models (LLMs), and that text often contains personally identifiable information (PII) such as names, phone numbers, email addresses, home addresses and dates of birth.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.07633"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
-          "summary": "arXiv:2611.07392v1 Announce Type: cross Abstract: We present \\textbf{WeLM-Image}, a unified image foundation model that integrates multimodal understanding into text-to-image generation, instruction-guided editing, and multi-reference synthesis.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.07392"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks",
-          "summary": "arXiv:2510.02677v2 Announce Type: replace Abstract: As vision-language models (VLMs) gain prominence, their multimodal interfaces also introduce new safety vulnerabilities, making the safety evaluation challenging and critical.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2510.02677"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems",
-          "summary": "arXiv:2608.06112v2 Announce Type: replace Abstract: Hospitals are rapidly adopting artificial intelligence for triage, imaging, scheduling etc., yet most deployments remain isolated point solutions locked inside departmental silos, resulting in duplicated effort, hidden risks, and unrealized enterprise value.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2608.06112"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Self-Improving Training & Thinking",
-          "summary": "arXiv:2601.21343v4 Announce Type: replace-cross Abstract: Large language models are classically trained in stages: pretraining on raw text followed by post-training for instruction following and reasoning.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2601.21343"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation",
-          "summary": "arXiv:2606.09864v3 Announce Type: replace-cross Abstract: Key-value (KV) cache quantization is widely used to reduce LLM inference memory, yet existing evaluations focus only on perplexity and accuracy without assessing the safety impact.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2606.09864"
-        }
-      ],
-      "discordShort": [
-        "ORCL Stock Gains After Google’s Gemini Joins Meta, OpenAI, xAI In Oracle’s AI Model Lineup - Stocktwits",
-        "OpenAI, Google, Meta Face 5 State Levers on AI Data Centers - FourWeekMBA",
-        "Redacting Personal Data: A Speed and Accuracy Comparison of Regex, Presidio and Hybrid Designs",
-        "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
-        "ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks",
-        "From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems",
-        "Self-Improving Training & Thinking",
-        "Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation"
       ]
     }
   ]
