@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-09T16:53:24+08:00"
+    "lastUpdated": "2026-12-10T20:21:42+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "AI Companies: The AI Arms Race: Can Google and Meta Outlast OpenAI and Anthropic? - The Acquirer's Multiple",
+        "AI Companies: CIA shares secret intelligence with OpenAI, Anthropic, Google, Meta and xAI - Pasquale Pillitteri",
+        "Models & Products: Shared roots, national divides: Mapping the commercial data supply network for large language models",
+        "Research & Open Source: HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+        "Models & Products: Google unveils AI agent for daily tasks to rival Meta Muse, OpenAI Dots - Inshorts"
+      ],
+      "stories": [
+        {
+          "category": "AI Companies",
+          "title": "The AI Arms Race: Can Google and Meta Outlast OpenAI and Anthropic? - The Acquirer's Multiple",
+          "summary": "The AI Arms Race: Can Google and Meta Outlast OpenAI and Anthropic?",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmhkTmN0ejJiVk1tb3NSY1M1SVlKbW9ja2VaOWRRclFKSGtMcXprbzNmTzZxaGhwU1gtRTV0Szk0NXgyUVZITGZRS05vU1ZSVTNhdnY1aWtoaTIzSjJadVk2NzlSZFE0ZmJyM1I5d3ZERUZXcHlyV3hWclRNelk0MGN5NUFxS3F3T1hnc2JveUNlb3pGWTlpOXFKMVdKUkszNFJ5alhUZw?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "CIA shares secret intelligence with OpenAI, Anthropic, Google, Meta and xAI - Pasquale Pillitteri",
+          "summary": "CIA shares secret intelligence with OpenAI, Anthropic, Google, Meta and xAI Pasquale Pillitteri",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0kxbU5aQ2RUS1FGclhEWUJ1aTkwNUNGQVRRLXhIOVFyVm1EMEVCOXJKM0s2T2gwWHFnY1lKTmZ1WWczTUE3OEg5dGdJR1QxMmRONVpORGJtcmpXcVV2TFJfRERSeV91cHFfanZVaDRuZk5UOEhUa3pkSml0TGpOaTdlcTRJSUNQVldpckJMT0NnRWRoZE5DMFZuY3FPRWtQMk9FRUhSQWpsMVU?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+          "summary": "arXiv:2612.15301v1 Announce Type: new Abstract: The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.15301"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+          "summary": "arXiv:2612.15368v1 Announce Type: new Abstract: Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files.",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://arxiv.org/abs/2612.15368"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google unveils AI agent for daily tasks to rival Meta Muse, OpenAI Dots - Inshorts",
+          "summary": "Google unveils AI agent for daily tasks to rival Meta Muse, OpenAI Dots Inshorts",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3BVR0tBMVdPSnVDdWx3OV9ZcXdBaWxWSmxvVUFwYm1KNHpmOGJGNXpSOW1yajVWRlRQMDlLdndTdWt6Vm5xdkZKR0pMMThRN0cwcmIyNW5sSXBCZnJJd09DM2pjb01ObjBEOEs3Ykx1M2xfemQxajh0UnhCZ2xWSlY0UnZ3R3lOYkR6SUEyclUzZWNhQnJCRmM5TlNfQkRuc2xCeHltSUpjNldON2hmclZNZDM?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google Takes On Metas Muse & OpenAIs Dots With Gemini Minis AI Agents For Workspace - Free Press Journal",
+          "summary": "Google Takes On Metas Muse & OpenAIs Dots With Gemini Minis AI Agents For Workspace Free Press Journal",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObHpwWFZqWi16eWxtTVNreWRmUTRqejl3d1c2VUJoTGZhYTk5MTRtb2ZRLWtJUkpGdzZaOEUxaXZ4MUJjb2xaajhvRWh3d1RuY1B4R19xTVZZMnpHbXVlTzkxN005LWZmc3llUGZ1ZUlqTk0xN0RNSVhzbFFReVpkMU5LejRMOW5aLWJRbHgyUzhtT1M3aHdRUzVMYnY4aURTRTdiS0lrYVBzV3phcUZlVzEyMzFlaWlZclHSAb8BQVVfeXFMTmtaYUZwakxpei1qeHVYeU5yYnVoRmRrRFRsVG5IZWZOZlpiR2h1MnMtWFBYMlVDUU1ETlBqT1BQLV9ZTXZncHQ4SlhJelR1U2Z0MHhUVjkxcHZnT2NNQklrLTd6RUdEWi1DOGFOQnZuamdSVVhKY0VBN0pZRk5pR0M1ZHB2YWRCTmtmaFRxM1VBdW4xNnA2ZG9fSVpZeWhwVDFGZHYydHJxOXlMTDdZNDlwNjdScnJ3aXR0R3didGs?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google Launches Minis to Take on Meta Muse and OpenAI Dots - The Hans India",
+          "summary": "Google Launches Minis to Take on Meta Muse and OpenAI Dots The Hans India",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkhxU2I3alhoTTFqZ3pxaS1xSTQxTFFOQy1TZExzNFIzS0lXVWZXSmw2NlFSdDNkel8tX0plRkRvdC1vZkFRd2thY0hfUmE1dVp5Y2lfX3lIaWdZZDgxZ3otaWMxM1AtOWdIcmtPVUp0NGdEMklSOHFRX1RTWnBUU3RZV3N5U2ZxQ1loTkVhamtGVUJjQ2NscUJjSzBCdnp2VFdqQ2FNVdIBpwFBVV95cUxNNkhxU2I3alhoTTFqZ3pxaS1xSTQxTFFOQy1TZExzNFIzS0lXVWZXSmw2NlFSdDNkel8tX0plRkRvdC1vZkFRd2thY0hfUmE1dVp5Y2lfX3lIaWdZZDgxZ3otaWMxM1AtOWdIcmtPVUp0NGdEMklSOHFRX1RTWnBUU3RZV3N5U2ZxQ1loTkVhamtGVUJjQ2NscUJjSzBCdnp2VFdqQ2FNVQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google takes on Meta Muse and OpenAI Dots with Minis AI Agents: Here is how they work - Digit",
+          "summary": "Google takes on Meta Muse and OpenAI Dots with Minis AI Agents: Here is how they work Digit",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjFaRjhJYkFyMnVleW9BZEV4YWRvVFFlb3RLOW9ZZmlfNTJyWHBqekNBVzY3RzdEMHJ3dkJsOU9kUDFlSFMwRWNzYUNhNno5SDV5S20yZHRpSkJzTzdPQ1FkLU0tVVdYd0tidVliRTBOVDhkZmpSWVhyaWF4bkJXTnREUTVPVS1xMDV4dTNuaXJDclBmSG5PUjN5S19YUU9YUHdQNnVqc05kZk1xeTM2YjFCTzRwbTNrTU93UUY4QnXSAccBQVVfeXFMT2U5bjZvZ2pDanY5TTJYTlh4bGJ6R2NOUTRhQWZGSGRSVXg3ZkQ4bHR4aEJqdHVKMmJ6Si02aEE0T0M0V2k1MHlhNGZxNGRLRDZQMFU2LWk2WFF1VHJlTjdWbFFKczBlaHNkMENNTlUxOGdRLW5EUnJyZTNqbVlDVTE0S1ZUMWhNUzJuaUl5S2RZcExpd3NVanJMWE9KaEtmcFZMRmtjb09hTFhMVDROV3paVXhrSm9YUzR6RzJqRGR0bEdJLXUzbw?oc=5"
+        }
+      ],
+      "discordShort": [
+        "The AI Arms Race: Can Google and Meta Outlast OpenAI and Anthropic? - The Acquirer's Multiple",
+        "CIA shares secret intelligence with OpenAI, Anthropic, Google, Meta and xAI - Pasquale Pillitteri",
+        "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+        "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+        "Google unveils AI agent for daily tasks to rival Meta Muse, OpenAI Dots - Inshorts",
+        "Google Takes On Metas Muse & OpenAIs Dots With Gemini Minis AI Agents For Workspace - Free Press Journal",
+        "Google Launches Minis to Take on Meta Muse and OpenAI Dots - The Hans India",
+        "Google takes on Meta Muse and OpenAI Dots with Minis AI Agents: Here is how they work - Digit"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "AI Companies: CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
@@ -2404,86 +2484,6 @@
         "Stanford and Google DeepMind build TURTLE to make AI benchmarks evolve - Crypto Briefing",
         "Apple CEO Pushes Siri Agent Overhaul to Match OpenAI, Meta - The Tech Buzz",
         "Microsoft Cut Some AI Caps 90%; Meta Claude Code Users Halve - FourWeekMBA"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "AI Companies: Why AGI’s Fuzzy Definition Matters for Investors Betting on Google, Meta, and Microsoft - Barchart.com",
-        "Policy & Regulation: Snap, Meta, Google Face Child Safety Lawsuits as AI Expands - The Tech Buzz",
-        "Models & Products: Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-        "AI Companies: Google, Meta and Microsoft offer voluntary exits - News Karnataka",
-        "AI Companies: Jefferies: Google, Meta, Peers’ $202B Capex May Have Peaked - FourWeekMBA"
-      ],
-      "stories": [
-        {
-          "category": "AI Companies",
-          "title": "Why AGI’s Fuzzy Definition Matters for Investors Betting on Google, Meta, and Microsoft - Barchart.com",
-          "summary": "Why AGI’s Fuzzy Definition Matters for Investors Betting on Google, Meta, and Microsoft Barchart.com",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZjcxQzNtU1VyZDZud0dzRE9qcTFsSlJVZ0RZQmZlcG9QLUhqalpfaEFXZjAxUy0td2c4dVA5aVhTdVUyNFRWb1M4dGt4UmdQYWpTOC1zQzlhcFc0ZzBwWXk4OGRHQWNTM1dqeXpfUGY5RExIcHRyUmxBUE9JWHdiU2c0OHN0VDJycVdNMjM5UU4wS1BfRnVtQjA3SDlTRGJnOTZJaVhvemx6TDNraXF6YV9HOC1JWnhwS2xRQXVRMVBXVUFnWVJB?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Snap, Meta, Google Face Child Safety Lawsuits as AI Expands - The Tech Buzz",
-          "summary": "Snap, Meta, Google Face Child Safety Lawsuits as AI Expands The Tech Buzz",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkJzR1A5ZzNZZV8zVGZYZ3pOZXRweUhMRkQzOFZEMmlwSkFibXczRF94Q3ctUFAzYkl6YXItTXlpUnNnNVNLTGhzUENjbGdvVHdXaU5hUUdnc1owMW1jQ0l0ZHd6di1nMzU3d0lWbFZObS1tU2FDT3I3U29sWXVvcmJrM3BFalZVclJwbE9yUlB3UDR3?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-          "summary": "Google News: frontier labs reported this AI-related development within the latest monitoring window.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXJDc1N3VmNFZlpBQ2ZhREdsemZQaFlLZC1BTnNQX21mR1RuQW5GTDY2NHBwd05USzcyRXZ1QVFuVk1QZmhDcXlaeWEwV3lKbkhpa3NZQzlac2MtbVlQbEVTNVR3RGNudVE5aE1VTUdxUVhraDlZRkhUWVdmSmc3NGRWNzRyLTNHVENuQ1dsTkJtaDFOa0doaXBaUEFkQmE4SHI1V2NiUG1ZQnBWNXhnU0xkeHBUaFp3RTVRZGRHYVdENktwNHBnWFdXbGZLc3paVEJzREN3Q0xuRG9fXzBjSTBBUk9mVWx1VWpOTWxtTGQ3M1dWZnhtWTFMem8?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google, Meta and Microsoft offer voluntary exits - News Karnataka",
-          "summary": "Google, Meta and Microsoft offer voluntary exits News Karnataka",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFdabjNVNFRmT19iVHFJcU1DdndTOG1EWXcxZzVod0RJWHNZTTF3V2pFVU0wUEt1TmhGWXoxNzdSRlhMZ2g4VXdFM1RIMHcxbG1VaFZuVzQ2NjVXZ1VtQkFoOUd3WGV0Sml0SlZYNFAtMjVBSWVzUDh4Z2d1dXZ4cTlMNUJTQmhyVkZZTXppN0VKcGZQdGdCOXNB?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Jefferies: Google, Meta, Peers’ $202B Capex May Have Peaked - FourWeekMBA",
-          "summary": "Jefferies: Google, Meta, Peers’ $202B Capex May Have Peaked FourWeekMBA",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONElfRVhnOEFaRUxSTmkxQkZSaVhrNFVRMXVxMjViWDNvR3BEZl96aXZVMHFsMlhHMzhoWmRTeFh1MGZzRjJhMk94YWtHNE50ZzI2YzdoUDJ6VDg5RXdpV1lsNDBZWkZlN3l5clEwUm5iLUd2OHdzSzAzcWlqbEstSWhRcGVjaDlyTXc?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
-          "summary": "Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Microsoft, Apple, Meta and others Yahoo Tech",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNXzdUTzFhNUxQbXF4MzFPVUNkekFpYkpwdkhDRnNYaldpMGxQdHloUkRSREtfRDVEMzJtU25ISUozZFN2SF9DN3V1RHRSRUJMU1oxRlVPQlQzZE5sekpCWDlrd1U4NVA0eDE4eVNlRWJxUGM4d3BweUhDWnpHSTRzTHhGaU50bjhYYlkyWVZMOWRQTTFSU0dzMUs4NDg3ak1NOVJ3eFF5Mm41RU45cnhxcmRaNHFIN0N5ZGkwdUhKQVN4eE83cWZmUU5fQlU4cTU1NS1rOEFrRzJYYjAzVnhac0NjbVBHSktkdlQ4NnhfSnlmRHJEdTV2TEhpSTNtMXdSVUxN?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
-          "summary": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth BigGo Finance",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Google Reveals $548M Qualcomm Stake From AI Acquisition as Nvidia Chip Rivalry Grows - Coinpaper",
-          "summary": "Google Reveals $548M Qualcomm Stake From AI Acquisition as Nvidia Chip Rivalry Grows Coinpaper",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFpUejNnWWRQdVZIdFIyaVdNX3V3al9Ic3RsZkxBUWhDVDIteHhJaGJ0S3gzWXlfdWtKcEFZLUdBZzZ4YWY2aXB5bVF3VXFqdDhGcW90dHZZVlhjSUQyaEtWczQ4X1Y3d3BVMVZwSjRZTkx2X2UtYk53Z2Y4UkpDNVRzZi1HS1RUSGlmYkpVRU40QXBLSVdtVlVrVzZWQUdXYWIxV3hNQWF5M0NLeUdqa2ZR?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Why AGI’s Fuzzy Definition Matters for Investors Betting on Google, Meta, and Microsoft - Barchart.com",
-        "Snap, Meta, Google Face Child Safety Lawsuits as AI Expands - The Tech Buzz",
-        "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-        "Google, Meta and Microsoft offer voluntary exits - News Karnataka",
-        "Jefferies: Google, Meta, Peers’ $202B Capex May Have Peaked - FourWeekMBA",
-        "Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
-        "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
-        "Google Reveals $548M Qualcomm Stake From AI Acquisition as Nvidia Chip Rivalry Grows - Coinpaper"
       ]
     }
   ]
