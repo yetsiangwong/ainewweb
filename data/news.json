@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-10T20:21:42+08:00"
+    "lastUpdated": "2026-12-11T21:02:01+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Industry & Funding: Anthropic CEO Dario Amodei Rips NVIDIA and Meta Over AI Safety Denial - TechJuice",
+        "AI Companies: Where OpenAI, Anthropic and Google DeepMind Hire From: Google Supplied 770 OpenAI Staff and 313 at Anthropic - FourWeekMBA",
+        "Models & Products: Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+        "Models & Products: Consensus-Gated Lateral Prompting for Mathematical Discovery",
+        "Policy & Regulation: Real-Time VLAs with World Model Foresight"
+      ],
+      "stories": [
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic CEO Dario Amodei Rips NVIDIA and Meta Over AI Safety Denial - TechJuice",
+          "summary": "Anthropic CEO Dario Amodei Rips NVIDIA and Meta Over AI Safety Denial TechJuice",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zRDgtVVJhVEZ6N1EzUTZORnV6UVA1M1kxOVl5bEVFSXFpZk1WUE92N0Y4enBJY0dGUTN6NFpBZkpYak00Tlh5SkZiSm5BVV9lX1VCSHpsNHVSWVo4bjRsSXYyQ1dfVlpFd1A0LXVZTl9DNHFJUXY1S3ItRzZCZw?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Where OpenAI, Anthropic and Google DeepMind Hire From: Google Supplied 770 OpenAI Staff and 313 at Anthropic - FourWeekMBA",
+          "summary": "Where OpenAI, Anthropic and Google DeepMind Hire From: Google Supplied 770 OpenAI Staff and 313 at Anthropic FourWeekMBA",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHlZenpmRHJDSUNqLVdVMnAxRFJ4aXNnS0NnbU1jTXNLUFAyTVFSSXppeTJnblE0VVhkY1VQbXlHYlVMQTZ0OTUxMGZTY1hMUi1PUnVrUmlGUlpLVU5LeXA1TzY5QzQ1am14WkdOMWYwTTl6S3ZBLWpzQU5WYVJIS2hjYlRrWE0?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+          "summary": "arXiv:2612.16953v1 Announce Type: new Abstract: Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.16953"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+          "summary": "arXiv:2612.17067v1 Announce Type: new Abstract: Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quaranti",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.17067"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Real-Time VLAs with World Model Foresight",
+          "summary": "arXiv:2612.17132v1 Announce Type: cross Abstract: The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.17132"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
+          "summary": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches Yahoo Finance",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFpaNDA5ZzRscDhDMXYzZ1l1SXFyTVFlVnpHVFlRNHZTejREenZTMElhck5Ra3hBMkZuV1UwV3RsbmhsVW9PTkRET25aM0Y3azJ5Z1I2blgwNUFuOUcyOFNSYjVOejNrQmhrX3ZiTVo0WGFmeHJqWUVCWFd3Q0JUVlNieEVkTzl4by03aXgtbWtDVkdXaEZ3U3FTT04xOW5kdGc?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic CEO Criticizes Nvidia’s Huang and Meta’s Zuckerberg as Company Raises AI Risk Assessment - TipRanks",
+          "summary": "Anthropic CEO Criticizes Nvidia’s Huang and Meta’s Zuckerberg as Company Raises AI Risk Assessment TipRanks",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2lRVmx4eEE1U085eXFnN085MWd4MHl5YUZZMmJBdnFpaGtXc3A1blExdTRvTW5CYVp6ekZ0dklBZnVnV2EtR0c2bDhtX2J3cG8tTHgxVUFOTlZ6eUtYUlJuSWU1RUZpX2lWb3lfZjUxU1JfUHlhSnZ6WmRwLWRUOEd2OFdBdjdZcTFEVk1pTFNKTEZDU2stYmdLUVB0VHNYVDhPV3poYjVINjFKOWx6NEZ4X18xWTZkcWtMM3F4ZDdfc1l6?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic Raises AI Risk Rating, Criticizes Nvidia and Meta Leaders (NVDA, META) - GuruFocus",
+          "summary": "Anthropic Raises AI Risk Rating, Criticizes Nvidia and Meta Leaders (NVDA, META) GuruFocus",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY19CeWdxUlA1ZWgzN0xLM0lHaUZPUUd3eHNFZlFJemJGRlJnR29QcEI0b3F6dkpoenV4ck9vank1TGpYSTZBREhxUnVkek9jTDBsNkJ1UjgzeTZhYV8wWThGWmEwUktVVS1DdTFPTFNGTnk2VjU0eDBjYUhuSzh0NVE5SU4tZ2U3SGJ2R05lcGJzYW1kdjk3NExNXzV5WGVkOG04MW9FbTZ0dTdCLTFZaUNFZl90UQ?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Anthropic CEO Dario Amodei Rips NVIDIA and Meta Over AI Safety Denial - TechJuice",
+        "Where OpenAI, Anthropic and Google DeepMind Hire From: Google Supplied 770 OpenAI Staff and 313 at Anthropic - FourWeekMBA",
+        "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+        "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+        "Real-Time VLAs with World Model Foresight",
+        "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
+        "Anthropic CEO Criticizes Nvidia’s Huang and Meta’s Zuckerberg as Company Raises AI Risk Assessment - TipRanks",
+        "Anthropic Raises AI Risk Rating, Criticizes Nvidia and Meta Leaders (NVDA, META) - GuruFocus"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "AI Companies: The AI Arms Race: Can Google and Meta Outlast OpenAI and Anthropic? - The Acquirer's Multiple",
@@ -2404,86 +2484,6 @@
         "Australia to launch AI safety regulator after OpenAI's breach of a government portal - New Haven Register",
         "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure - WIRED",
         "Google DeepMind AI agents reduce costs for attacking 1024-bit RSA keys - TechGig"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: OpenAI, Anthropic reveal new AI models, products in week 45 of 2026 - Crypto Briefing",
-        "Models & Products: Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-        "Policy & Regulation: NVIDIA Vice President of Applied Research: \"Expanding AI Model Development Collaboration with Naver\" - 머니투데이",
-        "Industry & Funding: OpenAI Valuation Hits $1.25 Trillion in New Funding Round - PYMNTS.com",
-        "Models & Products: Samsung, Google to launch AI glasses in December, challenging Meta's dominance - 헤럴드경제"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "OpenAI, Anthropic reveal new AI models, products in week 45 of 2026 - Crypto Briefing",
-          "summary": "OpenAI, Anthropic reveal new AI models, products in week 45 of 2026 Crypto Briefing",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEcwQy13ZEtsMDZRcXhNb2NWTGtzUGpObVh2V3BZMzg3ZFBzUTdLbVVjYXIybVJ0eWxCc0Q0ZHpKSF9lNGxuZjBvUTItTVg3TDlrSmRNSVp6d1RQSTVwQVdCNUlHd1E0RFM5VVRacTNiMXRzWHBWY3lJM2FIOHVzWUl1Z3JpdG5pMXJQVzh6Qi1XeDBpUjlhMg?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-          "summary": "Google News: frontier labs reported this AI-related development within the latest monitoring window.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXJDc1N3VmNFZlpBQ2ZhREdsemZQaFlLZC1BTnNQX21mR1RuQW5GTDY2NHBwd05USzcyRXZ1QVFuVk1QZmhDcXlaeWEwV3lKbkhpa3NZQzlac2MtbVlQbEVTNVR3RGNudVE5aE1VTUdxUVhraDlZRkhUWVdmSmc3NGRWNzRyLTNHVENuQ1dsTkJtaDFOa0doaXBaUEFkQmE4SHI1V2NiUG1ZQnBWNXhnU0xkeHBUaFp3RTVRZGRHYVdENktwNHBnWFdXbGZLc3paVEJzREN3Q0xuRG9fXzBjSTBBUk9mVWx1VWpOTWxtTGQ3M1dWZnhtWTFMem8?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "NVIDIA Vice President of Applied Research: \"Expanding AI Model Development Collaboration with Naver\" - 머니투데이",
-          "summary": "NVIDIA Vice President of Applied Research: \"Expanding AI Model Development Collaboration with Naver\" 머니투데이",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96em44TVdmU0dQRnF6SmV4bjBWcEdEdVZ1SlRiQ2NNRzZ6OWpjdG1jczBFYng2ZDUwa2lxTzdla3c4bDJlcDJOYjN0WEdfZTh0Wm1sbW1TOGhNcmJVSUNybllCYm9lSmRnM2lJ?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "OpenAI Valuation Hits $1.25 Trillion in New Funding Round - PYMNTS.com",
-          "summary": "OpenAI Valuation Hits $1.25 Trillion in New Funding Round PYMNTS.com",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0FRR1p0bktGRUNxcjdhcmRhdXN6MUlTWl83cnloMnlJMWxHbk0wV3dBVzVPWlZtWXl2ZzgwUm1HTGtHZ2NIbEc4Q1FxbWVvX2FKOUpSeFRkZlNjRFFOY1BwUzFSaHNISDBDeE1rUGZqSTQ1bWV6Tm1qbW9JM3V3TkxZTTg3aWJmdGUwMUJzbnVNbk1iODNlak9uTlFmY1lHRVJOenBrME8yYlFPcV9HSWdKUnc?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Samsung, Google to launch AI glasses in December, challenging Meta's dominance - 헤럴드경제",
-          "summary": "Samsung, Google to launch AI glasses in December, challenging Meta's dominance 헤럴드경제",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZnpCYVBkbTlkMUdKaUZybXhjaFREX1RXT05UMHEwemRtQk9EQ0ZxQzZvdUw0em1yUVVjYXMwSGszS3F2VFpCTDFBNEhYazdEMkw5cHo0MA?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Stanford and Google DeepMind build TURTLE to make AI benchmarks evolve - Crypto Briefing",
-          "summary": "Stanford and Google DeepMind build TURTLE to make AI benchmarks evolve Crypto Briefing",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWERxSzFFWHRWc2ZTc2xwdWJHT0NENDFSeUY4OEZDTEF3SDI1RmxjVlVrTzdVR1hFT1VmQ2stYzFHUDVVRzJSMDRmVG9yWUlMaGpxMk5XVENKQ1R0S2FaaUJlUHpNaXpKZ2VBT1BPRmdfY01jdzJoV1I4THNrMGlPeQ?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple CEO Pushes Siri Agent Overhaul to Match OpenAI, Meta - The Tech Buzz",
-          "summary": "Apple CEO Pushes Siri Agent Overhaul to Match OpenAI, Meta The Tech Buzz",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUdYYnk2dHM3Sk9sSVBtZFpRZnFFN0R5Z1J2eVI5WmFva0xRVXl6c0tJR0ZESWJNOVBkQjhtUzNYdWFfUm43REx4eThSa2R4X1VwOTB0bXd1OTFmUHlpWVJPRnhVYy1mdi02anU4cUN4MVFNWkdMRTExY1lGbnBLeXJkWG1ybXdRa3dlLTZYSTVqRzI0?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Microsoft Cut Some AI Caps 90%; Meta Claude Code Users Halve - FourWeekMBA",
-          "summary": "Microsoft Cut Some AI Caps 90%; Meta Claude Code Users Halve FourWeekMBA",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzSG5qMFpyd25BMDZXVG45ZFVpQlB3RWRRTm10dlVSSDFCRFoyVjZfZ2dtcDk4bnQwVFFreWRhaWQ2b3lPbGNzZnZqeUF2c21IZWIzREdXZUVOeFBtVWpEblNzYlpHdngxeWhIWHhJclJoOTBDdHd2T0VpeUhITi1DVlg1bnJtNDhfSWJFdw?oc=5"
-        }
-      ],
-      "discordShort": [
-        "OpenAI, Anthropic reveal new AI models, products in week 45 of 2026 - Crypto Briefing",
-        "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-        "NVIDIA Vice President of Applied Research: \"Expanding AI Model Development Collaboration with Naver\" - 머니투데이",
-        "OpenAI Valuation Hits $1.25 Trillion in New Funding Round - PYMNTS.com",
-        "Samsung, Google to launch AI glasses in December, challenging Meta's dominance - 헤럴드경제",
-        "Stanford and Google DeepMind build TURTLE to make AI benchmarks evolve - Crypto Briefing",
-        "Apple CEO Pushes Siri Agent Overhaul to Match OpenAI, Meta - The Tech Buzz",
-        "Microsoft Cut Some AI Caps 90%; Meta Claude Code Users Halve - FourWeekMBA"
       ]
     }
   ]
