@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-11T21:02:01+08:00"
+    "lastUpdated": "2026-12-12T21:11:12+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
+        "Industry & Funding: U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ",
+        "Models & Products: OpenAI launches new model amid growing calls to slow AI race - Tech Xplore",
+        "Industry & Funding: Nscale halts work on Anthropic data center over funding crunch - Communications Today",
+        "Risk, Safety & Copyright: 'Safety needs to catch up': Microsoft head says of AI risks - THIRTEEN - New York Public Media"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
+          "summary": "US Senate passes funding bill that also gives Trump control over Copyright Office Reuters",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ",
+          "summary": "Google News: global AI reported this AI-related development within the latest monitoring window.",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore",
+          "summary": "OpenAI launches new model amid growing calls to slow AI race Tech Xplore",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Nscale halts work on Anthropic data center over funding crunch - Communications Today",
+          "summary": "Nscale halts work on Anthropic data center over funding crunch Communications Today",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWFkaVVwaEhLX3NFM3hyLUp5eFg1VDhlaGd0LWtmSFdJUUh1ZjIxVmo5V1RnVVVTVkYtVEdzdW9tNkFZMVBfbVZ1SjdWb2trUGtoX2pRWDhKV282SFJaMmFJZE1peDByYkg2Umo2UXZybmFKQkJkR2oyWDg0RXJWWG1MeU5FaUV3b1FLU0tvMGs0cEUzQ1VxZHRObGN1dTk2elhj?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "'Safety needs to catch up': Microsoft head says of AI risks - THIRTEEN - New York Public Media",
+          "summary": "'Safety needs to catch up': Microsoft head says of AI risks THIRTEEN - New York Public Media",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VWXBrMGNzc0lTbXd2RE5nbHBKMWxWQzBMVUdua0FyT2tLVTNJeE5iWEhVWl9GeDFDeE9abmVFOVFtTUU4RkJQYjUtMk5PQTYwcWduSFZXT1NJaTFFNUxVQzhqZVdrMGVsb2tIOTJZRDFpam51Vk1FRg?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "'Safety needs to catch up': Microsoft president urges action on AI risks - PBS",
+          "summary": "'Safety needs to catch up': Microsoft president urges action on AI risks PBS",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
+          "summary": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 Gizmodo",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzJ1SWM4TVhaakNGVFZKOUYzRFVrWHpLQk5ZT25IZ3NRbUctbThURTFETHFnSFYweGVCV3c0RUFoQ2NYMnJJREl0OFpOaHNnS0tLTlNJY3AxamRxSXRQN3VHMXkxSHVaSHhjbDdtbmFKbWxZbUEwTFNoV2tMTjFyWl9hRjV3cHduRUctTjl1MnNDcHdCaVo4LVBxWFluQVIt?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "No AI, no search: Google’s announcement gives school districts a tough choice - Michigan Advance",
+          "summary": "No AI, no search: Google’s announcement gives school districts a tough choice Michigan Advance",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEdPdlMwSzRJMXBLdDZGcllhc1U5cnNXN0FZVHk5ZXMzTWhLRnBRXzJ4aUVIdzA2Si1fRnYwWjR2ZE9MWE9qWHNsSlRQZy1ZQk9SOEJTcUU2SWtOVEF3NTMtazY3SktFc1JpaDdSR0c2ZjlweHNpYUJVbmdVdTRZejN2WGxORWJIbTkzLVJ4ZzlnYXhwcGt0X0JFRlBXdmVmQ3l2U1VuMEZJeDdVc2ppT25RYkw?oc=5"
+        }
+      ],
+      "discordShort": [
+        "US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
+        "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ",
+        "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore",
+        "Nscale halts work on Anthropic data center over funding crunch - Communications Today",
+        "'Safety needs to catch up': Microsoft head says of AI risks - THIRTEEN - New York Public Media",
+        "'Safety needs to catch up': Microsoft president urges action on AI risks - PBS",
+        "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
+        "No AI, no search: Google’s announcement gives school districts a tough choice - Michigan Advance"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Industry & Funding: Anthropic CEO Dario Amodei Rips NVIDIA and Meta Over AI Safety Denial - TechJuice",
@@ -2404,86 +2484,6 @@
         "Meta Launches Muse AI Model Family on Google Cloud: Mark Zuckerberg and Sundar Pichai Confirm Alliance - PaidFreeDroid",
         "Meta's Muse AI Models Arrive on Google Cloud; Pichai Welcomes Zuckerberg - thedigitalbriefnews.com",
         "Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot - The Decoder"
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Meta Launches Muse Ember, Its Smallest AI Model, on the Day Anthropic Unveiled Fable 5.2 and Mythos 5.2 - Startup Fortune",
-        "Models & Products: Meta and Anthropic Push AI Models Into More Complex Work - PYMNTS.com",
-        "Models & Products: Google, Amazon, Microsoft, Meta could dominate AI agents, Open Markets warns - PPC Land",
-        "Models & Products: OpenAI Squeezed At The Frontier-End By Anthropic’s Claude Fable 5.2, While Meta’s Muse Ember Gives Its Bargain-Class GPT-6 Luna A Bruise - Wccftech",
-        "Policy & Regulation: BMMS: Policy-Conditioned Measurement of Behavioral Compliance in Language Models"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Meta Launches Muse Ember, Its Smallest AI Model, on the Day Anthropic Unveiled Fable 5.2 and Mythos 5.2 - Startup Fortune",
-          "summary": "Meta Launches Muse Ember, Its Smallest AI Model, on the Day Anthropic Unveiled Fable 5.2 and Mythos 5.2 Startup Fortune",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcklQbkEzZFc4TE05dk1ONFJSb3FHem5neE5UWjJISUpfQkN1QXhBNEhVb2hUZG10RTJQcHplSXpHRUtMckJVYlY1T3JTLVc5cndfWGNzOVlKYWlGMXA4NmNrQ1JHVVg4RkxGelVsQ2Y3QUxEcDlJck9PelBNVElyd2VUa0Z5VHg4ZDNta3YycXZDMG5FWGlJUnVVcVV0OUV5djdqVHZ5djhTYzhtdVdBcVV4RTBrTDhRTVl1a0lCMkdHSi1MdEE?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Meta and Anthropic Push AI Models Into More Complex Work - PYMNTS.com",
-          "summary": "Meta and Anthropic Push AI Models Into More Complex Work PYMNTS.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOElwRU9mVnFBWUNzZnBJQ2JiSGRLSjU4aDRvaDNXZDZCUGlSZ3BnVk9QUWpGT2FkSGQyNGZPUmtrMFc0cEY2NTRhQk5CeWVtWVV4TU1rNUFHbTBHY3FlWC15V00zX3BIM1lZVkVRdGlxZ2ZwamY5RC0yY05xRTBwbC1PWm1GUllOdUtQWW0tWENpbEcxaW80eGQ5OFN3MnFzbDI4aVdyaUhtVkQ0dFlGak94WG4?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google, Amazon, Microsoft, Meta could dominate AI agents, Open Markets warns - PPC Land",
-          "summary": "Google, Amazon, Microsoft, Meta could dominate AI agents, Open Markets warns PPC Land",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0Jlakt2cUlVU3JLQnhSVTJjeHh0dXFkc0E5eHhIOTF5YUg4Y01oRWtyVFNRbFJfSzl1ZF9GLVlSQkZMRVFwQ0pJVE1KQjhUb0NsMHppOGthU3dfYm9xU2xxdEp6S3ZYeHRYMTBkdEczenYyYk55MGxWZVFTMDBDZmhZQkhWTXp5UVBwRWt0NEFUN0tR?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "OpenAI Squeezed At The Frontier-End By Anthropic’s Claude Fable 5.2, While Meta’s Muse Ember Gives Its Bargain-Class GPT-6 Luna A Bruise - Wccftech",
-          "summary": "OpenAI Squeezed At The Frontier-End By Anthropic’s Claude Fable 5.2, While Meta’s Muse Ember Gives Its Bargain-Class GPT-6 Luna A Bruise Wccftech",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYU9UZktRNVJKTWxuSGVvQWNUTzF0cVVVb1RyMlVtZk96N2V3czFMTTRCZTFXOHBrZ3AxSHk2ekZuSjlPbVVVeWktLVJfcGF4dXZGQ25HVW1SQXp4cm9LbmlFUHJUMG80YjItNWxYcG9KQjk1X3dhelk5ckdvajM5SW11N05USGRWYllvVFo1ZmRpZVdDcHBSRHA0eWczRHhnVnB6Nmk0QXBDNkZPMGxSeFQxRExjRHNmVGZ0RThJNUJRZThVLVh0aFUwWktMQ2xuWFk5N09KMFhYdzNpSHRoV2RzeEJFSFNVd01N0gHwAUFVX3lxTE9JaVUwMms2Mk9wMTIxXzQzVWZ6ZlVxSkpybm5BSGFWaWw5UENSaU1VRVBMMC1FN0NtU1dzeTBVeFNlSEtSVUZ6d1NSZFV6R01JTmxVWmxxdlpMbXVnX2lJVldnSUp3U3BNQ1NLQ0x1X05uR0hSV1JiYTV3XzVqUnlMeUoxVkU1akJlNlRHU3RlX1hLeWtjMmxWN1V3aWl2NzFDN0MtRGx3TXBabEs4dkVqcmFYQWM4Q3dWWnpuNTdZYUl3ajk0dV9hRWRmdlNMemZIT25WQzlfRWRPNHRyMUMxRWFYLTZyU1Z2NHRua2RXaQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "BMMS: Policy-Conditioned Measurement of Behavioral Compliance in Language Models",
-          "summary": "arXiv:2611.09147v1 Announce Type: cross Abstract: Behavioral evaluation of language models fixes its dimensions in advance: hallucination, sycophancy, toxicity, over-refusal.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.09147"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Australia to launch AI safety regulator after OpenAI's breach of a government portal - New Haven Register",
-          "summary": "Australia to launch AI safety regulator after OpenAI's breach of a government portal New Haven Register",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbV9ud05wYWZ4MHZzTTRVQ3JqNlg0UEVmaGphOFNkVFpHN2JxUmZPcEgwUGR4eDNvZldxSDBQNE5aTlNxWXctWGFvam9LRUtVSllEZFM2bjY1dmZmQ3RNRVhPc2g2dGI0eklPQzZDdkdueE5qN0JwVTdLaWM5RTd1Umt4OVNpZWRvUTlhUU5nREJBdGRPRndYMWZyQ2tLVVM1NzdaQ0lYQQ?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure - WIRED",
-          "summary": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure WIRED",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSV9UXzJZbldTTW1URGM4UVozZGNvMTlrZldGaWR1Y3ZjTngwa0JTdVVxWURJcDdsd3kxUjd6bWRZUFBkemdIMjdYX1ZsUExYY1Y0X2pMdTJDVy01WDBfdzZTN0RQblloam5VbUpNU3FzeV9FUWtaS3c1N3pobFBJUk1RMlo3bEk0MFFobVptODFNUWcxRW9wbHRUcWpJcXNCTldn?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind AI agents reduce costs for attacking 1024-bit RSA keys - TechGig",
-          "summary": "Google DeepMind AI agents reduce costs for attacking 1024-bit RSA keys TechGig",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRTE5eldrM3JJWWtBMzFOTjlqRUlLdmVWekJsUS1iX3dMcFIwOUh6LTRlX1pPZ1ZuQmg4aFlsa283VFJ1djRXNkZETmY0TUVBTDVkWW5ScGxLU09pa0RVblB3WmFOd3dfV1F4ZU1aWW5ncngzSEdscHRnRG5mWTJPYUhiSXlYYzhYU19vUXdMekxUNVEwb2FQWkFzT0ljOXhMVHliaWc5aFREb1pEWDE5cUVoVkNJTzdHNTJB0gHAAUFVX3lxTE1uREMxM2o1V2hSZVdFU1VuMXlZVHNKSktzTFdMd1U4N1l5blFURE9CMzVmN0ZYbWpJV3BENE9JUlc4RWNaWHZpNGp1bnZrMjlUVzJoZGNEX042Z1F3N1NnejFCb2lwMTNwNFdiZkFjeE9RRE42QW1pS1NXUVBWX2NERTJhc0ZwTXlpeXpVdnJRanc4aFV4dlZ3Z08weE96WTk5YWhZSkEwRXI2VmFuV1pLY0xsbGFSeUpuV3pvdnZ2Yw?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Meta Launches Muse Ember, Its Smallest AI Model, on the Day Anthropic Unveiled Fable 5.2 and Mythos 5.2 - Startup Fortune",
-        "Meta and Anthropic Push AI Models Into More Complex Work - PYMNTS.com",
-        "Google, Amazon, Microsoft, Meta could dominate AI agents, Open Markets warns - PPC Land",
-        "OpenAI Squeezed At The Frontier-End By Anthropic’s Claude Fable 5.2, While Meta’s Muse Ember Gives Its Bargain-Class GPT-6 Luna A Bruise - Wccftech",
-        "BMMS: Policy-Conditioned Measurement of Behavioral Compliance in Language Models",
-        "Australia to launch AI safety regulator after OpenAI's breach of a government portal - New Haven Register",
-        "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure - WIRED",
-        "Google DeepMind AI agents reduce costs for attacking 1024-bit RSA keys - TechGig"
       ]
     }
   ]
