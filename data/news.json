@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-12T21:11:12+08:00"
+    "lastUpdated": "2026-12-13T19:02:24+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another - 뉴스웍스",
+        "Policy & Regulation: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "AI Companies: OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin",
+        "Industry & Funding: SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+        "Risk, Safety & Copyright: A resignation rocks Google: A senior engineer accuses the company of abandoning its promises regarding the safety of artificial intelligence - صوت الإمارات"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another - 뉴스웍스",
+          "summary": "OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another 뉴스웍스",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41NjNZV0FkTkFEQ05tTmQxTDRPcGc1anBjSi1rNWZtZU1EU0p3ck9kaHBJcDZheUdVbFpQSTJ5YnppSXdMOGdoQ2YzbTd4MGFRbE5od0pNWGJMZ19tZXB3ektuY0NfRHExd0piSg?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin",
+          "summary": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut China Labour Bulletin",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+          "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "A resignation rocks Google: A senior engineer accuses the company of abandoning its promises regarding the safety of artificial intelligence - صوت الإمارات",
+          "summary": "A resignation rocks Google: A senior engineer accuses the company of abandoning its promises regarding the safety of artificial intelligence صوت الإمارات",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOd0hLM19RZldOWUN1VXJ6ems2TWhBUlFra2p6MTdvLWpZaDltdFhSWVBReFo0emJrUDE5TWlfSlV3MmFyODhQai13Qk8tV0NDYWJuZGw1RG13LVB3ZFhCM29YUWZTVjNkQkZHUFh5a2RnRzAzODBzbkoydXBwVk9rQ19Fc2lnaVJDYkFYQ0ZzejFfbzNJZHNCMnkzd09WYW9sa0VaejZTR0pCejJoZjNYVDc2YVNQVmpkTVFMVGJuVk5DS0VVMGYwZUxmX2NyaTh5alpGUHFxajFjQ3NIYUZqZzl6SE9jZVlGWjhUbnM0Ym83eWZsaERKWjRDa0pTQm5HNzNZQ2ZWV3pqRVJqLTg0X0ZmSUVRMnlzd1htaENXaUY4d25lNjdXMWdnNA?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI: There Is No ChatGPT Without Copyrighted Content - Newser",
+          "summary": "OpenAI: There Is No ChatGPT Without Copyrighted Content Newser",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3V0LUdqVkgyNFc2U29tMGhQT000c0l0X3YtRFo1NHZpZ0J6elh0ZDdqbkhYZE9SZ3BkZzFpY092dmJRY0RMb0lnNlZuQkVJLXlOdjBQcVZSSFpaUkgxamNNVzVwX2hjZnFfdlBVX1RqcV8zWFZaeEJFbmR0MWZRcWwtVUNheFhkRW56aDU4eWl3cURoTnpKQg?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia’s Anthropic Bet - Simply Wall St",
+          "summary": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia’s Anthropic Bet Simply Wall St",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN1hEWXpLbExRVjU4U1dqMFpxMmtISnc3NjdoVDNYVU5rd1JHR1RldG52RmVlZkx2XzM3TGZ4VnRiS2lRNWVWZDJLRkVVT25iYkRtSUFVWFRPUTIzemZGTVdFOFkxcXZrckZ0cy1ONk0xVExFUjJtWHExbWhSZHlnSUU1UTJ4dEJxUmRLWUN1V05PNVBtTmdkczVMQlpCSndWRFNFM3Bad3R2b1MzTmd1eExsODYxcVctU1BJS2dOTHlHWmtIZVJ1X1VYa1JaTllQOHBkTXVOalJ4VTNUbTZ1ekNWZmlsNU5Ha1FneXM1RXg3OHlQdklFYmRn0gH_AUFVX3lxTE5YRHc2cDJoTF8wVHVQVy1sNERUOXN1aGIzbjBEWkxjOG0xaDNEaEgyOTdUQ1VjOFBwek85MmhILVRfQjFVN1dVY2IyQXFibi1wcng3R3E3dlpicUFIVDEwMUZYMjVjbXhIckZTSG5HUFFTZmdVYlVFcE9ROGtReWJ2eEQ2cV9vQkZ5VFhaWW1MTE9pRTVtY0lZeXFtbWVMQThCcG9aMmtGSjZLekJlYW9DejZEVTZsZUZCX1Vya0xBRnlDSUFwVE85eEJ5aVhTSUZuWnYySmFCT18yZW5QSmNLWnNEWVdfUlk4YUlJNV9xS01HSU9zVUZHTkFoSEU1Zw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Nvidia Says AI Chips Need No Chillers. Karman Raised $320M for One - Business Model Analyst",
+          "summary": "Google News: AI funding reported this AI-related development within the latest monitoring window.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDlwUGdTTWJ4Ung5MTd0QUVNeV9WZVhZYTNwbm02QkkzdHoxYmZHRlc0NW9qcHVYMnBjdUdpS2ptaTN1b1VOZ2UwdXdFYzkweHRCOXVWOVE5WXM3VzNpYmNnWE90dUE3SlRGZzFIai1odUtiLUlHT1lZM2tfQ2IxTjJWYW5RRkRF?oc=5"
+        }
+      ],
+      "discordShort": [
+        "OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another - 뉴스웍스",
+        "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin",
+        "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+        "A resignation rocks Google: A senior engineer accuses the company of abandoning its promises regarding the safety of artificial intelligence - صوت الإمارات",
+        "OpenAI: There Is No ChatGPT Without Copyrighted Content - Newser",
+        "3 AI Infrastructure Stocks Investors Are Watching After Nvidia’s Anthropic Bet - Simply Wall St",
+        "Nvidia Says AI Chips Need No Chillers. Karman Raised $320M for One - Business Model Analyst"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
@@ -2404,86 +2484,6 @@
         "Google, Meta And TikTok Oppose Indonesia’s Proposed AI Copyright Law Changes - The 420.in",
         "Google DeepMind launches AlphaGenome 2, AI model predicts gene variants by cell type - TechTimes Vietnam",
         "Google DeepMind releases new advanced robotics AI model and next-generation gene prediction model - SiliconANGLE"
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: From Wearable Agent To Heavy Coding: Top AI Releases From Meta, Google, OpenAI, And Anthropic - ETV Bharat",
-        "Models & Products: Meta’s new lightweight AI model is coming for OpenAI and Anthropic - Absolute Geeks",
-        "Models & Products: Data centres, Meta Muse models and Google criticised for AI in education Search | Business News - Hindustan Times",
-        "Models & Products: Google DeepMind Launches Gemini 4 Carbon Model for Complex AI Tasks - Asianet Newsable",
-        "Policy & Regulation: OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect - TechCrunch"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "From Wearable Agent To Heavy Coding: Top AI Releases From Meta, Google, OpenAI, And Anthropic - ETV Bharat",
-          "summary": "From Wearable Agent To Heavy Coding: Top AI Releases From Meta, Google, OpenAI, And Anthropic ETV Bharat",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaUdHVVl3YWd4cWF6RmpDc2RZLTh3REJteGNkSDRQaVdMRVJRSFZsSjdzNExfMlhnR3VQSFgzWG5CZk9qbElDaERHMFQ5blhIWFpOM05pdm9ueHhMSmY0dERtdTVicDVyN1VXSXRMUEVKZVRMN2toeDRLSEhkdGp4VUxtYXZDX0d5OGRLa3hXdlk3Ums3ZlRNMmc3SGNYMmZGZmZvNXJtVmpxckRqeGFxV21meVhMWjRDdFgtSHZ0MzRoSVhDQkxzQnBFYnJ0NTlSWkNfZ3RTRTNTVWdUR2RaUTBZQ0ZaXzVlTW1PeXJQSWRIT2hNcjNScTNELXdwQm1aUFE?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Meta’s new lightweight AI model is coming for OpenAI and Anthropic - Absolute Geeks",
-          "summary": "Meta’s new lightweight AI model is coming for OpenAI and Anthropic Absolute Geeks",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnJha21XX00xWE95Tm5scFBfbHJaZDJnVjc5VXhOSzc5MWxxcEhlRVpKakRfOGZlOVE3QjhfY09JaWtFdzUyMDNVV0dFdzJ0QklYVGlFZXh0TFRfc09sNS1DSWcwRWNRMGgzalBqdjRhUUVKdld3dzhVVEJ4WEQtTUhtcG5pVjBldGRGbndUR2xJWnlOUS1DUDlnZlZCVXczeTJYUVpOZGVYVllfbVlpNjRxRlZncWpjOHNENw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Data centres, Meta Muse models and Google criticised for AI in education Search | Business News - Hindustan Times",
-          "summary": "Data centres, Meta Muse models and Google criticised for AI in education Search | Business News Hindustan Times",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVGdKUlJSbHJKeFhEUzQ5WXhNQXBldEpyWXJtOTN4WUlmRjRHOWxNZUkyaVpXeTZEOUZOLWVNQkRmWlhLdUgwSGpIcXNiLTlWNzd2WmZod0FHbnV5cGtfel9fbDdidUJqajM4OVB4ZVVCOU5zZ25SUFBQZm9mVHBpdlA1RXgtQ2FURU9VRTNWbFBQNVBaRjI1cktteXBaSjNyQm5VelFmNEc4NWYtNGwwVFhMWTFtVGZDSi1mdzZoNkxPUHBuaDgzeno0SkR0SU43QlUtNEF30gHbAUFVX3lxTE5GNkk5WUNoSFhIem5RZC1oNHhlTTQ1ekZ5dnpyNUtmRi1jSU4xSEItQlZUVlpkcFRzRjBQdzF6Rkx4a0NDOUpHQzhvaUdZSzAycEg5TFBMTkNCVmJrQ3FIZzRheDNuVEo5ZnM4ekJWUzN0cVp0V3lvdUVJOUNZS19EZ3FmcU5qWU5pVXhmekgzNXM1OGYzQmR3bU5vQjhfSmszM2hBUHdZZlNNUVpuLV9pZTc2Z2NOTklFdGdvRmRWNkNiY1pibkF5MWpid2ZtTHUxSlZYRUdTSUpEVQ?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Launches Gemini 4 Carbon Model for Complex AI Tasks - Asianet Newsable",
-          "summary": "Google DeepMind Launches Gemini 4 Carbon Model for Complex AI Tasks Asianet Newsable",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSm02TnlqbHNuZWNYZFdTdmtsY3BZRWJ0RlZUQ0ZHUTM3X0NnUU1WdnUyQ19wZjA3cVc1MFR4VzRQeVk1Rll0Z0MxeHhnNzdiV1o3cnpYVV85amRxaVY0TzlsT2h3Mm1nSU8tdDFRcjF3Ulg0aU1QNW1tRzBtZFJoZkJRT3hfRk1HQmRXc00tRE4wVmdrUWZsaHN3a0ZqOVh2NXV5bFF3WXE3eWtKX1BqNFJITlJJQ1puTXY5SHpVbk9yNzlmQzE0btIBzgFBVV95cUxQYmxfSFpNSXI0OUVJVkpnNU8ybkxuNGVPT0JSMkxRVW9TZ0hjU2ZoYkVVUDUzaGRIekZnSmIyNkx0Mi1pMVhqbWhtc0lfaXptX3FVTnpWTnQ1akYzZmlWQ2Z4TG5XcGtiTjNNa3FEUEpsd3VkTjczN2QxX0xMeVY4LWxWUXFrbld6RENHdnI1TWg0UlZpb3RKM2EwbUNRRkd2Z1JmS2JyZWdDVndXNnlqRzdjamlBYS14d2JQaXhHa1k5QmVVc2Z5OGIyYURYZw?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect - TechCrunch",
-          "summary": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect TechCrunch",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVhqV2gyYlFPU1FIZlNHRkp4SGJHQVJmMzB3cHE0a29DRHpzS09Obzh5NmlQRFFQd25aaE90ZlVxMXJCaUI0Y1FsOEltc09rX0VRTlJZZ01oUlZXN05KV3NxRXpYclhwb0g1VFE4WFEwZ2tZNllMTkpjdFQ3RVBLeWZMTWVJN3B1OVQtWVM1NkNYbER5a2NwNm1HVmI3R1pjOHFoSzJOdzBucW8tZU53?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Meta Launches Muse AI Model Family on Google Cloud: Mark Zuckerberg and Sundar Pichai Confirm Alliance - PaidFreeDroid",
-          "summary": "Meta Launches Muse AI Model Family on Google Cloud: Mark Zuckerberg and Sundar Pichai Confirm Alliance PaidFreeDroid",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzAydnViMnAzVDJXRUdWNTVFeWpueGJITERfek1aaXRhZHNNdnpLTVAzVHlQNkpQQng3QnhBQ3BRenN3M2huZEVic2t5N1c3MHZqOGxKOG16V2t5THVCRWdJdzB3endMbE5CZ2NBVlF1STFUaVNWNmVxNi1CYzJpYlVhNmxFMXNmWl94TFVDWEVPVFhrckHSAZsBQVVfeXFMUHQxWi1iTHNFcllXMWFvUzVvSlRsZUtDODMzUFF5dzhDTTVQbGpxTEtkWnZOeVpiR3NtbnNwQ1E0bDVPNjg4d2RTeGFwSWI2U3dPZDFyMlJTakJRQ1dQNVNOdUEtZG96d2tHSi1jRnFWQW1YVG9QeVVMd0FVWHA5QXlobUFJZnZVLWlmeTB6YjZUdXNPOS1HZnRaSnc?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Meta's Muse AI Models Arrive on Google Cloud; Pichai Welcomes Zuckerberg - thedigitalbriefnews.com",
-          "summary": "Meta's Muse AI Models Arrive on Google Cloud; Pichai Welcomes Zuckerberg thedigitalbriefnews.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GbDNIQk5tX2RCenhtVEtrbzhzbUtleks3S284MEx6em02NW5hbVpndzFTZ3c2UVZPSm15OEM2aFluVHUwdzgwTzVFM0xKT0xFVWNxNEE2aGMzWlVZczd0LXZHNTBONnIyd0I5YUJ6SFJlQjg?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot - The Decoder",
-          "summary": "Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot The Decoder",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmRqU3ZKV18yQjhGX3RoR3luNUhCYVBwRU51b2lRV1ZqUkNYUW1yX1I0dTFJWlVaVENhMk1IQTlQbk9BcGkxVWd0aGFSbGFQbXJMZWFldDk3S2VPYnhGa2p3MUYtcXFUcUszQ0RlNkJpNk9aMVg2NjN0a1BZak9nbUpTVkpnZFBfeHZyMW9XWlQ2R19zR2hwMU1rMF9NNk1qenNrT0t4aVBJSDN1elVhUFVPR1A5dTk3eW05QUFJa0dCa0J6NEpRSVBIZVQ5dw?oc=5"
-        }
-      ],
-      "discordShort": [
-        "From Wearable Agent To Heavy Coding: Top AI Releases From Meta, Google, OpenAI, And Anthropic - ETV Bharat",
-        "Meta’s new lightweight AI model is coming for OpenAI and Anthropic - Absolute Geeks",
-        "Data centres, Meta Muse models and Google criticised for AI in education Search | Business News - Hindustan Times",
-        "Google DeepMind Launches Gemini 4 Carbon Model for Complex AI Tasks - Asianet Newsable",
-        "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect - TechCrunch",
-        "Meta Launches Muse AI Model Family on Google Cloud: Mark Zuckerberg and Sundar Pichai Confirm Alliance - PaidFreeDroid",
-        "Meta's Muse AI Models Arrive on Google Cloud; Pichai Welcomes Zuckerberg - thedigitalbriefnews.com",
-        "Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot - The Decoder"
       ]
     }
   ]
