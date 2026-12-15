@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-14T19:50:23+08:00"
+    "lastUpdated": "2026-12-16T01:50:25+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+        "AI Companies: Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
+        "Policy & Regulation: Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+        "Models & Products: Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
+        "AI Companies: Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+          "summary": "arXiv:2612.20317v1 Announce Type: cross Abstract: There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.20317"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
+          "summary": "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment MLQ.ai",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcElYZWQ1a19DUWdPbXg2QlcxRkFiazFMM2pQa0F5NnlrYkUzb3FXQ3o5QnVUaWtLa3BDQ2dJNHFyRlZwclJIcEs5ZDBmZ25wYmJJRlNzMlR2T3JnQTJ1dXFCa2lpcFUxUlRoS1UxRDV6RzBsLTV1OXJmT0VxeUV1eVlMZDVld2ZKOTlZSkJ4WnZkSnliS1ItaE81ekwwQWM2XzBhQnZZT0RCZw?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+          "summary": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models Blaze Media",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
+          "summary": "Google launches Gemini AI agent to compete with Meta, OpenAI The Business Times",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWVzaWlLbnctcVZtRHhRcW1KS25SOFRSVTY5eHlha1BMVHIwX3ZqNm8xX2pQbWJENTRVYnE3NW1PVTIxLXNzWDZhVVZPbGdEVTU3SF9NUEZVLUdXUC14ZTAwRlNyZmV2SFZSM1lneUx2Tm5Qb1MxQmJya0xFLWJxT1psVC1vMzZsNVdOamJHRHkyNml4clptSHZxRklGVEJ6QjFRVQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now",
+          "summary": "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online Times Now",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUFlPaHA2ZjR5LXlkeWxUXzdBS283TDh0eTkzazFXbGdST25EUk5CNjRDb2Q0cmtFTTlRZzhHdDdJU0wyNXhjTXc3WlN1eXB5NVJ1N3ZZOWRLUFB1T1dDVnExeERtM2laZnZWZVFxLWRSeGZDMGJyaHhZMjQxeVEwdWNOZktxQTh3MWNhLXlBQkZyN0dVVU10d3hwTE9OQktDSjVIVkVFR2t1eUtNWnQ3LXR1Q0xJTl9IZ3YweHBQV3Nlbm95N2xJUTN4ZWwyb0Rld1dEX1dtUm1yRzR3bDcwYlhJY2NEcGpaOFYxQ9IB8gFBVV95cUxNOHkwSXNSMElWTUQ4ZG1GUjZ1eTlqVWJYeWZmOHkydzBNVy1wQm8zOWtydENkdXk2UkE1UkhhZ2RxT2F4Tm5TMnFaX09MZjBieUx3OTlXdFkzakdEc25hVEVNZVVQTXE1X2Jic2d4TF92WTdzRWszX3NydDd1QlQtdWJQZFpCSF9lekZpS2NkaDVGSi1fMFd0N1Y2ZXFsRjJidVlvRVRvdUxFbUNFSWVHM1NjTnJ2NW1CdnluNmVKMm82d2djc1hjbVBXWUllMlkwTllvdFRVVkk0bWVUS0ZaaVJIaERGVFliTGRCcDJDQnJyQQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google Launches Gemini Agent to Challenge Meta and OpenAI - cwibc.co.id",
+          "summary": "Google Launches Gemini Agent to Challenge Meta and OpenAI cwibc.co.id",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV19LdUR1UHdTdW1BVW14VVc5QU92S3FVMUZDelpCM1BLTUo3cjF5bE5tTERXWHRfZlBhOXJiYVVPbW56XzE2Q2xwZTJIZHFIY2R4T3VHVG92SXltOWRmcXlxWFNyLVJXZXJsMDZWYU50LTRvQklMbVNSNlJFWmNoVy1mSlYwZWM?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Google unveils its answer to OpenAI’s Dots and Meta’s Muse - Yahoo Finance UK",
+          "summary": "Google unveils its answer to OpenAI’s Dots and Meta’s Muse Yahoo Finance UK",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmRlbVYtYnAwOGhWVWY4d3dUWGdsYmdreWE0UVU3YnJScmp0ckhheFNpNWIzbTJkZGNDYnBXcV93ZmozSjYwbkFzcEZ2Xy1lN3BqaUhvb2NzbHlDQ1lQTVZxd2IzWjZQanAyTWdjM3dtZ19VaGRwMmxwTm1pdXZXajZhQmpQNnU0TWc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google revamps Gemini agent to take on OpenAI and Meta - Aaj English TV",
+          "summary": "Google revamps Gemini agent to take on OpenAI and Meta Aaj English TV",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GR3Q3VW95REZTN25qZGFQc0Q4QnhUMmJpYnFoOHBSc18wVHNIaXVTcVJsTnE0bHlJYURhZy1KbE50ZGJjUERMY19ybFR5d9IBU0FVX3lxTE1abDFQR245YnU5TU5wRVc4UFBobEtjVjR5ODhGaEIyWGp6bi1zbW1KdC1Ba2xsY1NFMzlXendPM3pqXzYtWGdUMWoyVHZRRDM1MzN3?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+        "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
+        "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+        "Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
+        "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now",
+        "Google Launches Gemini Agent to Challenge Meta and OpenAI - cwibc.co.id",
+        "Google unveils its answer to OpenAI’s Dots and Meta’s Muse - Yahoo Finance UK",
+        "Google revamps Gemini agent to take on OpenAI and Meta - Aaj English TV"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: Real-Time VLAs with World Model Foresight",
@@ -2404,86 +2484,6 @@
         "OpenAI, Google, Anthropic Face Lawsuit Seeking Halt to Advanced AI Development - The 420.in",
         "Google, Meta, TikTok Oppose Indonesia’s AI Copyright Bill - TechRepublic",
         "Google DeepMind Releases PARDIG and SatWeave Datasets for Weather Modeling - Blockchain News"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "AI Companies: Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX's AI unit to freeze frontier AI development - MLQ.ai",
-        "AI Companies: Nonprofits Sue OpenAI, Google, Anthropic, Meta & SpaceX’s AI Unit To Halt Advanced AI Development - Times Now",
-        "AI Companies: Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX AI units to halt frontier AI development - Cryptonews.net",
-        "AI Companies: Nonprofits Sue OpenAI, Anthropic, Google and Meta to Halt Frontier AI Buildout - BigGo Finance",
-        "AI Companies: Advocacy groups sue Anthropic, Google, Meta, OpenAI and SpaceX - BNN Bloomberg"
-      ],
-      "stories": [
-        {
-          "category": "AI Companies",
-          "title": "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX's AI unit to freeze frontier AI development - MLQ.ai",
-          "summary": "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX's AI unit to freeze frontier AI development MLQ.ai",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDN3b084WDlKNkdyMVlvNVlRdXFBMXZnRjFrR0hxWmU0bmJGTFNsWkEzTHVmdEttOTc2MEpYZU15dVlLUi1LSl81OE05d1NYZTB3N0dicDhIVFE5b3hfeTdzbTRxMjBaUHRvd3RTcFQtckRxakhwOWtNMk5VZnpQenkyTFRTWGNrMU1jUXhOMlBfajliZXhJQ2RDcHlHX3VsWF94M05QbERZQUp4cF9URUhOYnBZNlBUNHc?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Nonprofits Sue OpenAI, Google, Anthropic, Meta & SpaceX’s AI Unit To Halt Advanced AI Development - Times Now",
-          "summary": "Nonprofits Sue OpenAI, Google, Anthropic, Meta & SpaceX’s AI Unit To Halt Advanced AI Development Times Now",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUVfYTQ2VmMxQ0NFSjRjeDh0Tkkza3pPVlNiN3EyNFFwLXdFTndsbk85dW5UQ3NsemtlakhqTFFnV2pqMG9ONEU4MGNWTDBaZ003azg2NU16ZENudVNtc2txODhUVEpDcmlMQ2gzSVVPSDJGOUFHaV9nMHZTZjlTNlZoX1p6RWZBMHJCazlQUEJkMTFpUG5WdXlXSHdRSThuQ0NOOWtjbFIxN1Jsa2VUYWxhUVRQWmppTlk2UTlteGl4UlpydkJYVGVkMjZ6dnJIVUlyTEQ5b29hQTl3cUh6bkthdzBPM3ZvMm5R0gHwAUFVX3lxTE83YXF3MElyTTE5R1NqRzNPREtDWl8xQ3N0RGRFbjZCQ3h5U09kWW5OR21Bem5fOVRicTNUTlBNdUxwN1hkZ3FCTkFwVWNjNUs4NHhGT0M5M3dJdVRaMEUwajRyTVFqUHR0N08xamVxX0JyR20zWWNQQ0g3X1R5Ni1GZkFYZUVHa19OWGRRWGVUak92QTNfbk0wbl80ZUFzdWw0U2ZhZXVXR3pieVV0SU8zdi1rU09DeEpHdjhIRk5FUXNrY25oQkJTdjJYZjlqa3pkTTlpYzh1Y2pOUy1jYVVZZnlZTGRfdDNGTk16azZZaw?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX AI units to halt frontier AI development - Cryptonews.net",
-          "summary": "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX AI units to halt frontier AI development Cryptonews.net",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ubnZ1eWVOZ3ZyYzhhNVY2WXN3RFEyc3RIazZ6WVVoUHhJVHpDLWN1azdOWU95NmpibWJNam9Bb1p3LVVyX2RpMF8xdXRrZl9nMDAzaml3?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Nonprofits Sue OpenAI, Anthropic, Google and Meta to Halt Frontier AI Buildout - BigGo Finance",
-          "summary": "Nonprofits Sue OpenAI, Anthropic, Google and Meta to Halt Frontier AI Buildout BigGo Finance",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JNEswR2NyUVYyNkhCQWZKV2ZDUTljZl9RZTlnNlM2UDVHMmlWU2x0dDVJWUFfeXhCUU9kNzN1MS1UeW02Z083QmZxZ1FoM0dEck1DNm5JU0JiN1g5ekxaeUU3UXJIWVI3alBtMUlNZFlabG1QMHc?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Advocacy groups sue Anthropic, Google, Meta, OpenAI and SpaceX - BNN Bloomberg",
-          "summary": "Advocacy groups sue Anthropic, Google, Meta, OpenAI and SpaceX BNN Bloomberg",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX01vVWFGLXNRUXJHT2tXSW1hc1FiZlQza0Y3X0RXMjRuSXBHM0paRnNiSzFkTlFBS2p6alUtU1JKYVdFTncyVXBSbTEwNFJRTjd5WnhRd1hNRDlTNFhPaHVGa05QR2hBQldxUXRVUmJraTVWZjEwRmg4dGpXTHQteWVJM3kweGFxSnVTSk56aWFaT2FHRnpMa0J6U3FjZFVfendhOXdhVV9oQzdZdHpKbEFfS3BieDdaLV9yNTZVRDBwOVpyeW5QTVFPNXQzQldwb0Fzd193eTFwQ0dMa2FkUlhzajRmVnZP?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Meta, TikTok join Google against Indonesia AI copyright bill - Big News Network.com",
-          "summary": "Meta, TikTok join Google against Indonesia AI copyright bill Big News Network.com",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXoxWDBYNElacXJiYVVRUHMwTU9fQmJsbEFFZF9GUEhBdUktR1hUZzJPOVV1eHliNlRXd2ZiR0dTZUI1TGxydTBUN1VoSDd2SmxpU2FvdWN4TS1LR2RoeTZPZFp5Uk5qd2hlMndGMUR1emtkakZEOFMwb1FfbUVrMTk1Mk5EMGZlNG9lTE43ekhVX3ZVakQwVDYyVUp4TzNOcDNPQmZMVHo?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Anthropic’s Claude Tops AI Rankings as OpenAI Limits Cyber Model - PYMNTS.com",
-          "summary": "Anthropic’s Claude Tops AI Rankings as OpenAI Limits Cyber Model PYMNTS.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlczWW5CYUlhR3h6QzBPcDk2aEZyMjhHZWMtYjJSTWtESjlQRmJBRUJvR0hrc2NfZGxDRDFrWjhaN0llbkhWVkdCdlU5WFhoVmhHUF9sX0U4WW1abWxrd2Rya25XRVdiaGFqZ0VodmhWWWZDMWZpYzBVdXAzbktKejlpQS05S1pYRjJfc3FaaGtxYk9XTzIwV3hlemFOX3hvclhsamFGNFdpM2FBLXczclZseDVpQnppOUNVd0tR?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Google and Meta face a Lawsuit that turns AI's own warnings against them - Al-Bawaba",
-          "summary": "OpenAI, Google and Meta face a Lawsuit that turns AI's own warnings against them Al-Bawaba",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMy1aUF9hTF9KQzhtS2tpNlRfSG9jSmpyUElNczBBQU4wTG9TbDMyVjFpbmZOVlZYc3NvUDFINjBuX3VkcC04VnNfYUY0alZycE9wWTZUUllUTm1ERmpqQUk3R3kyZmZWM2w4QTlRa1l2alpmNk5wMHVmRDFNZXpYdkFHdw?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX's AI unit to freeze frontier AI development - MLQ.ai",
-        "Nonprofits Sue OpenAI, Google, Anthropic, Meta & SpaceX’s AI Unit To Halt Advanced AI Development - Times Now",
-        "Nonprofits sue OpenAI, Google, Anthropic, Meta and SpaceX AI units to halt frontier AI development - Cryptonews.net",
-        "Nonprofits Sue OpenAI, Anthropic, Google and Meta to Halt Frontier AI Buildout - BigGo Finance",
-        "Advocacy groups sue Anthropic, Google, Meta, OpenAI and SpaceX - BNN Bloomberg",
-        "Meta, TikTok join Google against Indonesia AI copyright bill - Big News Network.com",
-        "Anthropic’s Claude Tops AI Rankings as OpenAI Limits Cyber Model - PYMNTS.com",
-        "OpenAI, Google and Meta face a Lawsuit that turns AI's own warnings against them - Al-Bawaba"
       ]
     }
   ]
