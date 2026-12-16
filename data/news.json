@@ -3,7 +3,7 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-16T01:50:25+08:00"
+    "lastUpdated": "2026-12-16T18:43:44+08:00"
   },
   "issues": [
     {
@@ -11,79 +11,79 @@
       "label": "Today",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
-        "Models & Products: Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
-        "AI Companies: Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
-        "Policy & Regulation: Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
-        "Models & Products: Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
-        "AI Companies: Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now"
+        "Industry & Funding: Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle - The Globe and Mail",
+        "Models & Products: Russian Skala Technologies used AI models Anthropic, OpenAI and ‌Meta to lure \"cannon fodder\" from third world countries into the war in Ukraine. As discovered - dev.ua",
+        "Models & Products: Russian firm misuses OpenAI, Anthropic and Meta AI models to lure foreign men to fight in Ukraine: Here is what happened - Digit",
+        "Risk, Safety & Copyright: Australian regulator finds safety gaps at Google, Meta, Microsoft - https://www.irishsun.com/",
+        "Policy & Regulation: New York Times strikes Google AI deal despite ongoing copyright battle with OpenAI and Microsoft - primetimer.com"
       ],
       "stories": [
         {
-          "category": "Models & Products",
-          "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
-          "summary": "arXiv:2612.20317v1 Announce Type: cross Abstract: There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2612.20317"
+          "category": "Industry & Funding",
+          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle - The Globe and Mail",
+          "summary": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle The Globe and Mail",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdHZ4OXNfXzlMempzRXhFMFd6bTE1ZExRQ1VSZ0hxeTBhSlNRbndVQzU3Q0Y1WmQzeWN5Y3ZnRDVCRGU3TnNBQmJ6SkdMRUtKZXljMHZrcUtFNUZtcUdiMGtBZlowcHIyMkl0eVBTMVZDeFZWb0RZTVVrc3NHckZTamdab096UmZGMkNTbjVrRFF4d0k4LW1MNkpBNi0wNVh6WmFHVHZMMUVyOXlnLXpXaFRfRWJ6VnN0bVk0Yk9ZbG1GcXE4ZjlaWS1GX1Btcjk4SzBWQjVYRTVmMm54NFVSMzM3VVc3VVpEQ3o4ajVXTFNfMnpkbFZhejNHeFNYZnprcUt5Nnln?oc=5"
         },
         {
-          "category": "AI Companies",
-          "title": "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
-          "summary": "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment MLQ.ai",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcElYZWQ1a19DUWdPbXg2QlcxRkFiazFMM2pQa0F5NnlrYkUzb3FXQ3o5QnVUaWtLa3BDQ2dJNHFyRlZwclJIcEs5ZDBmZ25wYmJJRlNzMlR2T3JnQTJ1dXFCa2lpcFUxUlRoS1UxRDV6RzBsLTV1OXJmT0VxeUV1eVlMZDVld2ZKOTlZSkJ4WnZkSnliS1ItaE81ekwwQWM2XzBhQnZZT0RCZw?oc=5"
+          "category": "Models & Products",
+          "title": "Russian Skala Technologies used AI models Anthropic, OpenAI and ‌Meta to lure \"cannon fodder\" from third world countries into the war in Ukraine. As discovered - dev.ua",
+          "summary": "Russian Skala Technologies used AI models Anthropic, OpenAI and ‌Meta to lure \"cannon fodder\" from third world countries into the war in Ukraine.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYzZVU2RjQ1ZfZjc3dy0yYzZQOW5WZzZfWUlmN2FIY29HTnhzWlJJUUN3YVp6ODEtWnk4N1hqWFVkRkFHY2VhWjBXNloydjJYR2lwZzZGZXVpVjRvZ1JNdGVRTmU0ejVIN190TXBjRjBTQ0xRQzZEQlVFakdPdG5vTk0xRGVRNXJOYWdhUElfU041a2VEX0xrRjA3b2lsdzV4Z2d5MGlFQ3hMQ1dJaWs5ZmtvUVVSbkUwbFJ0bkpaSkFrbGY5YlBpOTJvblpqV3NycWk3bEJwd0hoYTg1V0lYYmJuMGpHbGM5MGVtVkZCQUpYUm1fQ29RaGQ3U0w1aHZFcDg0bmc3eWlYNkpxMXNycExJWVg3T205ZjYtY0ZCSUJ1RXBHeUIwVTAxeDB2OUk?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Russian firm misuses OpenAI, Anthropic and Meta AI models to lure foreign men to fight in Ukraine: Here is what happened - Digit",
+          "summary": "Russian firm misuses OpenAI, Anthropic and Meta AI models to lure foreign men to fight in Ukraine: Here is what happened Digit",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQenFLU0d3dkdPUm5ZUTc2RU4wYkk4cXFTNDlYSlJXVk5rbGE4M1BCS3pKY25nR1gwWEZwdGllY29mMkZmTEJIWDNKNjBqMFlORE9qLTF4QUtOdlgtQzdaWGotaGFBMjZjUUlTZlpOZHNjXzRidTNOVFlkck8xNXU4Uk5sZExTX25DbXQ1aUNWUlJCQUN5Ni1ib2tqMndMUmhQR3VDSW1iWjVtZGxneUg4aDhzQ0xqOHFlVWstQ2hlM1BVUFZDWFpWcTBFZkhiSVd0UWUyWWwxandQUW9jaFFKaVNZLUNITF9FTU1hWllB0gH0AUFVX3lxTFBvTnRaMERCVS1Dem5FbHphNFhWb0ZlMi1fZWdGRm1fN1B4S0xCUnZXWm1HSzB5Q1c1R2o3Y2xpVlN5NDZ4U0EtSHUxSm5xaWVsU2s0aG03YlVRRUFVX3owSHFILXg1OHpxNXNwYUVSZG5GZ1ltUm53ZlZfcHZWVTFfMk9sRDlKanljZ0pYT19yQ2RES1dYaHBTR3RZSnpXSzJULUwwaGJPNHlYLWdhVGFkQVRTTDVFT1JxSnFfOWwzUl9jYlJfSExYR293YkR6VWdVaUJuUnZuQTlPbGp6OUo0eF9fU2FobzNaSjlnRngwWmdueXc?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Australian regulator finds safety gaps at Google, Meta, Microsoft - https://www.irishsun.com/",
+          "summary": "Australian regulator finds safety gaps at Google, Meta, Microsoft https://www.irishsun.com/",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjZfVmphdkp3enJuenFUWlZZZG00ZURrY3NHVTRkVzNBQlRld005YWtNbWQtMlVaeGZyQUstdDd4Nk5rYVdwWlcyT1daTi05eWRZWVktbmxjaUlnajZwam4tYlhDWEdYbmVBV3lZdXkxSUJBbkJldldVX0dfVy1NMlJkM05rcWw2Rm5aNXd2YWZ6VHpHOERqODhZVzYxWWctOExDemFB?oc=5"
         },
         {
           "category": "Policy & Regulation",
-          "title": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
-          "summary": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models Blaze Media",
+          "title": "New York Times strikes Google AI deal despite ongoing copyright battle with OpenAI and Microsoft - primetimer.com",
+          "summary": "New York Times strikes Google AI deal despite ongoing copyright battle with OpenAI and Microsoft primetimer.com",
           "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5"
+          "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONU9YaHdxR01oanRJVEtfb2NIcTdwWnc1RDFXaWNFWXpkckJzLWpJR3BhdFk0S3loY3NCLTVGcG9hNEFkTTFkTS00OV83T0ZIZ21KVjBTeWRuM2ppcHdlTFVtZXZtcWNxZXVJdVdFNlJJaVctbVlFenJjSTBTX0d2aF9VYVlzQ1dyRVk2ektsOUJ5UC1DM1g1eFFyNUhEajZ4ZTdUdkR2V0tRaUdaUENUSHNOVXBhOEpjZ3V0b2RqejFTUkNjQzZB?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Simple Training Data Modifications improve AI Backdoor Persistence",
+          "summary": "arXiv:2612.07614v2 Announce Type: replace Abstract: AI backdoors could soon pose a significant threat to national security.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.07614"
         },
         {
           "category": "Models & Products",
-          "title": "Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
-          "summary": "Google launches Gemini AI agent to compete with Meta, OpenAI The Business Times",
+          "title": "Meta brings Muse to India, taking on OpenAI and Google in the personal AI agent race | Business News - Hindustan Times",
+          "summary": "Meta brings Muse to India, taking on OpenAI and Google in the personal AI agent race | Business News Hindustan Times",
           "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWVzaWlLbnctcVZtRHhRcW1KS25SOFRSVTY5eHlha1BMVHIwX3ZqNm8xX2pQbWJENTRVYnE3NW1PVTIxLXNzWDZhVVZPbGdEVTU3SF9NUEZVLUdXUC14ZTAwRlNyZmV2SFZSM1lneUx2Tm5Qb1MxQmJya0xFLWJxT1psVC1vMzZsNVdOamJHRHkyNml4clptSHZxRklGVEJ6QjFRVQ?oc=5"
+          "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmlqbl9JNlFDbGFndTR1WXVHOEJEUW5TMjlkT2dEbkl3b0NkYkg1d2J6MTFVSGtIdEozdDBKUnktamN0cHgyLVJCRUxEY0c4d1V0U3RYVjY4bXB1cUszX0RDMUVQbGJMWW10VXdZZkdFSG02MTIzUDBfdk56M1FXa1dxMXJsZHQ2ckk4VUV1Sk15WnFfRzBDRDdNYnlVNF9NUG5Ca2JGSkNVdmRWbFp5cGQ0ajkzTTlVSm5rZl9wbzQ4VHZ4WWhjblpqcHZSU044U2t1Y2tBY1BVMGxZ0gHiAUFVX3lxTE1ubGFGTXk1SVp4UU8wTTlTQllhWGVLXzh6cDlMVzZPb193TjhmZ2pMT0p1NW5LcXJTWGFRSDg3blJUTGNBN2N6TE5uQjEyTnE2RUpjbG1FVWcyOWFtTlZhWWw0a05URHVDNURpNTlhRkh3RlJhcUswTnRIRXhKank4RHVFdllVS1pKYlhQZWVEUVgtQTRCZ2R5a1lpZ0VnMmlRWVdaUEd2eE9rS2lpaXVWVzRnN1ozOGQwY21QWmg4dW15ZUFjR1V4RUQ3aVdRNnJVVmt1SEd6VEZJWUduNjZmTFE?oc=5"
         },
         {
           "category": "AI Companies",
-          "title": "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now",
-          "summary": "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online Times Now",
+          "title": "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War - UNITED24 Media",
+          "summary": "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War UNITED24 Media",
           "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUFlPaHA2ZjR5LXlkeWxUXzdBS283TDh0eTkzazFXbGdST25EUk5CNjRDb2Q0cmtFTTlRZzhHdDdJU0wyNXhjTXc3WlN1eXB5NVJ1N3ZZOWRLUFB1T1dDVnExeERtM2laZnZWZVFxLWRSeGZDMGJyaHhZMjQxeVEwdWNOZktxQTh3MWNhLXlBQkZyN0dVVU10d3hwTE9OQktDSjVIVkVFR2t1eUtNWnQ3LXR1Q0xJTl9IZ3YweHBQV3Nlbm95N2xJUTN4ZWwyb0Rld1dEX1dtUm1yRzR3bDcwYlhJY2NEcGpaOFYxQ9IB8gFBVV95cUxNOHkwSXNSMElWTUQ4ZG1GUjZ1eTlqVWJYeWZmOHkydzBNVy1wQm8zOWtydENkdXk2UkE1UkhhZ2RxT2F4Tm5TMnFaX09MZjBieUx3OTlXdFkzakdEc25hVEVNZVVQTXE1X2Jic2d4TF92WTdzRWszX3NydDd1QlQtdWJQZFpCSF9lekZpS2NkaDVGSi1fMFd0N1Y2ZXFsRjJidVlvRVRvdUxFbUNFSWVHM1NjTnJ2NW1CdnluNmVKMm82d2djc1hjbVBXWUllMlkwTllvdFRVVkk0bWVUS0ZaaVJIaERGVFliTGRCcDJDQnJyQQ?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google Launches Gemini Agent to Challenge Meta and OpenAI - cwibc.co.id",
-          "summary": "Google Launches Gemini Agent to Challenge Meta and OpenAI cwibc.co.id",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV19LdUR1UHdTdW1BVW14VVc5QU92S3FVMUZDelpCM1BLTUo3cjF5bE5tTERXWHRfZlBhOXJiYVVPbW56XzE2Q2xwZTJIZHFIY2R4T3VHVG92SXltOWRmcXlxWFNyLVJXZXJsMDZWYU50LTRvQklMbVNSNlJFWmNoVy1mSlYwZWM?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google unveils its answer to OpenAI’s Dots and Meta’s Muse - Yahoo Finance UK",
-          "summary": "Google unveils its answer to OpenAI’s Dots and Meta’s Muse Yahoo Finance UK",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmRlbVYtYnAwOGhWVWY4d3dUWGdsYmdreWE0UVU3YnJScmp0ckhheFNpNWIzbTJkZGNDYnBXcV93ZmozSjYwbkFzcEZ2Xy1lN3BqaUhvb2NzbHlDQ1lQTVZxd2IzWjZQanAyTWdjM3dtZ19VaGRwMmxwTm1pdXZXajZhQmpQNnU0TWc?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google revamps Gemini agent to take on OpenAI and Meta - Aaj English TV",
-          "summary": "Google revamps Gemini agent to take on OpenAI and Meta Aaj English TV",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GR3Q3VW95REZTN25qZGFQc0Q4QnhUMmJpYnFoOHBSc18wVHNIaXVTcVJsTnE0bHlJYURhZy1KbE50ZGJjUERMY19ybFR5d9IBU0FVX3lxTE1abDFQR245YnU5TU5wRVc4UFBobEtjVjR5ODhGaEIyWGp6bi1zbW1KdC1Ba2xsY1NFMzlXendPM3pqXzYtWGdUMWoyVHZRRDM1MzN3?oc=5"
+          "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0dKT1ctUVF1WVJ0ZFNfQVpqRXRzRWlETXZwMHhlX1FUR2NiVEJWeHNCdERvLUIwZzNaQ1VHblRxM3NXREE4N2tvOXhhZDJCRXp4aWdDdFpSM3FVNnNic0ttSjNRNEtGMjBUbG5lWFZaUHpPcHRUdF9vMHNqcHBuQWRGX01mbnpCa0xNMnJoTnpVQU53cGlrYUxxalIwVm1kLWZJdEZ4OFlSVWF4LTZiRTljajNlOEVPRTRHZUg0RDhmeWNNSWFB?oc=5"
         }
       ],
       "discordShort": [
-        "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
-        "Anthropic, OpenAI, and Meta Disrupt Moscow Network Using AI for Russian War Recruitment - MLQ.ai",
-        "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
-        "Google launches Gemini AI agent to compete with Meta, OpenAI - The Business Times",
-        "Google, Meta, Microsoft And Apple Accused Of Ignoring AI-Generated Child Sexual Abuse Online - Times Now",
-        "Google Launches Gemini Agent to Challenge Meta and OpenAI - cwibc.co.id",
-        "Google unveils its answer to OpenAI’s Dots and Meta’s Muse - Yahoo Finance UK",
-        "Google revamps Gemini agent to take on OpenAI and Meta - Aaj English TV"
+        "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle - The Globe and Mail",
+        "Russian Skala Technologies used AI models Anthropic, OpenAI and ‌Meta to lure \"cannon fodder\" from third world countries into the war in Ukraine. As discovered - dev.ua",
+        "Russian firm misuses OpenAI, Anthropic and Meta AI models to lure foreign men to fight in Ukraine: Here is what happened - Digit",
+        "Australian regulator finds safety gaps at Google, Meta, Microsoft - https://www.irishsun.com/",
+        "New York Times strikes Google AI deal despite ongoing copyright battle with OpenAI and Microsoft - primetimer.com",
+        "Simple Training Data Modifications improve AI Backdoor Persistence",
+        "Meta brings Muse to India, taking on OpenAI and Google in the personal AI agent race | Business News - Hindustan Times",
+        "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War - UNITED24 Media"
       ]
     },
     {
