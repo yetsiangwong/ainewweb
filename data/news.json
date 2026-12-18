@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-17T12:06:34+08:00"
+    "lastUpdated": "2026-12-18T11:28:36+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India",
+        "Policy & Regulation: Lawmakers query OpenAI, Google, Meta on privacy; states sue on safety - scanx.trade",
+        "Risk, Safety & Copyright: Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+        "Models & Products: CNBC-TV18 #AIPulse | US Sues AI Giants, Meta Rolls Out Time Limits For Teens - States seek halt to high risk AI, not damages - OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek named in US suit - Google settles US claims over Gemini for u - LinkedIn",
+        "Risk, Safety & Copyright: US states sue OpenAI, Meta and Anthropic over AI safety risks - Computing UK"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India",
+          "summary": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D The Times of India",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Lawmakers query OpenAI, Google, Meta on privacy; states sue on safety - scanx.trade",
+          "summary": "Lawmakers query OpenAI, Google, Meta on privacy; states sue on safety scanx.trade",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlZUdURJT3I1OURVM19iSWF4X2VidHJMdFhtUGY2RldIS3d1MWFUcjE2c0J2d2pWQ0RORGRxTkh3UERWWEU3bkI1VEs0Y1ZSLXRTQWROY1hTNG5tUHo1aU1FWWxYS1BEVjFCeWxTTTlFSTZkbW9TUnZzXzRtVWVpNzU3RkNGa2RTN195LU9nY1Vmb1RSc1R6T3lTREtwbzRHQlQxdw?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+          "summary": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "CNBC-TV18 #AIPulse | US Sues AI Giants, Meta Rolls Out Time Limits For Teens - States seek halt to high risk AI, not damages - OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek named in US suit - Google settles US claims over Gemini for u - LinkedIn",
+          "summary": "CNBC-TV18 #AIPulse | US Sues AI Giants, Meta Rolls Out Time Limits For Teens - States seek halt to high risk AI, not damages - OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek named in US suit - Google settles US claims over Gemini for u LinkedIn",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbDVOazc0UTNwc1A4TmVyM3hnUVBnTHRLcDVxVEdXZDFiYUtrSXNCazZvcnc4a0R1Wlk4ODNNc0h4d1NYUDBwZzVTNjFLdEktRnNnR2tnNk1OQVlRM1g4RENZeGd4ZDFrTXVEQklCd0hNcElBNnpLQVkwekdheklqR0dZVHV4Y3FkejRJU2IzSmhoTllOT1oyNG94Rm5WZw?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "US states sue OpenAI, Meta and Anthropic over AI safety risks - Computing UK",
+          "summary": "US states sue OpenAI, Meta and Anthropic over AI safety risks Computing UK",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "US States Sue OpenAI, Google and Meta Over AI Safety Concerns - The Hans India",
+          "summary": "US States Sue OpenAI, Google and Meta Over AI Safety Concerns The Hans India",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVlReFJMb2NlcjViVmkwdEtvT3B6R1NudkpDZkQ5TUFQLWh6ZXNSekZVenBfRFhuYUdkb0pTNXNjcDFpWFdsRldqNmsyY3VPaU52WFRJM05aSlg0U0p3RDBEQ3hnZXFULXlFQkdxTEwtaWx1Yk5aV0hya1lKYno3TEVSTmtUVUtSd2huc3N5UUNTaUJYZnh4aUxWWGFpbDE3ZUtGONIBqgFBVV95cUxPcFRKcU5LMHhMTGhMX2oyWTdSMlBpcm80MGJCWi1MZGlDZlI0VVhCLW95akpRRmxoVGtoMWtxZ0JlbEh0b3ZKSVpiSjNuVlpMb2xsU3BBY1RPdnN1Mk5ySEwwcGIyREU4SEJjeENLTjg0Q3R4cnZPMENGMzBoVzA4aWRHbms2aWUzdXktRGVkZmhLcXhhUjlTWXIwc1dOMnlsV1F6Y0tkeU9HQQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google’s New Gemini AI Agent Gets Purchasing Power to Compete with Meta Muse and OpenAI Dots - Crowdfund Insider",
+          "summary": "Google’s New Gemini AI Agent Gets Purchasing Power to Compete with Meta Muse and OpenAI Dots Crowdfund Insider",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUllSGNXbGVPbnlxM003QmYxLTNnZnVKc2hBek5lZ1BVNkVHMVo5NDRQOThBaDVQd1JxQkI5aFBWd0ZSVjVUMjZ2OG01UFhOZFp2MkpxX3M5YkJLanhDLTNOVHFodmJ2VkNZWHZLSWpJczFRTElEcVlzVFRQY2NJem9IUXhvbjZ2MDQtdkZ3YUhMQXAxb3pMakxaa2xCY2dfYmFQOVV2Vzg2QzJMRXgtU3ZzNGczN2NtZW4tMDcyTGNYQmJpQ0hDTFhuRG5QaXc1TDNRbWlKYw?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Newsweek sues OpenAI, alleging copyright violations in training its models - Al Jazeera",
+          "summary": "Newsweek sues OpenAI, alleging copyright violations in training its models Al Jazeera",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India",
+        "Lawmakers query OpenAI, Google, Meta on privacy; states sue on safety - scanx.trade",
+        "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+        "CNBC-TV18 #AIPulse | US Sues AI Giants, Meta Rolls Out Time Limits For Teens - States seek halt to high risk AI, not damages - OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek named in US suit - Google settles US claims over Gemini for u - LinkedIn",
+        "US states sue OpenAI, Meta and Anthropic over AI safety risks - Computing UK",
+        "US States Sue OpenAI, Google and Meta Over AI Safety Concerns - The Hans India",
+        "Google’s New Gemini AI Agent Gets Purchasing Power to Compete with Meta Muse and OpenAI Dots - Crowdfund Insider",
+        "Newsweek sues OpenAI, alleging copyright violations in training its models - Al Jazeera"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: States Sue OpenAI, Anthropic, Google and Meta Over AI Safety Risks and Potentially Dangerous Models - Benzinga",
@@ -2404,86 +2484,6 @@
         "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
         "COP31: Microsoft, Google, Amazon, Meta and Oracle Face Climate Risks as AI Data Center Spending Surges 75% - GreentechLead",
         "Anthropic IPO carries link to metals markets - Construction & Demolition Recycling"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
-        "AI Companies: Nonprofits sue OpenAI, Anthropic, Google, Meta and SpaceX to freeze frontier AI at today's level - Dealroom",
-        "AI Companies: OpenAI, Google, Anthropic, Meta and SpaceX Sued to Halt AI Development - Coin Edition",
-        "AI Companies: Four Nonprofits Sue OpenAI, Google, Meta, Anthropic, and SpaceXAI to Freeze Advanced AI Development - Techweez",
-        "Policy & Regulation: OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development - ETLegalWorld.com"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
-          "summary": "arXiv:2611.14935v1 Announce Type: cross Abstract: Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.14935"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Nonprofits sue OpenAI, Anthropic, Google, Meta and SpaceX to freeze frontier AI at today's level - Dealroom",
-          "summary": "Nonprofits sue OpenAI, Anthropic, Google, Meta and SpaceX to freeze frontier AI at today's level Dealroom",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUJVWnRhQ2VRU1pXc3JORWhVOXNKTjRTYjJxS04wVjV5Skp5bWpGU3hwX1lfaEJlZklQSXpxeDU2V3JwWDEwOVltaXY2VnhOTGlnS1BUNHR2c3l4NVU3QTNvd2R0VlBXamFXU2k3aklYdnIxQ01wLVIxNzJ1RV9jcWlFNjE5Vm83c1ZZS095dFB5RC1iVjYtNzBYWVBpRUc0ZGl3R2czM3A1QnM5dkdhMjB6RGt6MXV6Qy1pNnZNZWRySXB2eVE?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "OpenAI, Google, Anthropic, Meta and SpaceX Sued to Halt AI Development - Coin Edition",
-          "summary": "OpenAI, Google, Anthropic, Meta and SpaceX Sued to Halt AI Development Coin Edition",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3VFV29jRmRaVHlQN3E0RTVKMG95Y1lWd2dFQV83d3lWZWlkTU1ZejNHdW5YSEV5MVdDRS1YX3N6RW9jaFduVE1hclJlVFF0dUpMVWt2b3h6aFBKdjVDODlWMVZNMFBUaE9pbUFEX2dBVlFaX1JZMnpfd3JpSnZKdlpnVDlGd29ZaVpWZGpPclJqYlNUSV9r?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Four Nonprofits Sue OpenAI, Google, Meta, Anthropic, and SpaceXAI to Freeze Advanced AI Development - Techweez",
-          "summary": "Four Nonprofits Sue OpenAI, Google, Meta, Anthropic, and SpaceXAI to Freeze Advanced AI Development Techweez",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmJYcGE0Tm8zOE1JYW1nd09TU0JtcXM1bS1uVEk2TVFoZ2kxdFRDNzJORldlLXZwZ1EwZVk1MV9MOEJoRkZ1czRQZUVpQVhGY2l0Ml9YRVlRY3dwaDg3YWhSNk82aEM0a0QzSEVZekFXSmdZQXN5VTBuRG9WRDhTanRQelQzaDYxUnRR?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development - ETLegalWorld.com",
-          "summary": "OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development ETLegalWorld.com",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTWNpX3ZvMDlMenhxUWJMMUZXNWxpbDFtWlBiWGlBNFgyc2pOSjJHVC0xUXJzU29sZ3pRZkVBakNZTHN1Sks0YVFFT0V0X3hUNWVQck1qNDQxZTJUS2hRczdMRXcwRlVWT1NmYmVmZU5UOUo2RVBmU1dGZ2VQWWVrQmhVZzNMdFRxQWVRaVZVSDFidFpVU0pOYms4QUdkWHM3YXZtaW55TTJBQXA0dExBUHNXMGhUNl9OWERYYjZDQXdYMVZpSHRnY3lwejcwa21UZkFSUXJyeDdoTldhMk9XSGJtNHh4Z9IB6wFBVV95cUxQUE1CSUdjSUswWG9UbmpxcXZZVmJSTXFWQmNBVTR1MFpCRGFuTVEyODBFTThDb3N1NzBiYzgyM1JNQ0tkVGdCMUgzS3lOUlcycURVeWMwRERqVzZtRUs3SzVUT21tYUFZcUs2OGZkeHJuUFZlb200STB5VS14YjRBTW1FZDA5QXg1azJjd3JGYjktMHdrQU1BaHpxV3RRTXprMTZCdDJFd1NrV3VvdFNuMU1VRTVENkxsS01wVzJYOVVqd1oyYUJvWU1mcFVERGV4YUpJWXZ2QzV1Y2haU1pXZHNUYlhvWnFva3B3?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "A frontier machine intelligence for human neuroimaging",
-          "summary": "arXiv:2611.15094v1 Announce Type: new Abstract: Medical imaging is essential for diagnosing disease, guiding treatment and monitoring patients over time.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.15094"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Food Critic: An Agentic Visualization System for Auditable Restaurant-Safety Reasoning",
-          "summary": "arXiv:2611.15843v1 Announce Type: new Abstract: Generative AI agents are increasingly being embedded into visualization systems that can search data, invoke tools, summarize evidence, and produce recommendations.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.15843"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models",
-          "summary": "arXiv:2611.16628v1 Announce Type: new Abstract: Reinforcement learning can teach vision-language models (VLMs) to decline harmful image-text requests, but how safe the result becomes is set indirectly, through reward weights found by trial runs.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.16628"
-        }
-      ],
-      "discordShort": [
-        "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
-        "Nonprofits sue OpenAI, Anthropic, Google, Meta and SpaceX to freeze frontier AI at today's level - Dealroom",
-        "OpenAI, Google, Anthropic, Meta and SpaceX Sued to Halt AI Development - Coin Edition",
-        "Four Nonprofits Sue OpenAI, Google, Meta, Anthropic, and SpaceXAI to Freeze Advanced AI Development - Techweez",
-        "OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development - ETLegalWorld.com",
-        "A frontier machine intelligence for human neuroimaging",
-        "Food Critic: An Agentic Visualization System for Auditable Restaurant-Safety Reasoning",
-        "Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models"
       ]
     }
   ]
