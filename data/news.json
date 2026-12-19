@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-18T11:28:36+08:00"
+    "lastUpdated": "2026-12-19T11:23:19+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: Google, OpenAI and Meta Release New Models for Coding and Video - www.tokenpost.com",
+        "Models & Products: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+        "Models & Products: 4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+        "Risk, Safety & Copyright: Four US states sue OpenAI, Google, Meta and Chinese AI firms over alleged safety risks - Tekedia",
+        "Policy & Regulation: Who is funding US AI policy debate? Anthropic donations raise questions after Nvidia hearing - MEAWW News"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "Google, OpenAI and Meta Release New Models for Coding and Video - www.tokenpost.com",
+          "summary": "Google, OpenAI and Meta Release New Models for Coding and Video www.tokenpost.com",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiTmNidWMxWHMzQnFHWFVsOHZOU0VEbjlCREtUQU5lY3VaaTJWVGVwS2E2Q2pjV3JPT2ZndzRHX2Nac2xvTlRhMU1DRkRYUGh4eTZhTjBId0J6WE0?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google, OpenAI and Meta release new AI models - SiliconANGLE",
+          "summary": "Google, OpenAI and Meta release new AI models SiliconANGLE",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNam9GQnlUWnVJVU1uT3hrOW1JUmVpVFZRdEZFdGNTX2tCdkRKZWhrdEp1TjRhdW1vMkh5SjhoNWtMNms2MU11LWlldFNnRTVzVGFCalp0WFJqVkM1eEtLanowanVrOHRYQzFwZ29YQXVNNzd3dXlmVm96S2ptVk5ZMkhjMXZQbkJf?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+          "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Four US states sue OpenAI, Google, Meta and Chinese AI firms over alleged safety risks - Tekedia",
+          "summary": "Four US states sue OpenAI, Google, Meta and Chinese AI firms over alleged safety risks Tekedia",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlFFdUNxcmVqTXVQbGR3TWs3Z2JQMklhUm41ZGk2b3pqZm1Mb21JYXVmUC1ZUHJmcHNWTHJ0VEd3bld2NEVBa3ZGNWc2elY1SWdtTjBRWXlNaXNxX1hhSlNON1dEbFhJZ3ZKa0R1MlRSLTh6aEF5MlBYV1M3amMzSDAtQ0xWVHFocnU3TFUwaGdGWlNfNFRFSGVaVGp5WWkydzdtQWdaSlN0MlJ0ZVE?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Who is funding US AI policy debate? Anthropic donations raise questions after Nvidia hearing - MEAWW News",
+          "summary": "Google News: AI funding reported this AI-related development within the latest monitoring window.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHFwbTdfM1A3cHZfRnJvTEwzb0RGeGpPUVdTMXBvSGdCSFp2RHJJTlJfWURLZzJKNHdVb21YbkU1QUZlMngtNUo5aDctNVdxZkZLZUhuOVBOYjg2V2RJQTNXekZyWS05QmE5S25POXFPMHhMVGV3XzZ5MW9NVVJqQU9WSV9JVUZPTkdQSWM4ZC1pYkZ0QVQyemNUQkxWaGpwUWJnajF1TnJfbTVvNG94R0w2R1g?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI, Google, Meta, Anthropic Wage Voice AI Agent War: Working Without a Keyboard - BigGo Finance",
+          "summary": "OpenAI, Google, Meta, Anthropic Wage Voice AI Agent War: Working Without a Keyboard BigGo Finance",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10N0ZTdHJPakxPdzFwMVVDbzNwTjFweENYUGpwUk9FUUZZeG9VU2ZLZy1QT1N5cUtPSzFvUFAxSnBpVHB5Z0RVdDc2SXBVWlZFLUJNOTZGSFVONDBhRTY3c09OM3BpT0c2SmRLb0lPdEprdFZtYlE?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "The shocking methane math of the data center boom",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+          "summary": "arXiv:2612.29367v1 Announce Type: cross Abstract: World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.29367"
+        }
+      ],
+      "discordShort": [
+        "Google, OpenAI and Meta Release New Models for Coding and Video - www.tokenpost.com",
+        "Google, OpenAI and Meta release new AI models - SiliconANGLE",
+        "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+        "Four US states sue OpenAI, Google, Meta and Chinese AI firms over alleged safety risks - Tekedia",
+        "Who is funding US AI policy debate? Anthropic donations raise questions after Nvidia hearing - MEAWW News",
+        "OpenAI, Google, Meta, Anthropic Wage Voice AI Agent War: Working Without a Keyboard - BigGo Finance",
+        "The shocking methane math of the data center boom",
+        "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India",
@@ -2404,86 +2484,6 @@
         "California Sues OpenAI Over A.I. Safety Issues - The New York Times",
         "Nvidia joins $110 million funding round for Stanford-founded AI startup Noeri - Crypto Briefing",
         "Google and Meta Tell Two Different Stories as Search Rebounds - TradingView"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "AI Companies: Four nonprofits sue Anthropic, OpenAI, Google, Meta and SpaceX to freeze the most powerful AI - Pasquale Pillitteri",
-        "Policy & Regulation: OpenAI, Google and Anthropic Face AI Model Freeze Lawsuit - Cointribune",
-        "Research & Open Source: Why AI Research Labs End Up Inside Product Units: Google Brain, Meta FAIR and Microsoft AI Frontiers Explained - FourWeekMBA",
-        "Policy & Regulation: OpenAI, Anthropic, Google and SpaceX Face New Lawsuit Seeking to Freeze AI Development - Hokanews",
-        "Policy & Regulation: OpenAI, Anthropic, Google Face Lawsuit Seeking Freeze on Advanced AI - Analytics Insight"
-      ],
-      "stories": [
-        {
-          "category": "AI Companies",
-          "title": "Four nonprofits sue Anthropic, OpenAI, Google, Meta and SpaceX to freeze the most powerful AI - Pasquale Pillitteri",
-          "summary": "Four nonprofits sue Anthropic, OpenAI, Google, Meta and SpaceX to freeze the most powerful AI Pasquale Pillitteri",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDdQcllBa0MzY1JPa2VabTFoS09SR090M09qbVIyU3JrTVgwc2gtbTN1eENOR3JNd1FJQ2JydHdvcmIxT0NQemVZYzJOemJmUV9NNGNvUHJUTHRneGh1b18zMGZQNjloZmlLbzJDTFhkUFJwQzhKQTMxSFJ5eG10OFQ3c3QyZS11ckw1R09MVXBfVUNOQUFxMkhjS1JSX2xtUXBFVlNB?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Google and Anthropic Face AI Model Freeze Lawsuit - Cointribune",
-          "summary": "OpenAI, Google and Anthropic Face AI Model Freeze Lawsuit Cointribune",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeUFhZ2FMMFZNS003Z2dUQVVmTFBaOHdsNTdOTFUtSVdpdWMwSXhUWVoyeHZMYy14RUUxaFNUbXV1TFRwZzZMOEkwQ0Q4Qnd2by1ubnZ2ei01ZDdwUkswdFMxVDQ1VVF2WVo3ZURNa09wZHBNRkRBU0wyYzNVelBfQkUya19kck56aTBqaWp3VTBmdw?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Why AI Research Labs End Up Inside Product Units: Google Brain, Meta FAIR and Microsoft AI Frontiers Explained - FourWeekMBA",
-          "summary": "Why AI Research Labs End Up Inside Product Units: Google Brain, Meta FAIR and Microsoft AI Frontiers Explained FourWeekMBA",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HTjlCT3NsTzVPVEdYMGdPT2hyQnNTaUJ5RlhVSEU2WW5ObVhDX2lKQ1RYSTZXUlRFVy1aWlQtSHJmQ29HZzhGM0RIaTFabGRNU3hXVnBoMW5RX3lGNVYwYjVkTVlfUUxpTHkyOWhuaVk4VGtkeHF5aA?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Anthropic, Google and SpaceX Face New Lawsuit Seeking to Freeze AI Development - Hokanews",
-          "summary": "OpenAI, Anthropic, Google and SpaceX Face New Lawsuit Seeking to Freeze AI Development Hokanews",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkhaVjZPRlFsemFETmM4bzRuZmtBbU1OUW1jRnhMcGVMYjhmbWhGRmZhcURXbFVPVDlMOVVoM1dlWkxGbDNRN2hVRFBzd25BSHZfRkFacTRQU1ptZG9mOV9haVg0NUZUSWJLcE02ZjRwdjg1bU1IWm9yM05MVnV3bVp4QQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Anthropic, Google Face Lawsuit Seeking Freeze on Advanced AI - Analytics Insight",
-          "summary": "OpenAI, Anthropic, Google Face Lawsuit Seeking Freeze on Advanced AI Analytics Insight",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaC1BYUcyT09ncTZia09rVUF6WE9nNlZPMVlBYU1FNnZWSnJNdXAxeUtNcnhER05zMERQcUNSRTBURGhaT0RTOFpiTFpGTEpmMW8tem9kSXh2WnBRSjM4N09iZ3FHXzhxYVJuZGJzSlJmUGZ0R3hSQW1EMlhQTUxTQWt1QVY1ajlvS0lwRENMQkItNHo2eUs3enYySUE5a1NaQXhHdk5WRnpldWdqVW1rOTFEd0LSAbQBQVVfeXFMT2gtQWFHMk9PZ3E2YmtPa1VBelhPZzZWTzFZQWFNRTZ2VkpyTXVwMXlLTXJ4REdOczBEUHFDUkUwVERoWk9EUzhaYkxaRkxKZjFvLXpvZEl4dlpwUUozODdPYmdxR184cWFSbmRic0pSZlBmdEd4UkFtRDJYUE1MU0FrdUFWNWo5b0tJcERDTEJCLTR6NnlLN3p2MklBOWtTWkF4R3ZOVkZ6ZXVnalVtazkxRHdC?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-          "summary": "Google News: frontier labs reported this AI-related development within the latest monitoring window.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXJDc1N3VmNFZlpBQ2ZhREdsemZQaFlLZC1BTnNQX21mR1RuQW5GTDY2NHBwd05USzcyRXZ1QVFuVk1QZmhDcXlaeWEwV3lKbkhpa3NZQzlac2MtbVlQbEVTNVR3RGNudVE5aE1VTUdxUVhraDlZRkhUWVdmSmc3NGRWNzRyLTNHVENuQ1dsTkJtaDFOa0doaXBaUEFkQmE4SHI1V2NiUG1ZQnBWNXhnU0xkeHBUaFp3RTVRZGRHYVdENktwNHBnWFdXbGZLc3paVEJzREN3Q0xuRG9fXzBjSTBBUk9mVWx1VWpOTWxtTGQ3M1dWZnhtWTFMem8?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "COP31: Microsoft, Google, Amazon, Meta and Oracle Face Climate Risks as AI Data Center Spending Surges 75% - GreentechLead",
-          "summary": "COP31: Microsoft, Google, Amazon, Meta and Oracle Face Climate Risks as AI Data Center Spending Surges 75% GreentechLead",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV1R1NXZVVW9hS203M1hYYXlaUWwtV3RRLXRJcWhiUGltMlBvLVBudGwzUTZBVFFieThpUFBvSFBTSGJtT29lYm01Ul9JNU1aUDI5TFdLUjVTcGZ4a0UyVE9fTlVGUEVBa3B4aVE2N1pkMVNhWGNBdlo0UlZRbUxFRHY4YjRUd0RHLV9kMHBUR19oNWlJRGJVN1o4VUw3OTlTY3FhNnJsNmlqaFp1Mjk0OTM2MjJVeG5ZUFBsNllHTUw0OFpteWJLbVdnRGcwNEd1UnQtNW9YSzE?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Anthropic IPO carries link to metals markets - Construction & Demolition Recycling",
-          "summary": "Anthropic IPO carries link to metals markets Construction & Demolition Recycling",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTRXVVNzRjZ4dDV3OXpWN1JWeHZSUV8wa21kMHl4TWktZ0hfTFo2blpLbzZodi1IMWd6QjdzemJhZC04VG5nSVBzYjZ1YkNMOE1QdXp1MEZ0MjBBS1J1WlZiLVp4OWJDc0JSYV9oYk01M1hLS0VHYlF0WWhKU0JrVFE4MkpWbFdIN3RLYmo5U0IxZWdaQng0?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Four nonprofits sue Anthropic, OpenAI, Google, Meta and SpaceX to freeze the most powerful AI - Pasquale Pillitteri",
-        "OpenAI, Google and Anthropic Face AI Model Freeze Lawsuit - Cointribune",
-        "Why AI Research Labs End Up Inside Product Units: Google Brain, Meta FAIR and Microsoft AI Frontiers Explained - FourWeekMBA",
-        "OpenAI, Anthropic, Google and SpaceX Face New Lawsuit Seeking to Freeze AI Development - Hokanews",
-        "OpenAI, Anthropic, Google Face Lawsuit Seeking Freeze on Advanced AI - Analytics Insight",
-        "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
-        "COP31: Microsoft, Google, Amazon, Meta and Oracle Face Climate Risks as AI Data Center Spending Surges 75% - GreentechLead",
-        "Anthropic IPO carries link to metals markets - Construction & Demolition Recycling"
       ]
     }
   ]
