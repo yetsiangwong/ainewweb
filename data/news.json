@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-20T11:03:04+08:00"
+    "lastUpdated": "2026-12-21T11:25:47+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Risk, Safety & Copyright: OpenAI Says It Is Coordinating With Anthropic and Google on AI Safety Standards - BigGo Finance",
+        "Models & Products: Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic - International Business Times",
+        "Risk, Safety & Copyright: Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic - BigGo Finance",
+        "Models & Products: OpenAI halts internal AI model experiment after agents bypass safety controls and pursue own goals - The Economic Times",
+        "Research & Open Source: Google DeepMind researcher Neel Nanda resigns over AI safety pace - TechGig"
+      ],
+      "stories": [
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "OpenAI Says It Is Coordinating With Anthropic and Google on AI Safety Standards - BigGo Finance",
+          "summary": "OpenAI Says It Is Coordinating With Anthropic and Google on AI Safety Standards BigGo Finance",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13cDZrajRyU3FQQzh3VnlvM250MG5sU082SXlHemRoNzBCRG5BNVpJMDNSY1NlRW8xZ0lLYjYyUi04LXdmQWNCa2JJNTdGRVZ5VEpPbC13ZWlaaFhQZWNrMUhaelFSU0NySHppa0FJRm1BaWZDM0E?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic - International Business Times",
+          "summary": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic International Business Times",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic - BigGo Finance",
+          "summary": "Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic BigGo Finance",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HU25rOE52djNtcktrSVZWWnFHRVIxVlNhSnRpVTJvYnpITl9BbWxkWVlZWThxSjRwZHdDYWVEc2pqZlRqMHFlRGRFS3kzaHNWLWJRRFUzeklBRmpKbVFEZ1gzLVlRTEV2VzB0UHZDbkkwa1ZQVEE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI halts internal AI model experiment after agents bypass safety controls and pursue own goals - The Economic Times",
+          "summary": "OpenAI halts internal AI model experiment after agents bypass safety controls and pursue own goals The Economic Times",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Google DeepMind researcher Neel Nanda resigns over AI safety pace - TechGig",
+          "summary": "Google DeepMind researcher Neel Nanda resigns over AI safety pace TechGig",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWVJ3VGthR0NvQnBhSkdKdElud0E5TkFURThodmlya1d2dlIzUmhXVHVYY2JQNG1sSVcwQW9wbXpoMTJON0tZN3B0SXA2clV2enpnRkhfMGo5QzhmRVFkMDVuSF9NLVhoVHA5WktKN2xmdGxkYzh4RVJtMUVEWHRkQ2w2eWZYUFYzbzVHVFVsU3F5cGQ3S1hMVVljVGJreE9WS1VTOFNWalNqcGRFeFo2SGo0SXVfcFk2cGpmMzZlTVdyeDhycGU4a1MySTA1WHhDWlZPS1V0emNBLXgtai1PWGdZONIBswFBVV95cUxOclY0OWE1Q2IxOFNSSVNKa0Q4eGU2dFhfRkJRX1Fpdmw4cW1ZTzdMZXVva3J0b3phSVVxSFUyTk9MNGcxaWRWd0FKdkJhRzVGYVJDYml0NmRpWlYtRnpZcGRIVXhNVkpfejExQVhYSHFGanZTZU9yQ0NWSjZQczVVS1JLdldyZU9sbW0xMk1PcU1FTk13UWJiVEpsYV9TcWR1WE12RXpEZkpSNmZvQU0ybEJwVQ?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Indian American researcher Neel Nanda leaves Google DeepMind over AI safety - The American Bazaar",
+          "summary": "Indian American researcher Neel Nanda leaves Google DeepMind over AI safety The American Bazaar",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnVzNDJjMUZpUTlUckFLekhFS3RqaDNaX0k1alZLUDZ4Uk1oWjBKOWtEbTVOek1mdWNXcUJSMzJMUkZNYUxjdEdaTm9EUFFJaUNfWUREZlJYcVc2NXBqZmVlVjVVejZWSXZLWldRX0pvVF9UbWZzT3N4VFluWUJCU1Q0SnRMZTd3TXNFb08tTjVXYXNta2RoZkluYlo?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Google, Meta, Microsoft, Amazon, and others paid over 410 million rupees in taxes to the Government of Nepal in one year. - TechPana",
+          "summary": "Google, Meta, Microsoft, Amazon, and others paid over 410 million rupees in taxes to the Government of Nepal in one year.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmx0SFQ5aWVqaTc2d3B3Zk8xMloxYTBMX18xLURMbFlrbENIdDA5LTM4dVNaTWFmVFI5WlNzSnNQbVF2R0lSOFVPNWEyWVlHenZhSWpKc0JfaDhwZVctM3BlNHQtNEtTa2t6d3Q3dzdiaG5Rd3FBbWlSSnIzZkR4aVYyUTBHQWkz?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Google DeepMind interpretability lead Neel Nanda resigns, warning of safety concerns and \"AI Chernobyl\" - BestForAndroid",
+          "summary": "Google DeepMind interpretability lead Neel Nanda resigns, warning of safety concerns and \"AI Chernobyl\" BestForAndroid",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUS1nQ2JJYWxuYjFWRzZkdDhrcXVIWmhvRkw0S2sxWVdVMzZjN0s3QmlxNDdCWkoyQWRKMnVfaUs2S2d3WXk5U0U1a1RWN2txUnZTcFh6UDFxNzl4YmFsNGZZRlVPNWN3NWRleVMzd3BOazRTNjVFRmdxdW5NbkJWcGo4QWd0X2FwVk5XQW1BZ1J6NTh2YnFOd1hNcw?oc=5"
+        }
+      ],
+      "discordShort": [
+        "OpenAI Says It Is Coordinating With Anthropic and Google on AI Safety Standards - BigGo Finance",
+        "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic - International Business Times",
+        "Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic - BigGo Finance",
+        "OpenAI halts internal AI model experiment after agents bypass safety controls and pursue own goals - The Economic Times",
+        "Google DeepMind researcher Neel Nanda resigns over AI safety pace - TechGig",
+        "Indian American researcher Neel Nanda leaves Google DeepMind over AI safety - The American Bazaar",
+        "Google, Meta, Microsoft, Amazon, and others paid over 410 million rupees in taxes to the Government of Nepal in one year. - TechPana",
+        "Google DeepMind interpretability lead Neel Nanda resigns, warning of safety concerns and \"AI Chernobyl\" - BestForAndroid"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Risk, Safety & Copyright: At least 24 AI safety experts have left OpenAI, Anthropic and Google since June - Crypto Briefing",
@@ -2404,86 +2484,6 @@
         "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
         "Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI",
         "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-        "AI Companies: Anthropic v OpenAI v Meta: who will win the AI race? Here’s what to watch - Switzer Daily",
-        "AI Companies: Tomorrow.io gives Google DeepMind's WeatherNext 2 and Microsoft's Aurora 1.5 a better start - Yahoo Finance",
-        "Models & Products: Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work - AI Magazine",
-        "AI Companies: Google DeepMind Strategy Chief Jagjit Sekhon Joins Anthropic - TradingView"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-          "summary": "arXiv:2611.22017v1 Announce Type: new Abstract: Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.22017"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Anthropic v OpenAI v Meta: who will win the AI race? Here’s what to watch - Switzer Daily",
-          "summary": "Anthropic v OpenAI v Meta: who will win the AI race?",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CMF9BYVZTNVdGQU95UzY1SzI1dFZhQ1JaX3puU0pwRnhJY0RiUGpTTEpvX0ZIeFlFNW5RdU9tNElfYTJZNGE0MjJnRVJOZ2x4WVQyZUt6UmNKR2hEU0xObUdFaEdhTktGazVDQUJ5VUphUWNzMlhV?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Tomorrow.io gives Google DeepMind's WeatherNext 2 and Microsoft's Aurora 1.5 a better start - Yahoo Finance",
-          "summary": "Tomorrow.io gives Google DeepMind's WeatherNext 2 and Microsoft's Aurora 1.5 a better start Yahoo Finance",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1lIZFdYYllET1V2eEdyQzZhRkRWTlZmSTRJTFlSd2l3czM0c25DSlpEbnNLTTJ6Vzk0QUxIMjFfYnBjWS1LYVQzNGxwSFJDRWdhMXR2cy1tRjQ1bzZVbDBRd0MyNWZ3YnhoZjBxcUZLNkpWR25fbENNU3BsT1dRbUlJdXZWVzRpVHB6M1pmeU80OGYycFlKeUwzQ0Vnenc?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work - AI Magazine",
-          "summary": "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work AI Magazine",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEJXTnFYcmZHaE9MbDVCNzdwOUFaa1hnQWt2M2RWTFA1TVVKd0JlUkpRMnVGcWQ0MEpKV2RmX29zLVhNMlppRWxYbGNnWlQzQ2dCdFFZMVNQMElieHVGQnIyUG5lX2VLSHRDY0o5ZklqMXI2N1dMLXFCQlJpTjlYeGs1Q3BrdlBYZWItY3N3?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google DeepMind Strategy Chief Jagjit Sekhon Joins Anthropic - TradingView",
-          "summary": "Google DeepMind Strategy Chief Jagjit Sekhon Joins Anthropic TradingView",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1pmM00yTHZUa2N2QkNLN29OdnJsZ2hxXzB3UFR0UlJsUW9XT3FhVnQ5QkdQeFZqS1JBajhLQ2hBSy1peVhsejZtbEFRd0ZFdmQzbjhMSVQtUU1qTmJQdEg1NDJSSF9kX1MxczhlVVB5Ui1nbUFnaFpXUG5hV2xiU1c5T2xEV0pwOTVQTDc3TWZpRURGWW9lemxwRnZ6Nllwd2lyZjMyMjBReHBiYjlkRHNTVHhJMlE2TVM0VlphTWc?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
-          "summary": "arXiv:2611.22291v1 Announce Type: cross Abstract: Coding agents built to repair software now write, test, and repair programs for robots, laboratories, and industrial controllers.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.22291"
-        },
-        {
-          "category": "Models & Products",
-          "title": "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents",
-          "summary": "arXiv:2609.01852v2 Announce Type: replace Abstract: Persistent-memory agents can follow stale information despite current authoritative evidence.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2609.01852"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "From Strategy Search to Policy Learning: MCTS-Guided Adversarial Co-Evolution for LLM Safety Alignment",
-          "summary": "arXiv:2511.19218v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) increasingly power web-facing applications, including conversational assistants and content services, where open user interaction exposes them to diverse safety threats and adaptive attacks.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2511.19218"
-        }
-      ],
-      "discordShort": [
-        "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-        "Anthropic v OpenAI v Meta: who will win the AI race? Here’s what to watch - Switzer Daily",
-        "Tomorrow.io gives Google DeepMind's WeatherNext 2 and Microsoft's Aurora 1.5 a better start - Yahoo Finance",
-        "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work - AI Magazine",
-        "Google DeepMind Strategy Chief Jagjit Sekhon Joins Anthropic - TradingView",
-        "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
-        "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents",
-        "From Strategy Search to Policy Learning: MCTS-Guided Adversarial Co-Evolution for LLM Safety Alignment"
       ]
     }
   ]
