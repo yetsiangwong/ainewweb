@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-21T11:25:47+08:00"
+    "lastUpdated": "2026-12-22T13:00:54+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "AI Companies: US stocks rise as Google, Meta lift markets – Anthropic falls, Nikkei, Kospi slip - The Financial Express",
+        "Research & Open Source: Google DeepMind Senior Researcher Resigns: \"AI Safety Monitoring Has Only 6–12 Months of Shelf Life\" - BigGo Finance",
+        "Models & Products: Former Google DeepMind Researcher: ‘We Should Be Getting Pretty Worried’ About Future AI Models Going Rogue - Howl.link",
+        "Research & Open Source: Former Google DeepMind researcher Neel Nanda warns of potential \"AI Chernobyl\" after quitting over safety fears - Dimsum Daily",
+        "Risk, Safety & Copyright: DeepMind safety lead exits Google, urges AI pacing rules - Dosya Haber"
+      ],
+      "stories": [
+        {
+          "category": "AI Companies",
+          "title": "US stocks rise as Google, Meta lift markets – Anthropic falls, Nikkei, Kospi slip - The Financial Express",
+          "summary": "US stocks rise as Google, Meta lift markets – Anthropic falls, Nikkei, Kospi slip The Financial Express",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0duUW1UX1pNOVM1TXZIM0VuRGoyWTRXM2dOS2VTWlloNWNwRktvU1ZxaDhsR25hRmR6RTFjdGJ6S3BuZm5oZnU5VGtUTF9QbkZac2hMTUM4cGNJMkE4ZFFBSG5hcWlHNDRGeGw2ZEc3bUs3M3VnbG9zY05kZE9Cak95OWlNRi1BaDhta0VtRzRaenNYSEdoU1VHYVl4QjBlYVJiWlF6ZVZwM08xTzN2N0hWU09Sc3kxaVdNZUtGSUJjbXV2UTlVd2hrMUZFaVdXbTRUcUNPONIB3gFBVV95cUxOLUc1UTVDZEF5NktmbjRodjI0Yng1R0FOSERFaTM0MHJfcmxvSHZ3Q1ROdU5KZVB0VXA4VlQxb1Y5dzR3alc3XzA5RnpwSzJsNzhJaFBWRnBfWW9sS1AtUWsxTmFUcUxuOGxBaEJJeVBVZGZ3anU3MWdNSXNUcVVsMVQteTdRTUpBalF3TTM5UWd2NnpjTmFlc2NXdklDVDk4bzNTb1VpM1A4MHNPTnZjOXdpQlAtcmRhQ2ZiclpISDc3eDhfZ2NWWUdROWxLNU9oTVZlR3U5MUtGaE5ERVE?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Google DeepMind Senior Researcher Resigns: \"AI Safety Monitoring Has Only 6–12 Months of Shelf Life\" - BigGo Finance",
+          "summary": "Google DeepMind Senior Researcher Resigns: \"AI Safety Monitoring Has Only 6–12 Months of Shelf Life\" BigGo Finance",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16S2c1TGRVSjdFY2tFeklBbmFqTGxjYUszVDhHUmxZWEtENDRHS1d6RDd4bTBwVWtqUzBMRG1nTE1FQlE0RmxZTDVuN1VoVWRYNldxaFliYVgzWmJvR0MyZlhZNVpIMlR3bU16VXBRRUJoOUp6eWc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Former Google DeepMind Researcher: ‘We Should Be Getting Pretty Worried’ About Future AI Models Going Rogue - Howl.link",
+          "summary": "Former Google DeepMind Researcher: ‘We Should Be Getting Pretty Worried’ About Future AI Models Going Rogue Howl.link",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RbUtXYTFBWFlqSGFpRjZNdlRJRXhVTEFuc0xwWldjdFRWLVF3THh3OUNISWRmMzh0aWE4?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Former Google DeepMind researcher Neel Nanda warns of potential \"AI Chernobyl\" after quitting over safety fears - Dimsum Daily",
+          "summary": "Former Google DeepMind researcher Neel Nanda warns of potential \"AI Chernobyl\" after quitting over safety fears Dimsum Daily",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSC04aGFTUWJES2JsT3N2enVPXzhocjcycVFvWU4zWmZuS3VjVVZXMEtadVl6RHE4NWZldDNETFFWSkhuT3VDSHdCRkdEbndkM0U4MF8yTU1zczVBaWFyQ0pZX2d2STI3WUVURHNQR0tGZkhla1FoWXhEYTlqaTl4RzBQbnRYRWZLOG5sQVk4NU5aSkdDRFRWNFBFaGl4TG44NmNjWWYzMFFKUE9KWC00dTFmelMtajdnZnQzRWd5eEFMN2RUNE5wU3NMWDdlaGlKSjg0?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "DeepMind safety lead exits Google, urges AI pacing rules - Dosya Haber",
+          "summary": "DeepMind safety lead exits Google, urges AI pacing rules Dosya Haber",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkUtU003TjNrb2ZfS3kxbVpwaDZ4MlgwRVNndTljNlhsdEFCbVktSFZqdlJMc0VDLWliY1ViTVJIVmZ3SWttU0d1QWROcGlKTHZNb0ltaVpGdFpyLUVXRHdsLTc4bmU1STkzV3dDelRWSzI1TGpsYno4cnRfeTFCWWZOQ1FfOUdsd21hVTY5Tk1wYU1aVzAyZXc3WEdsOHc?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Anthropic Weighs Paid Early Access to Unreleased Models as Chip Financing Talks and Safety Delays Co - AD HOC NEWS",
+          "summary": "Anthropic Weighs Paid Early Access to Unreleased Models as Chip Financing Talks and Safety Delays Co AD HOC NEWS",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMm4yQmZOY1ZaM1lSR25pVU5JNzlGVDhTcjdWT3QxN19pMTNmZzBwVmUwVm9IZnY2YmViZUhqS0E4M3V0OHItNmdtUFgwNzNuaXliZjUzLS1xUUJISlJJZEZKY3VJWkFuOVdvMFhPZ3lEOXZsM2VXZUJjaFVCaTB5RTlUU1BiSUJoLXpWOWZqN3hZSHVMYW5BLWRvTVBKa0FjcWRoanZZcVpIbzZmZXdOM1hvaWVDNDgwdEN6OHdNamdxNlF1ZDB2LWdUb3FUVm1uTklyMm40YnB3OFVyLVZyQ2UzblMyV0pqWmQ2a1NheGRfb0ZHeDR5YXpvdFAyZw?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
+          "summary": "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress The Motley Fool",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLVVJNTRGUko2eThVTVFFejBPa1pNQUE5U3RfRU94OXp2c0l4WERVdndPazNONm5GZG03VUt1WUNoQ3B3ZHliYlhXcTFhVjdTZ1hpMGtTVkRjaHNPc0I5ZWFBWHFIUTBrTVhLRTlrbzR5ejZCY0ZlY2d2RW5tcEZjaDRoQUtDbGh3QjFDSmNleHk4UEllaVdEaklhVmRsOGRHV0JROEo2VW42MzBCZm04MGtKXzRPczBiZk9EQ3pfVlBBNV9hRzZYMGJ4REJoNEc4?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Google DeepMind AI safety lead resigns, urging governments to slow frontier AI development. - Pluang",
+          "summary": "Google DeepMind AI safety lead resigns, urging governments to slow frontier AI development.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGpJQUpTSDNWeno1XzR0cG1kQmFTbGNvZTB3Mk5mTVVtSDdxSy1TMGxXUmdTUUhYQW42d05qOWdkZnZ2TkhLSGN3bWFpTHFJM3lFOWFjVDZOMUZXaUs3WW0xbWY1UDdFNTljdF9oWURGa3NrUDkwWUpNMGVGakNQYnJ1VXlhOERTYXMxOE5qdW1uSHkwZ1g2YnBlUWtzU3M?oc=5"
+        }
+      ],
+      "discordShort": [
+        "US stocks rise as Google, Meta lift markets – Anthropic falls, Nikkei, Kospi slip - The Financial Express",
+        "Google DeepMind Senior Researcher Resigns: \"AI Safety Monitoring Has Only 6–12 Months of Shelf Life\" - BigGo Finance",
+        "Former Google DeepMind Researcher: ‘We Should Be Getting Pretty Worried’ About Future AI Models Going Rogue - Howl.link",
+        "Former Google DeepMind researcher Neel Nanda warns of potential \"AI Chernobyl\" after quitting over safety fears - Dimsum Daily",
+        "DeepMind safety lead exits Google, urges AI pacing rules - Dosya Haber",
+        "Anthropic Weighs Paid Early Access to Unreleased Models as Chip Financing Talks and Safety Delays Co - AD HOC NEWS",
+        "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
+        "Google DeepMind AI safety lead resigns, urging governments to slow frontier AI development. - Pluang"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Risk, Safety & Copyright: OpenAI Says It Is Coordinating With Anthropic and Google on AI Safety Standards - BigGo Finance",
@@ -2404,86 +2484,6 @@
         "Making Mathematical Knowledge Explainable, Accessible and Interoperable Through Large Language Model Integration",
         "MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations",
         "Meta-RL with Bayesian Linear Task Models"
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-        "Models & Products: How Web Research Agents Interpret User Priorities",
-        "Models & Products: Google DeepMind releases Genie 4, a world model users can change from inside the scene - MLQ.ai",
-        "Policy & Regulation: Google, Meta, and TikTok Raise Concerns over the Revision of the Copyright Law - Veritask AI",
-        "Industry & Funding: Nvidia Says Meta, OpenAI and CoreWeave Adopt Vera, Expects CPU Revenue to More Than Double in 2028 as Phy - Benzinga"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-          "summary": "arXiv:2611.22017v1 Announce Type: new Abstract: Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.22017"
-        },
-        {
-          "category": "Models & Products",
-          "title": "How Web Research Agents Interpret User Priorities",
-          "summary": "arXiv:2611.22989v1 Announce Type: cross Abstract: Web research agents gather information online and write cited reports, including financial analysis.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.22989"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind releases Genie 4, a world model users can change from inside the scene - MLQ.ai",
-          "summary": "Google DeepMind releases Genie 4, a world model users can change from inside the scene MLQ.ai",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVdMOEZ2a2NsRzR2S0xBVFJqdGlKZDFGcnBlZjIwWURGNS1NZGM0OXR1YTNrMWlRbnJfYy1NVFQ0WWhrc3dfOEV3V2wzdWxrQ1ZCSlRaUjBCLUpyYy15a0M5SlJ2SGgxUG1rQXI2emFNazY3c3BibWZacldBNlJDSm1PM2ozMEZOemYtVEhqVnBPTWpBSHIxR29GZzg2dm93aFlkdUlJcTJXQQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Google, Meta, and TikTok Raise Concerns over the Revision of the Copyright Law - Veritask AI",
-          "summary": "Google, Meta, and TikTok Raise Concerns over the Revision of the Copyright Law Veritask AI",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTc5Tl9LeFZFdDhTRjdRSGs1QXVHbDBKQXhFcjNQZDRrYmZVYnVzN3pLbFhXOVVWTGFGNjJSdFVpTkJhU0ZlR3lxUmNqbGZOUm5IczFaN3ItMGNqNGxxN3o2ZkVtR0lROWxfc2llY0I0TW5haDFacHdPMnhzbzVUc3ZkMmVUdUtDa1Q5cXVYYmZwc1RaYk44ekxBZTg1emYtX181S25Nc0luSGM?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Nvidia Says Meta, OpenAI and CoreWeave Adopt Vera, Expects CPU Revenue to More Than Double in 2028 as Phy - Benzinga",
-          "summary": "Nvidia Says Meta, OpenAI and CoreWeave Adopt Vera, Expects CPU Revenue to More Than Double in 2028 as Phy Benzinga",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMingJBVV95cUxNaFhyZnkzTjJVZ0RKZWJlNkY4X0txdkNrNFJZM0d6TWJyWDBpckkzcW1fdzFGSGFwOVRpQzBPVl8xYl9oWG1LZ2FjeTVaU0VWdDJmUUk3dHpYN0tQNG93R0FxaVo2VmhMR0QxaFRCdEdpbjJMOGo3d2Zhb3pyYVpYbExXdm5JeXFIamlPSHctMjBmbXFIWXBkZzBuY2szajMtLWhfYm5jLU9wdk9XejZneUotTGZYcEltbVctd0RCN3lMNmZzeTE2cjhaNTVWWGlKT0FlVTRMZXViNTVHaE1aT253ajJ1X1BnRThDSm55LWIzRWZ4ZV9XbFpVVnBoc3F4ZWIyZkk4QXE2R29vVWVFTWRHMzdMVk8yYTV1NzhR?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
-          "summary": "arXiv:2611.22291v1 Announce Type: cross Abstract: Coding agents built to repair software now write, test, and repair programs for robots, laboratories, and industrial controllers.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.22291"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI",
-          "summary": "arXiv:2611.23106v1 Announce Type: cross Abstract: Generative Artificial Intelligence is transforming the role of natural language in computational systems.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.23106"
-        },
-        {
-          "category": "Models & Products",
-          "title": "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents",
-          "summary": "arXiv:2609.01852v2 Announce Type: replace Abstract: Persistent-memory agents can follow stale information despite current authoritative evidence.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2609.01852"
-        }
-      ],
-      "discordShort": [
-        "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-        "How Web Research Agents Interpret User Priorities",
-        "Google DeepMind releases Genie 4, a world model users can change from inside the scene - MLQ.ai",
-        "Google, Meta, and TikTok Raise Concerns over the Revision of the Copyright Law - Veritask AI",
-        "Nvidia Says Meta, OpenAI and CoreWeave Adopt Vera, Expects CPU Revenue to More Than Double in 2028 as Phy - Benzinga",
-        "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
-        "Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI",
-        "The Memory Trust Gap: Reliance on Stale Evidence Across Model Scales in LLM Agents"
       ]
     }
   ]
