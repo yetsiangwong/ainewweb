@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-22T13:00:54+08:00"
+    "lastUpdated": "2026-12-23T12:16:55+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Research & Open Source: Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s - Howl.link",
+        "AI Companies: Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress - Cryptopolitan",
+        "Models & Products: Google DeepMind Gifts Employees Argon-Filled Element Cubes, A Nod To Its Periodic Table Of AI Models - OfficeChai",
+        "Models & Products: Google DeepMind Tests Safety System for AI Agent Actions - TOKENPOST",
+        "AI Companies: Anthropic Tops 2026 AI Rankings as Google and Meta Rebound - Demokratis.co.id"
+      ],
+      "stories": [
+        {
+          "category": "Research & Open Source",
+          "title": "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s - Howl.link",
+          "summary": "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s Howl.link",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXUWIxeXlBTTl3c0hvUUZGTDlZRTQ5WExiMlJnc05sUEJkY1BLbmJjdWwwclJBZWFTczg0?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress - Cryptopolitan",
+          "summary": "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress Cryptopolitan",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkdFNnZPdjRVR1p3SjRMOW9SZFhYMWk1WEFwZEJaRW10QmpvLVFNLV9qRjlzakNmcWhYd2U1VUZhYVFLV2V2N0hNMWxTLUZHdDEtRzhlTmVldS1RTnFBYzNvME1fVmFSd0VLUEVJN05SMkstUFlRRms4SEE1OHZvY3FiWGxiRUxUMmVpM1R2d2IwU0JqMUY2UE1xOUlyNTI3SDhncU5NOUVkdFE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Gifts Employees Argon-Filled Element Cubes, A Nod To Its Periodic Table Of AI Models - OfficeChai",
+          "summary": "Google DeepMind Gifts Employees Argon-Filled Element Cubes, A Nod To Its Periodic Table Of AI Models OfficeChai",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMm1GMi1YNXVBY0tzNGg2V0o2VURTRXhoYlJYcGFXdW5uSWZNcEotYmxPaUtFRnZhTGlJODJoRnJWQ3dPOGZuck9mUGJzNnBLYzkzcmFveE43SnpXbWE5cTBsU0Vpck5JMWtzZnIyQ3JCU2c0YklMVmlDaVNGbGd5Y250clBXb0ZFQVYwQnQxdjE2dDBOWUV6WHk2NS1BWUR2OTlta2NLQ2NmQ0V1VzA0TURITkg2aEZlZWg2cmNXX3pHRUFq?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Tests Safety System for AI Agent Actions - TOKENPOST",
+          "summary": "Google DeepMind Tests Safety System for AI Agent Actions TOKENPOST",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbWtvbGktbTA5d3RWOGlsdTdrQ0trUkF3ajV4M1hmTG5aLVBCSGRaNEdTNmJxcE9fbzN6Nkt3SDdpSTRQTHJsaUdHTV9CUERiNjZ5YzFVV2dCSEU?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Anthropic Tops 2026 AI Rankings as Google and Meta Rebound - Demokratis.co.id",
+          "summary": "Anthropic Tops 2026 AI Rankings as Google and Meta Rebound Demokratis.co.id",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wM1RxUWs2ak9NR2lmc1NqUVQtRE5QRGpaWjNHc09raHBQUjRZLWRFMEIzenQ0aGREb0lyb2hfc1hpZUVtRWR2S1diVlpNYzYwU3NFc2dscXhkUDdpekZIUHptQUg?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Neel Nanda leaves Google DeepMind for AI safety nonprofit METR, warning that the industry is moving too fast - Latin Times",
+          "summary": "Neel Nanda leaves Google DeepMind for AI safety nonprofit METR, warning that the industry is moving too fast Latin Times",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42aW9oSU05UFp5QlZ6NjZTNXh6blE4aEh3Q0R3XzhQRzJrbzlNZFB4SGNsQ3ozbG92MzJVbHZYVUZmNllHMFNxUG1LNk5BZmJqWkFlY2VoU3VhM0dYUkNBNm5rNXQ5Qjk4aDFDVWE3ZVRTUEJ3VTYteUROOG0?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Video | Google DeepMind Engineer Quits Over AI Safety Fears: \"I Didn't Expect This So Soon\" - NDTV",
+          "summary": "Video | Google DeepMind Engineer Quits Over AI Safety Fears: \"I Didn't Expect This So Soon\" NDTV",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObDJfRXFVQWVsN1RMRzhTRUFGY081VHo1ZXZnNkoyR0tYNUV4V29GSXhuTHdCOEJQR1phY0h2Sy1QdnY4Q010RF9LZVFrZ2VEMTZqVnFkMXdsSERZY1phVFAxZjEzbmxzQ1h5RVk4bWV5aTBoR20wQjFuaXVQMkxRT1VYQ2xnX21acjB1ZW1lalQ2MnlHZlAtbVJmT2ZvYUJXSFdxNW1yeUh1WTNaLUdzdFlzbTltUQ?oc=5"
+        },
+        {
+          "category": "Research & Open Source",
+          "title": "Former Google DeepMind Researcher Warns AI Is Outpacing Safety Measures - gadget.qoo10.co.id",
+          "summary": "Former Google DeepMind Researcher Warns AI Is Outpacing Safety Measures gadget.qoo10.co.id",
+          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2Z6UG9HR0hESU1yeXY2cHZwTG5LeDctQmhPU183MEhuSkFBNWdLQ0ZwQ0o2aDljVlBiMWhCUVF2RldhaFpRLV8zMmxwcThWNUg4c1VWWVJmal9jMWNXRENWZXR4c2tLN0QtNWNIMFdMUHZDQTVORms2YmMxY3pmSTh0MGJoemdNMllfZFBPQ09ldnRmay1xSGdsNFlJMWdCaWEtTmRCNnoyMUdGWVE?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s - Howl.link",
+        "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress - Cryptopolitan",
+        "Google DeepMind Gifts Employees Argon-Filled Element Cubes, A Nod To Its Periodic Table Of AI Models - OfficeChai",
+        "Google DeepMind Tests Safety System for AI Agent Actions - TOKENPOST",
+        "Anthropic Tops 2026 AI Rankings as Google and Meta Rebound - Demokratis.co.id",
+        "Neel Nanda leaves Google DeepMind for AI safety nonprofit METR, warning that the industry is moving too fast - Latin Times",
+        "Video | Google DeepMind Engineer Quits Over AI Safety Fears: \"I Didn't Expect This So Soon\" - NDTV",
+        "Former Google DeepMind Researcher Warns AI Is Outpacing Safety Measures - gadget.qoo10.co.id"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "AI Companies: US stocks rise as Google, Meta lift markets – Anthropic falls, Nikkei, Kospi slip - The Financial Express",
@@ -2404,86 +2484,6 @@
         "Signal to Restrict Screenshots to Block AI Agents, Urges Regulation on Apple, Google and Microsoft - BigGo Finance",
         "Apple’s New AI Agent Could Put It Up Against OpenAI, Meta, and Anthropic - TipRanks",
         "Pentagon standoff, copyright lawsuit to AI safety concerns: 5 controversies that have put Anthropic under - The Times of India"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Policy & Regulation: From Data to Valves: A Self-Learning, Production-Grade Edge Stack for Sustainable HVAC Control",
-        "Models & Products: Apple works on agent to counter OpenAI, Anthropic and Meta: report - Seeking Alpha",
-        "Policy & Regulation: Self-Rewarded Reinforcement Learning for Better-Structured Medical Explanations in Small Language Models",
-        "Policy & Regulation: MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL",
-        "Policy & Regulation: Disagreement-Guided Agentic Data Curation for Multimodal Safety"
-      ],
-      "stories": [
-        {
-          "category": "Policy & Regulation",
-          "title": "From Data to Valves: A Self-Learning, Production-Grade Edge Stack for Sustainable HVAC Control",
-          "summary": "arXiv:2611.24052v1 Announce Type: cross Abstract: Learned HVAC controllers rarely leave the simulator, and those that do are typically trained offline, frozen at deployment and retrained from the cloud.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.24052"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple works on agent to counter OpenAI, Anthropic and Meta: report - Seeking Alpha",
-          "summary": "Apple works on agent to counter OpenAI, Anthropic and Meta: report Seeking Alpha",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZml5cjgyS3dTMzBwSi16OGpzM2lwS2xQc2o4c0xvTmk5SGZtTjMyU25qN1c4LU1mVTB0MVd4cXZwQS1sUGFZZmRrM24yS2FsTW1nUmM2Z2ktUVBtelNERk1fdXIxRGMxZGYtaER3XzJjbnZZWGlFdjU4VDhHaGs3bk1UdHdOd2hpdDdDUTh1NFduUkc3RlpFUXlJeXhPUVd3OEdBUQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Self-Rewarded Reinforcement Learning for Better-Structured Medical Explanations in Small Language Models",
-          "summary": "arXiv:2611.24650v2 Announce Type: new Abstract: Small language models (SLMs) can run on commodity hardware and support privacy-preserving, on-premises clinical deployment, but their medical explanations are often short and poorly structured compared with large language models.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.24650"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL",
-          "summary": "arXiv:2611.24413v1 Announce Type: cross Abstract: Many multi-step off-policy temporal-difference methods handle policy mismatch through products of per-step trace coefficients, leading to a trade-off between variance control and long-horizon signal.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.24413"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Disagreement-Guided Agentic Data Curation for Multimodal Safety",
-          "summary": "arXiv:2607.14256v2 Announce Type: replace Abstract: Written safety policies in multimodal settings define categories whose visual boundaries span many contexts.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2607.14256"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Making Mathematical Knowledge Explainable, Accessible and Interoperable Through Large Language Model Integration",
-          "summary": "arXiv:2607.24512v2 Announce Type: replace Abstract: Mathematical models are central to formalizing research problems, yet their documentation often falls short of FAIR principles.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2607.24512"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations",
-          "summary": "arXiv:2510.03666v3 Announce Type: replace-cross Abstract: Industrial accidents, particularly in high-risk domains such as surface and underground mining, are frequently caused by unsafe worker behaviors.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2510.03666"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Meta-RL with Bayesian Linear Task Models",
-          "summary": "arXiv:2512.20974v5 Announce Type: replace-cross Abstract: Deep Bayesian reinforcement learning adapts to unseen tasks by inferring latent transition and reward models, but existing methods typically rely on variational posteriors and evidence lower bounds, introducing approximation error and unstable task representations.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2512.20974"
-        }
-      ],
-      "discordShort": [
-        "From Data to Valves: A Self-Learning, Production-Grade Edge Stack for Sustainable HVAC Control",
-        "Apple works on agent to counter OpenAI, Anthropic and Meta: report - Seeking Alpha",
-        "Self-Rewarded Reinforcement Learning for Better-Structured Medical Explanations in Small Language Models",
-        "MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL",
-        "Disagreement-Guided Agentic Data Curation for Multimodal Safety",
-        "Making Mathematical Knowledge Explainable, Accessible and Interoperable Through Large Language Model Integration",
-        "MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations",
-        "Meta-RL with Bayesian Linear Task Models"
       ]
     }
   ]
