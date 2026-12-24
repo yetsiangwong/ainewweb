@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-23T12:16:55+08:00"
+    "lastUpdated": "2026-12-24T12:24:06+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Risk, Safety & Copyright: NCPCR names Meta, Google, Microsoft among firms consulted on child safety guidelines - Storyboard18",
+        "Policy & Regulation: Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation - Law Commentary",
+        "Policy & Regulation: OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans - New York Post",
+        "AI Companies: OpenAI, Anthropic, and Meta accelerate in the race for Voice AI market share. - Vietnam.vn",
+        "Policy & Regulation: Senate investigator warns Meta, Google, OpenAI, and SpaceX not to retaliate against whistleblowers - The News International"
+      ],
+      "stories": [
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "NCPCR names Meta, Google, Microsoft among firms consulted on child safety guidelines - Storyboard18",
+          "summary": "NCPCR names Meta, Google, Microsoft among firms consulted on child safety guidelines Storyboard18",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTlJdGR0c2I4R0JHQjQwSUgyakM5dUNnWm5NZnJoRjM4V2l6NXU1Uno3bkJMYzI5aFY3N2lqa3F1YWVnVzJZQkhweWpQdDlQNVBUMkpxVGRHazM4MV9TLTFPTDV0bUl4Rm56OUtLYzRDUFFPbU5RcXJabG0xOC1waU5zd2RybW1zNzNEV3VBbjd3cXZpX0FWU0ZrclVUV0hTQzFwdnE4MFdwMWtHejQyREVLWkPSAboBQVVfeXFMTk9wSXVQWmsyRXFiY0ktalpmNzl3SXRhN2hlNkFzYnZ0YWszODdqY2xKbW5VU1hjNkNfUzBhaGNBa2tsN2hmc0RRTDFfWDVzX2RmUU5RWHlQWHNGTHZvQXd6am1tU0tEYVhNajJPYk1pbGM2czhrekk5a2NYZDhtVWY4alBsZVBpSzB1YlhXLWlZMWNQYVRjdzk1V0VySVRGaXBwdmJtcl9aaGJZd19fdGVNNTI4cDZpVHB3?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation - Law Commentary",
+          "summary": "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation Law Commentary",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHN3cnp5QWFjU01wME9YZFFYd1QybzIyTUdwY1ZGR3RzcXVnVWhkWmZNdlNvdEk3Z1RUOC1aR2dGZ1hMbUlERmFyUHlPOUhzT1pQY09wWFotZ0s4QS1DejV5YTZWNC1ULWtkRjU3VEhIRWVpcHR5Sk5OQmNxb29ZRDYtS1JMRzl4bkxsSmRucGViM0wwaXhSSmJ2UlByX3YxbFNV?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans - New York Post",
+          "summary": "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans New York Post",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWZfN0QyTWVlUEs1dl9CcmZQNjU4V3RybnFzcXNqR0xpUTJYRFV1RGdCSlFwR2RJcVdOUXRZOTZNbmZWbWYtUmMxOVBlZkVwcGw0SDZsM01RUnZCU0RGVWtPSVFrLXREdmNrc2diZWg4WjJiUUtfMHlXdDZ2MnkwU09kSXpYeUp2ZlFtTHBPVkxtU2QyWEllVFliY2cyUkRfWjVZN19UOS1ETHRZWndWckU2bEp6NG5zc0E?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI, Anthropic, and Meta accelerate in the race for Voice AI market share. - Vietnam.vn",
+          "summary": "OpenAI, Anthropic, and Meta accelerate in the race for Voice AI market share.",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE1zVFRwSVVqUEktVTNLMUp3RzVUanNHTFN4LVNhS0VQelpkTncyUnh2ZzBJS2dOQUNYekN0b2lEOFRnUFdjd3plV1oxQ1BDSnZybU8zWHNYdWhHZ1pxalpyYkt5SVB6ckotRFpmMWttdG9HX3pFX2lOSHpUYU5QVWQxT3UxTEYwbUxpeHRfcEoxbUtzbVZvSko1anowVEk?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Senate investigator warns Meta, Google, OpenAI, and SpaceX not to retaliate against whistleblowers - The News International",
+          "summary": "Senate investigator warns Meta, Google, OpenAI, and SpaceX not to retaliate against whistleblowers The News International",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYm9pLW8wTzB2d2RuZHFVcDY3OTVLUG1nOU52dWdCVjdpSHFVX0VmMXIzRm50c1YxNTVOMjBXNTR6R1V6clRGSFB0VWFkYkZDQjlfcnJwMFhNOWJ1QXcwbXUwT2U3cmpCVUtDYWE2ZFp4ZkFfZUQxYl81d09CSUJmWlp1akhIa3F3Q0IwQ2wwY2pvbWVtTWRzdDJqcjF5WGhLM0hRRldFNmNGemUtX0k2Zk0zRFB4X2pXQWVXNTUydWw1bkxfLXJPb0pMR2p2dmFiX2Vv0gHPAUFVX3lxTE4zUmtqMXdOU3pZZ1NKY1poQ0hYbDJZdmJZa2lITXhVM25GMG41bGkzN0s3Snc1bzhjalAwcEN1OUdEN29DTVlMRmJpTkJuTlB3dHFVS2V6NVJmQnlCUFlKeVhhSlRxa2JjS2htR2cyVlREeHYyNTVyOFpKZFQwdTRya0xBdk5pcEp6ZWtVX25Cb0ptOVVRS0VwUkNCNzBkZFBhS3Q3Q2hOVUFBQXQ0MG1ma296dDBnc2htZEZraFQ3R0wzUWNtdXRzbEFtdWYtaw?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Senator warns OpenAI, Google, Meta, SpaceXSI not to punish whistleblowers - MLQ.ai",
+          "summary": "Senator warns OpenAI, Google, Meta, SpaceXSI not to punish whistleblowers MLQ.ai",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkRmaG1FSFRGRldjTGJWcXotN3JJS0czcldvVGNQWFR4X25QNnRDb3hZcnZ0LWdfYlVycEQ4UzA1T2JHQlE4Rzg1eFNRVXpjTTYwTEpyQ3hUc1l2UUFPVWc3UjI5dkdmRlg2YmZzbUtpRXVVbTlOaXpFZlA4TU1jdkt6ZDVxcXZqZ25qcXJPaFh5dThTQmc?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Senator warns Google, OpenAI, Meta and SpaceX against retaliating against AI whistleblowers - CASRAI",
+          "summary": "Senator warns Google, OpenAI, Meta and SpaceX against retaliating against AI whistleblowers CASRAI",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3VpSnZDM1M0TUhQTm4tNnRIcHY3cWRqMHd6ZTF3ZTdIdWxCWUo1Q1ppWHo5MkNaVUZzbFVfTFl3M1pYQS0wTGtWMjZINFBuRV9yUkpiby1xb2g1QXNHY1FVTVFLeC1iWWF4SjNEaGF0T21UaXU0d2hZM1J1QW4xRDlR?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "AI Copyright Battles 2027: OpenAI, Meta Face Crucial Court Rulings - The 420.in",
+          "summary": "AI Copyright Battles 2027: OpenAI, Meta Face Crucial Court Rulings The 420.in",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBta1dNMFoxcDE4T1dia0Y1aHVVbmNVQVRPMGZiV01MVEotMnp3ZjNHNUU1YUtBT0Z1OEI3bEs2Mzc2cWRlRWUtR3Y1bkVaLVRoQ1RxZVBQMVY2UGszWXNHUVVwRUNwTTVfbTVOSDR2Rk5leDFRQjJZcWZR?oc=5"
+        }
+      ],
+      "discordShort": [
+        "NCPCR names Meta, Google, Microsoft among firms consulted on child safety guidelines - Storyboard18",
+        "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation - Law Commentary",
+        "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans - New York Post",
+        "OpenAI, Anthropic, and Meta accelerate in the race for Voice AI market share. - Vietnam.vn",
+        "Senate investigator warns Meta, Google, OpenAI, and SpaceX not to retaliate against whistleblowers - The News International",
+        "Senator warns OpenAI, Google, Meta, SpaceXSI not to punish whistleblowers - MLQ.ai",
+        "Senator warns Google, OpenAI, Meta and SpaceX against retaliating against AI whistleblowers - CASRAI",
+        "AI Copyright Battles 2027: OpenAI, Meta Face Crucial Court Rulings - The 420.in"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Research & Open Source: Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s - Howl.link",
@@ -2404,86 +2484,6 @@
         "Google DeepMind Hires Hume AI CEO and Engineers - Wisevoter",
         "As Meta bets big on Muse AI agent, early safety mishaps surface - Banglanews24",
         "Google DeepMind hires a philosopher to think about whether AI can be conscious - Crypto Briefing"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Policy & Regulation: COPYRIGHT NEWS—Anthropic and Meta self-helped themselves to AI training materials, new lawsuit asserts - VitalLaw.com",
-        "AI Companies: Apple Stock Has a New AI Catalyst -- It Could Take on OpenAI, Meta and Anthropic - TradingView",
-        "Industry & Funding: Anthropic Shares Plunge Over 9% After Record IPO Debut As AI Stocks Slide; Nvidia, Meta, AMD & Intel Face - Free Press Journal",
-        "Models & Products: Apple Is Developing Its Own AI Agent to Compete with Meta, OpenAI, and Anthropic - Mezha",
-        "Models & Products: Apple To Build Proactive AI Agent to Challenge Meta, OpenAI & Google - Free Press Journal"
-      ],
-      "stories": [
-        {
-          "category": "Policy & Regulation",
-          "title": "COPYRIGHT NEWS—Anthropic and Meta self-helped themselves to AI training materials, new lawsuit asserts - VitalLaw.com",
-          "summary": "COPYRIGHT NEWS—Anthropic and Meta self-helped themselves to AI training materials, new lawsuit asserts VitalLaw.com",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLW9HRlRYZGg3aXBsVEllckNNdEJ5a3BMZXYxeWphaUJranRsTnd2QldMY29xNHI3U2JDZTA1Vy0wVGZZRGZyVkRuaFJWLVBMd1QybEVnU1VBejBIem9QSnJyVWdhOHJrZWxNS0dvVFpmZVoxaGp5aHotUzdHalVwM3pjdXhxckVVemlsUWhzbjd3WnlyLUkzdVlyTS1ka2tYSU9acHFaQVhRZXczOTZaQkQzbUItemZnZmdVdDI0TzRTNUhqemtsNUNMdnBQbDhWRG5aY0hCekRtLUg4ZDFkWV81aE91aHVReWgtVG5WaE1pS0lDVmpUTTFNZ3Zzdw?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Apple Stock Has a New AI Catalyst -- It Could Take on OpenAI, Meta and Anthropic - TradingView",
-          "summary": "Apple Stock Has a New AI Catalyst -- It Could Take on OpenAI, Meta and Anthropic TradingView",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ0FoUkZ3NWgtRTI5dDdoY01tUGZWcldoRzhwenF1ZVVlall4OXh0ZnN6YUxiUjN1NDZyOGw3QUFhNDFJWHJHMEp5Yk1Ed0xGY2FNUGxmTk9HbzhHX0lxMFcxVEJLSmgxOEt2ODloeFJ2TG5vZzU2Sk5rOGJ2M1JmdGE0N1pGRHNDZHV2SWJySHhxNE9VWTRoWFRUNEE1aW9FSDBCUGJRWGxPLWtUa05DVDJJbDVyRFdKZjBFUF8tZDVVcTlXM1BRQWx1TmZ2NDlEdHc?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Anthropic Shares Plunge Over 9% After Record IPO Debut As AI Stocks Slide; Nvidia, Meta, AMD & Intel Face - Free Press Journal",
-          "summary": "Anthropic Shares Plunge Over 9% After Record IPO Debut As AI Stocks Slide; Nvidia, Meta, AMD & Intel Face Free Press Journal",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb1NlT0dpOUJCRjNYRXNsZnlLaVVwR1BXTlEwWTVNajQ0dk5WVnFLRHQ1QXRHQkVnc3FOM2RUcjZ0MHVBNG83TTBMQTVacVRObGUzRDNrU0UtejJJS2F0YTN3RWVwNU1HN2h6SmdUOEhYNERuZ3FPSFR3XzRMYVJpaktaN0o5anRKbllJNWtaSmRYeDBWbWNwNXNPcDdzbkVuN2hWdVNzcjM4SjljZTFqYTNzWUdzX2R0SW56ZDFBNUpoYTA4UmdScWZfREhKaXNQMkVmUTdoSkhDSTVIRUgyeEU3QVlPaGFl0gHuAUFVX3lxTE9wX0dnM2t5WF9STnZmdXdUVVFZcTUwYmsyTXhKXzdrekxsaXVMVU0zRnA2NVU2SVVfaUplRnpVdG5iblJySll3bWwxLXctZi1NT1ZCekx6dHlrSFBNVnNadTF6NzQ0N3NDb1NpM0hwQ3hFMzlrVEhzRUtaN002QWNaeHhQelF4TFZibnRNbnd0eHNDdmMwVFRCbW5lWkw5c29TcEN1SXBvRzBzUXBUSjZzYUlad21fMjlmUHp6LTlTV0xRWUIwU0FVZGdLbzFyMGxFUkxQUWF6a2VRTW16cGtiZUxjaWViRTVRSkMybVE?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple Is Developing Its Own AI Agent to Compete with Meta, OpenAI, and Anthropic - Mezha",
-          "summary": "Apple Is Developing Its Own AI Agent to Compete with Meta, OpenAI, and Anthropic Mezha",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtaXVIbnNGVkZKSkJ4V2dobXg5Qzdmc3RNVXUwSG9WY2xYQmVxLWIyX3NmcFo3cFJuZ3FCQnBSOVdSZFRqMktjVy1qNk9QZmtLMmVtLWpIejZCZTRrU0tzdV9oSW53UFdRMm1JNU9pR0JaQ0XSAXNBVV95cUxQLWl1SG5zRlZGSkpCeFdnaG14OUM3ZnN0TVV1MEhvVmNsWEJlcS1iMl9zZnBaN3BSbmdxQkJwUjlXUmRUajJLY1ctajZPUGZrSzJlbS1qSHo2QmU0a1NLc3VfaElud1BXUTJtSTVPaUdCWkNF?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple To Build Proactive AI Agent to Challenge Meta, OpenAI & Google - Free Press Journal",
-          "summary": "Apple To Build Proactive AI Agent to Challenge Meta, OpenAI & Google Free Press Journal",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU12enBOa3dEQTRxVWlONlJmYmg3dlV5UmZZNU13UkhsNDd2Yk8ybXVMZUY0V1Nvai1NZ3VxMEhwSnpJSkltLUZfN053YXRWT2tzVzN6NUQydl90RU1XRzRjcmZqY3dnbzJTNkN1ZV9UT0t5YkJGYjVLNm13UlNoWkk0RjNLeVpaaXVHbTI1UXMzVHdOdnFsc3pIR1J5WUhFMmhUd9IBqgFBVV95cUxNaERtaWI0N3NpTXByTGRHbFhUV1psbUNBY0dXbDM4X2RsTWRzMDhuNjBEZGJsYlJJekJwTFBoNGY3TFd0eG95R0dEaklPWDIzUmZuR2ZwWkdGbVdpaDFjdkZFN2U2Qm5WTWhnOVJXMnJyV0FsVTRQQWdrVnFzYV9FR2hCR3BFdjBMaHBOREpPT0lUenhDZEFZa1JyeHplYjZnRDYtanluYmFpUQ?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Signal to Restrict Screenshots to Block AI Agents, Urges Regulation on Apple, Google and Microsoft - BigGo Finance",
-          "summary": "Signal to Restrict Screenshots to Block AI Agents, Urges Regulation on Apple, Google and Microsoft BigGo Finance",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVVVZFZzRzOGM5SF9CbGZoWjVSYUh6MHlFeURhWGFFeXpaWG92MW8xbFQ5U2FKUnlMN1RneWZ0VlYwV1duRngyWEpkdVN6V1hyVHN2c211M3NjcUl6SHFaS2h5SEVmR05FS2NVQmhqSW8yR1BPaFE?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple’s New AI Agent Could Put It Up Against OpenAI, Meta, and Anthropic - TipRanks",
-          "summary": "Apple’s New AI Agent Could Put It Up Against OpenAI, Meta, and Anthropic TipRanks",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2hpZFBHQWVuUlR5UHFjdThLenlVSUFoLV9NTnhVb2lnR2lEMlVGTDQ4ZmZ3MTdXRXF2aWU3ZkM0b3JBOGJ0OFotNElKVU13NEpVeG14S3ppWVdKdGZOVGR1dTFITHRTckk1eGFOaE4xaHhNX0ljNDM0Rm5GYWZCQXFOcy03aEZxM0hwbV9hUUk5UjdCeVFCR1lJeGYybzJf?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Pentagon standoff, copyright lawsuit to AI safety concerns: 5 controversies that have put Anthropic under - The Times of India",
-          "summary": "Pentagon standoff, copyright lawsuit to AI safety concerns: 5 controversies that have put Anthropic under The Times of India",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOcGFkNEJfdkZUQWFtVXR2MFBpTWtwZUQtT2lOdmpHU0hSVHZSSG5ra0FEMTM0QldCMlZQbFNRZmYtOEJNSUh6UXBNeEtDenVmeF9qaVVwQmsxVDViS2ltTjNKbDhPTmowUzhTVHVWay1QVFRPaXZXdVB6aHFzZFBqM2lwV3VMOEQ4VFJZb2FPb0tKV1FvaFQ5N2lwSDAyTXY4ZU4wQnpQTi1zMldZTFNGYmlSUG5LN1k4cVA2c1VzbEdQQkFIaFpBNGlSd3ZFVHQ2bDdBcXBqckhxQnZkYmdJVnRlUTNZLUwzTVNydmdDc1ljN0JKTjZQMllwQ0pKUTN4WWZZZnJjLVFmcXo1Q2pUeTRDX1NTZUp3eTVEcXFvVWJoWFpEUmc3MXZ5MG4ydWPSAbQCQVVfeXFMTWk4SXZjUUp3a3dDMy1iczJ2bU96TDNjajVHV3E2YlJJbDVOMFJyRUJucEFDSTlPM1RHaVVuRThiY0tsNVZSaG5RdHp5d2k3SDAyb0k1N3dZUFRYaHZKU01ZRm16dG40RkdHMFE2c2RmYWhzRGUyWks5cTQyS1ZYVkpHUmkxeFF1Nzl6NDZJa3B1cEtjbF9jb0FlaWJ1dTV6OHRXX2pNTGtXZnpvcWxiRXQ3ejhsWEFES0NseWRsd3JNNHlydE1XOWdpY3JVNkFsR1oxOWU3MDFqN0JKQkJsMGRveUtxeUw2YWE2RkJBZzhqYUExTVF0NGlIWDRtUWVoQU15TEpRT3J3MnBXNW8wRWNEWWt6cUpxR1E4VHY0d0tzX0wwN2VnSlBTc2hLSEp4STJHaWo?oc=5"
-        }
-      ],
-      "discordShort": [
-        "COPYRIGHT NEWS—Anthropic and Meta self-helped themselves to AI training materials, new lawsuit asserts - VitalLaw.com",
-        "Apple Stock Has a New AI Catalyst -- It Could Take on OpenAI, Meta and Anthropic - TradingView",
-        "Anthropic Shares Plunge Over 9% After Record IPO Debut As AI Stocks Slide; Nvidia, Meta, AMD & Intel Face - Free Press Journal",
-        "Apple Is Developing Its Own AI Agent to Compete with Meta, OpenAI, and Anthropic - Mezha",
-        "Apple To Build Proactive AI Agent to Challenge Meta, OpenAI & Google - Free Press Journal",
-        "Signal to Restrict Screenshots to Block AI Agents, Urges Regulation on Apple, Google and Microsoft - BigGo Finance",
-        "Apple’s New AI Agent Could Put It Up Against OpenAI, Meta, and Anthropic - TipRanks",
-        "Pentagon standoff, copyright lawsuit to AI safety concerns: 5 controversies that have put Anthropic under - The Times of India"
       ]
     }
   ]
