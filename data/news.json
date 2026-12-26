@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-25T12:02:51+08:00"
+    "lastUpdated": "2026-12-26T12:00:27+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Models & Products: LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+        "Policy & Regulation: Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+        "Models & Products: Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage - Crypto Briefing",
+        "Models & Products: Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
+        "Risk, Safety & Copyright: OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report - Firstpost"
+      ],
+      "stories": [
+        {
+          "category": "Models & Products",
+          "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+          "summary": "arXiv:2612.38683v1 Announce Type: cross Abstract: People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as \"I am just being soft.\" A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.38683"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+          "summary": "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models Blaze Media",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage - Crypto Briefing",
+          "summary": "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage Crypto Briefing",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93RktnaHc2cFFuVXBlODY4T0ZYWDkyM011YkRLNGhubmlZS2dwY2QwbmRUbVF1WWFNRlpjNEhvc0FlLXJGekFJbWFRUDlqY25GQzJUekhYdi14ME9oWWJuT3pLUzUzR0hfWERVQmxkU2hqc095RkMzS2FpNA?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
+          "summary": "Google News: frontier labs reported this AI-related development within the latest monitoring window.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXJDc1N3VmNFZlpBQ2ZhREdsemZQaFlLZC1BTnNQX21mR1RuQW5GTDY2NHBwd05USzcyRXZ1QVFuVk1QZmhDcXlaeWEwV3lKbkhpa3NZQzlac2MtbVlQbEVTNVR3RGNudVE5aE1VTUdxUVhraDlZRkhUWVdmSmc3NGRWNzRyLTNHVENuQ1dsTkJtaDFOa0doaXBaUEFkQmE4SHI1V2NiUG1ZQnBWNXhnU0xkeHBUaFp3RTVRZGRHYVdENktwNHBnWFdXbGZLc3paVEJzREN3Q0xuRG9fXzBjSTBBUk9mVWx1VWpOTWxtTGQ3M1dWZnhtWTFMem8?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report - Firstpost",
+          "summary": "OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report Firstpost",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORjJ2eHpOdG1xVXBBa3N4aElESld2V0V3OE9JUlFxdVhxM3hTNl83TDhISktNblgtczd3SFFQaDljcXR1R3hzUTVkRXVkWWkteXAyWllBcDBscDRmcTdmNXgwdTJMQ2Z3WWMyZWxrYkt5aEhXZVBjZ0tHaERJV1cxU2l5THZuMWVZRDB1VU1HQWI1a0NTdXZ3Z2VOOG1PQzl0N2M0dDhFT3d0TVJXeFBiRXZFUHFKekNMaWpWRHNXcGQ1MFlzeXpoeXlFV2dlR0tGZktadGxPT0JpZ0Zf0gHcAUFVX3lxTE5GMnZ4ek50bXFVcEFrc3hoSURKV3ZXRXc4T0lSUXF1WHEzeFM2XzdMOEhKS01uWC1zN3dIUVBoOWNxdHVHeHNRNWRFdWRZaS15cDJaWUFwMGxwNGZxN2Y1eDB1MkxDZndZYzJlbGtiS3loSFdlUGNnS0doRElXVzFTaXlMdm4xZVlEMHVVTUdBYjVrQ1N1dndnZU44bU9DOXQ3YzR0OEVPd3RNUld4UGJFdkVQcUp6Q0xpalZEc1dwZDUwWXN5emh5eUVXZ2VHS0ZmS1p0bE9PQmlnRl8?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI, Anthropic and Meta race to own next era of voice AI - Türkiye Today",
+          "summary": "OpenAI, Anthropic and Meta race to own next era of voice AI Türkiye Today",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnkzS0xUX2N5Y3Q2QXNQRmZ5dVpnN1ROcV9nQW9JOFlIdzhDZzJjU1JDdU5lUnNkZ1R2Vm5NNEtvSkpxYWlFVkdRMm5aeVk2c1MxcHNrM2tUNDdLdmppS3BLMDFrLVo2Nmk2ZGlad0tSejZueUFTU2l3ZmlfMnp6V2NTX3NZNGxpREhKOG9JOWhEWk5tZ2Nxc2ZIcngwenhUQTZyN2ttaw?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions",
+          "summary": "arXiv:2504.19990v2 Announce Type: replace-cross Abstract: Societal cognitive overload, driven by the deluge of information and complexity in the AI age, poses a critical challenge to human well-being and societal resilience.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2504.19990"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+          "summary": "arXiv:2612.26436v2 Announce Type: replace-cross Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.26436"
+        }
+      ],
+      "discordShort": [
+        "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+        "Meta accused of big spending on 'systematic and widespread copyright theft' — to feed AI models - Blaze Media",
+        "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage - Crypto Briefing",
+        "Google's Answer To Meta’s Muse AI? DeepMind Chief Says Gemini 4 Launch Is Coming 'Much Earlier' - Stocktwits",
+        "OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report - Firstpost",
+        "OpenAI, Anthropic and Meta race to own next era of voice AI - Türkiye Today",
+        "Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions",
+        "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic - Lawyer Monthly",
@@ -2404,86 +2484,6 @@
         "Australia Threatens Google and Meta With Fines Up to 5% of Global Revenue Over Harmful Content - CNBC TV18",
         "Google DeepMind Agent Swarm Optimizes Quantum Algorithms, Arcsin Subroutine Speeds Up 290-Fold - BigGo Finance",
         "OpenAI AI Development Limits Plan After Anthropic IPO - shattered.io"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "AI Companies: After Blockbuster Anthropic IPO, OpenAI Wants AI Rivals To Agree On Development ‘Limits’, While Meta Calls For Controlled Approach - Yahoo Finance",
-        "Policy & Regulation: No Perfect Guardrail & No Perfect Guard: On the Decidability of Output Policies for Large Language Models",
-        "Policy & Regulation: ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights",
-        "Policy & Regulation: CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
-        "Policy & Regulation: Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation"
-      ],
-      "stories": [
-        {
-          "category": "AI Companies",
-          "title": "After Blockbuster Anthropic IPO, OpenAI Wants AI Rivals To Agree On Development ‘Limits’, While Meta Calls For Controlled Approach - Yahoo Finance",
-          "summary": "After Blockbuster Anthropic IPO, OpenAI Wants AI Rivals To Agree On Development ‘Limits’, While Meta Calls For Controlled Approach Yahoo Finance",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXZRS2dTVkZ5UVNWRGZtOHBqU25Qc3Fqb2lTbjRSMDFWTVVFM2NNZVVPNll3TlUzdzNZeFJfRXFRWFVzTkQtektkdENjUWtqZkUyblhuLVJpRkhJOEc4V3pUZEdlcjN0alRMMGlWUFF4NDNwTTJnSjJXbE9lWXE2YkhVaWc0Mk05dUxyVXVSMUZZTllMZW5BaFB1RkFzNDhpNjBudw?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "No Perfect Guardrail & No Perfect Guard: On the Decidability of Output Policies for Large Language Models",
-          "summary": "arXiv:2611.27260v1 Announce Type: new Abstract: Expecting guardrails to provide a general guarantee of safety fails to recognize the limits of computational enforcement and policy specification.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.27260"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights",
-          "summary": "arXiv:2611.27799v1 Announce Type: new Abstract: We present ChildAI-Gov, an explainable AI system for assessing whether education-technology (EdTech) policies respect children's digital rights.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.27799"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
-          "summary": "arXiv:2611.26940v1 Announce Type: cross Abstract: Artificial Intelligence (AI) systems are increasingly deployed in safety-critical applications, yet existing AI safety frameworks primarily define, categorize, or govern AI risk rather than proposing implementable models and methods for continually estimating, monitoring, and regulating risk throughout an AI system's operational lifetime.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.26940"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation",
-          "summary": "arXiv:2611.27094v1 Announce Type: cross Abstract: LLM agents are being proposed for bank model validation, yet evaluations that compare agent-assisted work with manual practice credit the agent with gains that come from digitized evidence and deterministic tests.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.27094"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution",
-          "summary": "arXiv:2605.11229v2 Announce Type: replace-cross Abstract: Automation platforms such as GitHub Actions and n8n are increasingly adopting so-called agentic workflows, which integrate Large Language Model (LLM) agents for tasks such as code review and data synchronization.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2605.11229"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning",
-          "summary": "arXiv:2609.16057v2 Announce Type: replace-cross Abstract: Unified multimodal large language models and multi-agent systems have advanced visual generation.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2609.16057"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Weekly Market Wrap: Nvidia Beat, Anthropic Debuted, and AI Stocks Still Got Crushed - Mitrade",
-          "summary": "Weekly Market Wrap: Nvidia Beat, Anthropic Debuted, and AI Stocks Still Got Crushed Mitrade",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KbGIyYXFUMlh0cEUtOTdac2s2X2V4cnBmVVNob3dRbDdrSUJqSDZsU2Y3eG0tQ2NNYUtScUowR1hqYVBpcnhDVkg3V0xjTGZSeHRfSTlBbUFzTHZWZzFWQ0VJZmR4c2tMd181YVhXRm5sTERuMUQ0?oc=5"
-        }
-      ],
-      "discordShort": [
-        "After Blockbuster Anthropic IPO, OpenAI Wants AI Rivals To Agree On Development ‘Limits’, While Meta Calls For Controlled Approach - Yahoo Finance",
-        "No Perfect Guardrail & No Perfect Guard: On the Decidability of Output Policies for Large Language Models",
-        "ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights",
-        "CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
-        "Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation",
-        "Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution",
-        "OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning",
-        "Weekly Market Wrap: Nvidia Beat, Anthropic Debuted, and AI Stocks Still Got Crushed - Mitrade"
       ]
     }
   ]
