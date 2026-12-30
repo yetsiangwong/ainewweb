@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-29T13:27:20+08:00"
+    "lastUpdated": "2026-12-30T12:25:55+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Industry & Funding: Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - TechSpot",
+        "AI Companies: The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress - Demócrata",
+        "Policy & Regulation: OpenAI, Anthropic, and Meta Face Court Bid to Suspend Advanced AI Models - CoinCodex",
+        "Industry & Funding: Google TPU output to rival Nvidia, Meta leases - Howl.Link",
+        "Industry & Funding: Google's TPU Output to Match Nvidia Next Year as Meta Turns to Leasing, Cracks Appear in AI Chip Monopoly - BigGo Finance"
+      ],
+      "stories": [
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - TechSpot",
+          "summary": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers TechSpot",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdXdMc1pvZXNXMklGdlQ3Vi1mamRYWUVuaTlLY0VkaUpYMFNSN2R4WnF2czJPMXdZX0lEbVhxLXUtcG9sUHJZa0VmT3hWQnBqNkNtengxZzhxOGJfMENUcGFyeUM3N2NtZFp5NTBqcnA2SVFVNDE5NVc1WF9FQ3pjQnZNWmUxeExUVm1BY2tyQ1ZiLVlfelE?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress - Demócrata",
+          "summary": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress Demócrata",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc4TE1EelBSdW1Hb3RTSU02S1ZUV0liZXAyZm00ZlRPbE1ERHFMSXVTU3N5QjFmZGhUYzcteWVwU1dKMUxiZ1ZsVi1oWUxoMU5faUVsYjJpcjM4WnRDWmVEcnZUMldBT3d1eWs3a2M2ellxY19KTC1OSy1Ba0cxS04ydlRtYWdpYU9Bd3VoVnJmZ1pSc2FXMnZyMzdrMzdYaHQ3cE0xbUtPN3RabS1IRU9laldpRzN4X2Zvc3J30gHDAUFVX3lxTE1qWTc0RG1wdlFicE0tSkpOejlUMUw1cVBxTEFXRW4zaWVOaTI1aTFxeDhFQ2xvOEIyQTRZYTBNQ0lmT2tnaFBKVlZwQlZlcHloSFg2SFpBQjdJY0pOVm9MYjN5OER2ZEtidUNxcVRqZ3B6ZmhYN2ZPb09hcHpXajVnLTYxMDZYVEF0S1FEQmY1TFMtR2FCSVJmVTA2R1dXd3R4RkZHOTFDNUxlUVl3ZThUQVR1VmVwenh5dmtlLW9jRllSZw?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Anthropic, and Meta Face Court Bid to Suspend Advanced AI Models - CoinCodex",
+          "summary": "OpenAI, Anthropic, and Meta Face Court Bid to Suspend Advanced AI Models CoinCodex",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1RUUzFjcVg4XzNfSXhhZUswdUFFWkltbGkwVnp6UkZGSWR3blBFbWFYT2UzRUhYOXRsUW4xZlZzS3ZzQTUzY2F6ZUJTWmUxd1R4c2tFLXhqTnNHSUhEVEhaWlJ5TnhGRWk4TVZYMWI3RDZTTkliOTIxbjRobGxyamVvTEVTTHdwcHRtZjBUMXJwdmtpZ25NYm9WSHdyMU1VMUhXeGpvMzVnalk?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Google TPU output to rival Nvidia, Meta leases - Howl.Link",
+          "summary": "Google TPU output to rival Nvidia, Meta leases Howl.Link",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nTTcydERwNjlIUENBMXhJYkRwSE8yNGdmMG9MM09oRXJnYUtZNF92SnU2MXZJckhOUmFN?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Google's TPU Output to Match Nvidia Next Year as Meta Turns to Leasing, Cracks Appear in AI Chip Monopoly - BigGo Finance",
+          "summary": "Google's TPU Output to Match Nvidia Next Year as Meta Turns to Leasing, Cracks Appear in AI Chip Monopoly BigGo Finance",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtZ2VNaGZqSU9hdjNVRkMwbEVYSFlITWE3ekVWUHFFb1NrcFl6NDlOOWFpdEp4aEoyMWtmbTdESmlwaVBiaUFoLWxpVGNpOXVUVVFtTGQ1XzREQlZ4bWJjbGt6VThGUllRWDk4TndBVlhqUkMzSXc?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "US summons the heads of OpenAI, Google, Meta and SpaceX: \"AI needs robust, mandatory rules\" - El Constitucional",
+          "summary": "US summons the heads of OpenAI, Google, Meta and SpaceX: \"AI needs robust, mandatory rules\" El Constitucional",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWURwdGN4dXdVQnBLaGpUMmFZelRuMGVJVGhaclhPNkpaRDZ1LXNQVDduR05BcXpsaFAtR25qQmZ6TUhlX1cwU3lOS1BQZW1lRHlVejFxbGRTT1F4YVp0WFVld2VLVWM2T1FWeUd5eEVKTE5hM2ppVzd6WFBvSG9BZ2dhZFNSb1lmbWlSaHduTTVfVmNrLUtQRWpSczFMbFZsZlpoektSX2ppd1dTX1Y0THJTZUkzWHhpT3BneUdmUlpfa1hfT1NsNUlVMFc5WDM0YmNxTTJLdVQ1cFVhSjBVWkNn?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft - Nasdaq",
+          "summary": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft Nasdaq",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzhlRUFVTDhzb0JkVkRSaTQ0WTJKWkRVWHgzUGh1ckZqNHN5STRQRGtTeUJHZ1pCalh1bDU2Ym9kcnZNS2dBbzZxUDZQTjYzSTg0MkZsQ0JPa2cwdFVPcTNFbnRlUjlXT3czcGs0MWNObTRxeWRIMHQ5Y19YQmJQWHJibUZ5dEhKakJzVldKVVliVlpTU2t1cHA2ekd4UDkwcndhMVVaVUhyN1hBdEE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Restricts Gemini Models From Exploiting Encryption Vulnerabilities - Tekedia",
+          "summary": "Google DeepMind Restricts Gemini Models From Exploiting Encryption Vulnerabilities Tekedia",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUozYjRtNndlOGVkVWpVMlJYcjRxaFhRUU5FZjNjUlh1cGZFUXJod1NqN1dNdzN5LS14SlRmNWpuZ2pPVzJ0RFd3R3ptMC1xMzRIY29WQ0l3ekVzNVp3NnFNSGM5Q0NyTmVYLTFRa1ZaMmdYWHFROE5Bd1FMSzhEdFA1UEl5QXdWSE5hQk55ajVSNDEzTDBuVWFsQzBQdUIxT3JmYkxhMFBCNkk?oc=5"
+        }
+      ],
+      "discordShort": [
+        "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - TechSpot",
+        "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress - Demócrata",
+        "OpenAI, Anthropic, and Meta Face Court Bid to Suspend Advanced AI Models - CoinCodex",
+        "Google TPU output to rival Nvidia, Meta leases - Howl.Link",
+        "Google's TPU Output to Match Nvidia Next Year as Meta Turns to Leasing, Cracks Appear in AI Chip Monopoly - BigGo Finance",
+        "US summons the heads of OpenAI, Google, Meta and SpaceX: \"AI needs robust, mandatory rules\" - El Constitucional",
+        "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft - Nasdaq",
+        "Google DeepMind Restricts Gemini Models From Exploiting Encryption Vulnerabilities - Tekedia"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Models & Products: OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times - Hindustan Times",
@@ -2404,86 +2484,6 @@
         "Anthropic Retains 80% of Researchers as Meta Talent Flow Lags - www.tokenpost.com",
         "Anthropic keeps its researchers even as Meta dangles $100M offers - Crypto Briefing",
         "Google DeepMind Releases Mass Spectrometry AI Tools - Wisevoter"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Policy & Regulation: OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning",
-        "Models & Products: Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock. - Barchart.com",
-        "Models & Products: Moonshot reportedly turns to Google and Meta models for distillation - The Next Web",
-        "Models & Products: Moonshot AI Begins Distilling From Google and Meta Models Amid Delays - Unite.AI",
-        "Models & Products: Confidence scores for gated automation of large language models"
-      ],
-      "stories": [
-        {
-          "category": "Policy & Regulation",
-          "title": "OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning",
-          "summary": "arXiv:2610.23670v3 Announce Type: replace Abstract: Chain-of-Thought (CoT) monitoring offers actionable evidence for oversight AI systems, with the potential to enable early detection and intervention.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2610.23670"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock. - Barchart.com",
-          "summary": "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXdfa3Bna1FYMHFuMy1haFR5VzUwdDBta2xLbzU3UnhnTlZVQ1JETWFKT0ZORGNDeVQyNEF5dHQ0X3loYXNlVktodi1xMHR6eTdUdGVxSnhMS1NJN0lXZnBuQTdWRGVoN3ctYkk0Y0hXSkpfLUhEQXY4N0dxcUpyQkRsYkU4NWhMVDNmMjQ0a0xXdmdCWktWaVhBYlZUd2hSNzBoOWtCTWloa1RscW9KcEdBZms1YUxlRktHM0VveVhYS0VnMDVKaGx2TzA5QkJYeTlUSENUOTV3bjZNTG5F?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Moonshot reportedly turns to Google and Meta models for distillation - The Next Web",
-          "summary": "Moonshot reportedly turns to Google and Meta models for distillation The Next Web",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnI3ZnRtNXZNZENHQWItQ0JNbkhqUkpqemJJRTM2SFBpSE9MTWF2VXluYTZlRGR0R3hqN2RTUjJyUjE1ejNaMHJlUnpvMmQ2b1VvOUZZeTk1RTBfSEgxMldqalhDLXhtVjdIaHJjV3h0Q0VxTlp6ZnV3dTlLUVU5N3Nfdw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Moonshot AI Begins Distilling From Google and Meta Models Amid Delays - Unite.AI",
-          "summary": "Moonshot AI Begins Distilling From Google and Meta Models Amid Delays Unite.AI",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObjFPRUpYdWhvSngxLTk1eWxVS0lBSjdxdm5jVWNZQ0IxdTFxOUwwdExYZHk2bUxVUF9nUlByWXdQNEk0YmlEUEhpdDdUbWtVMDJkOU1ud0pTNlV3R2NQMUg0Ynp0TDYtQWJDSzVDalkxbVQzcmFfV29SOXg0dS1uTmE4ZGJNUkdPLTRhQkhMQy1CSk1lZkE?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Confidence scores for gated automation of large language models",
-          "summary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making.",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://arxiv.org/abs/2611.33394"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
-          "summary": "arXiv:2611.33836v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are becoming general readers of medical images, yet they remain weak at locating small abnormalities.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.33836"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control",
-          "summary": "arXiv:2611.33946v1 Announce Type: new Abstract: Automated decision systems, from learned policies to model-based optimizers, often minimize costs such as energy or resource use while meeting a service requirement, for example the quality of service (QoS) specified in a service level agreement (SLA), a comfort band, or a safety margin.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.33946"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",
-          "summary": "arXiv:2611.33398v1 Announce Type: cross Abstract: Vision-language-action (VLA) models have shown promise for general-purpose robotic manipulation, but adapting to changing environmental conditions still remains challenging.",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://arxiv.org/abs/2611.33398"
-        }
-      ],
-      "discordShort": [
-        "OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning",
-        "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock. - Barchart.com",
-        "Moonshot reportedly turns to Google and Meta models for distillation - The Next Web",
-        "Moonshot AI Begins Distilling From Google and Meta Models Amid Delays - Unite.AI",
-        "Confidence scores for gated automation of large language models",
-        "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
-        "Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control",
-        "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models"
       ]
     }
   ]
