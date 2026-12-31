@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-30T12:25:55+08:00"
+    "lastUpdated": "2026-12-31T12:35:58+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Risk, Safety & Copyright: OpenAI, Google, Meta and Anthropic CEOs to testify before US Congress amid AI safety concerns: Check details - Digit",
+        "Models & Products: Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+        "Industry & Funding: Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip - Livemint",
+        "AI Companies: SpaceX, Anthropic, OpenAI, Google, Meta CEOs to Testify at US House AI Hearing - The Crypto Times",
+        "Risk, Safety & Copyright: Google, Meta, OpenAI, SpaceX Chiefs To Testify Before Congress Amid AI Safety Concerns: All Details - Free Press Journal"
+      ],
+      "stories": [
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "OpenAI, Google, Meta and Anthropic CEOs to testify before US Congress amid AI safety concerns: Check details - Digit",
+          "summary": "OpenAI, Google, Meta and Anthropic CEOs to testify before US Congress amid AI safety concerns: Check details Digit",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcTlVSVVmbnkwdjhiblJmeFJhbUlUNU15eFNGV3dJWUt0VUxEMnp1R3RXeHBqM2dBOTdKYzd6M0RqWU8yYWlhTHQ3SkhmR0RmTUpmdDd6TEFmamdLUFFEcHRHNGU4MHcwWk45RnRKVk1Kc3JBODc0dGgweGVyNXFKbWdRalRleDUxZTBfZFpKRUhBQzJsYTRjaEhKOXZ2MGo4M3Q2YnRxRUNXdGRmVG5GZzBBR1RTNC1qbUtZYU1EOUJjSnRCN3lIc0ZHcjBtdzg4X2VyZUlNRDNhcHJG0gHjAUFVX3lxTFB4TlViY29hS0dPOHdqMXc5NVZYWXpHak1zVGNjZEFwOEVKWEllY2FfcWdmdmp3SGw1cUJ4c05rb1FvNVdaa1p1N1JPNGVEUGo3Nzl4d0lqOGJmTFI1ZmIwSTExalpiN2hRTHVReEF3czVtNGlqYzNneHNaLTJOVjVZOGloekpTcWRGQXVabDllYW5VNlNLQmtsOHVvZDdtSldOdm15T0lrcWdfcVVBZHRmSXhWaU5qcENkRDc0SGR1YzlkZnREamRJU3RsMnBfa01yTFFpUXVCQjVGOVlwTjVuWTBr?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+          "summary": "arXiv:2612.43663v1 Announce Type: new Abstract: Patient simulators are important for benchmarking and safety evaluation of conversational AI.",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://arxiv.org/abs/2612.43663"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip - Livemint",
+          "summary": "Google, Microsoft and Meta turn away from Nvidia?",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSUpDRHIwaTBSTTV0OVlBSFB2RmlSbFJ6dDYyejVGT0d0SnRkYWU5Q0x0RVRyeDFDenEycDlIdUp4YUZCajc4b0h5dzc3WW1DWFlDT1A1WlVzRUxiYTlsTEFsNFh3ZWxneGlLZ0t4MjZROG1wTEhSSmZhSG91M0hGVDlET0hVVGVnSlc2azZjWXBzZE82ak1KNVZuRTFuUWFLQzNjdVM4T0lkX1JpUVNmdlpwX0JrMHAtQzFPX2dhcWYxb1lBRXZqYmtiaW5DSGdYS0JIMzJzQm5jdkZ6bGpBazlieGg2WHh0cG1CdtIB8gFBVV95cUxQT1pSZVpveTM4ZWZnbW83ZGlNVGV1U1cyWDIxXzFXRXJWclFMcDRIaVVjc2IzWi13VE9Kc19ZRm1iSU02VXRNM1BtTmhxUjRtQ2RLWU1CdENRVkpQbnA3NHFrUF9aa09FLUtOTWNnd0dtUHVCR29WYUYwTDRjZlllTWE3SlVvVlg4OXhGSVhUUmp5cXU0ODl0RExqVmVSQ0VTTENZMXF1bWtoWDJjcW5ka0dROFRCaGRfamk4YUJscFVNdDZEeGJfbHNfTDFReS1PeVJ0OFpWbGN4M0NjVmp4X1Q2OFBMa2tiUHQ4WHVxSHAwQQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "SpaceX, Anthropic, OpenAI, Google, Meta CEOs to Testify at US House AI Hearing - The Crypto Times",
+          "summary": "SpaceX, Anthropic, OpenAI, Google, Meta CEOs to Testify at US House AI Hearing The Crypto Times",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0I5a2RRZWZ4Rm1sVXdSZUZmVVlERmlDTGZHc3V4QzFGbjdueGs2dUJhWnp1azFTdmNWWTFsMjRVT0FlbUNseW5IdTdvZkY3bVg5TU9IcmlFRTVDZVkxNHRKd1VacUVRblFFb1ZkVlY4dDBPbW51LS1yUHRFdnZ6YVFXbjZTaEJlaHpLelp3dDI1a2RQUkppb3RCeUlpdTRvZzF2cUEzenB5elA1V1VXZmc0dw?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "Google, Meta, OpenAI, SpaceX Chiefs To Testify Before Congress Amid AI Safety Concerns: All Details - Free Press Journal",
+          "summary": "Google, Meta, OpenAI, SpaceX Chiefs To Testify Before Congress Amid AI Safety Concerns: All Details Free Press Journal",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaXJiRzk0MTd0UEljdWFLZ3RTYzVFTWRqX21ZV0VWNEtaZFdVRHNyMFZ5eDRVTm1WWGRIemdGTE1qU3g3VFMzcDgtOHJ1bFpreDNWUW9vTXQ1QjNldEFSVHJVS3dEcldIQ2FJLV82cVNyd3Q3T013RGtVYTBYN3pVVElITUh4ekdnWk5qajRJN3BYSEFPV1IwdjBwbFBVRnU1cHhTdnpzOFpyRXFhT2JCUVNxTG1TaElVR0lPQWZzNjkzNURzdXNBZExvcmTSAdIBQVVfeXFMT3BVeTc0LTZqZ1RnN1lCLWZQaWNwbS1yVTNaR3FaTmRmT0cxUFZqWWNhWnFSNllDYjFZSXk5bnhIX09PZ2JWd29lUmZucFNiQmZDN19yYWVQb3BNZTNMZnFQOHRGWFVJdmZHb0lnaTNxYl9FSlpfcl81YVVIV2p6UndtRlJMTl9MdUdhTHpXamRWQWVxN3lsV3JTUU9zZ2xGN0lkQW5hTXY2dGg0ZThCYnBPN1NEaEFYMWNpSW9rZkhzSno4UjR3Ykp5NENMVnlmMmNB?oc=5"
+        },
+        {
+          "category": "Risk, Safety & Copyright",
+          "title": "The heads of OpenAI, Anthropic, Alphabet, Meta, and SpaceXAI will testify before the US Congress on AI safety - dev.ua",
+          "summary": "The heads of OpenAI, Anthropic, Alphabet, Meta, and SpaceXAI will testify before the US Congress on AI safety dev.ua",
+          "whyItMatters": "Safety, privacy and copyright issues define what AI systems can responsibly do at scale.",
+          "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qa2hDVDQwTDVLdnkxV2U0a3VMMl9oeUJqN0NRN3VpdlhKZVNXbE9pOS1rQmhDYWhPUkQ3cEs5X3ZCZnNFb1VfdVQzUlZFN0M3NjlaVlUyQXVhT2pJY0ZxUlVmSHptWEprVG1GSA?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+          "summary": "arXiv:2612.43650v1 Announce Type: cross Abstract: Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.43650"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
+          "summary": "arXiv:2612.17909v2 Announce Type: replace-cross Abstract: Large language models acquire broad reasoning, knowledge, and safety capabilities during pre-training and are routinely adapted via supervised fine-tuning.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://arxiv.org/abs/2612.17909"
+        }
+      ],
+      "discordShort": [
+        "OpenAI, Google, Meta and Anthropic CEOs to testify before US Congress amid AI safety concerns: Check details - Digit",
+        "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+        "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip - Livemint",
+        "SpaceX, Anthropic, OpenAI, Google, Meta CEOs to Testify at US House AI Hearing - The Crypto Times",
+        "Google, Meta, OpenAI, SpaceX Chiefs To Testify Before Congress Amid AI Safety Concerns: All Details - Free Press Journal",
+        "The heads of OpenAI, Anthropic, Alphabet, Meta, and SpaceXAI will testify before the US Congress on AI safety - dev.ua",
+        "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+        "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Industry & Funding: Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - TechSpot",
@@ -2404,86 +2484,6 @@
         "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training - PPC Land",
         "Japan's JERA Targets Meta and Anthropic With AI Data Centers - Coinpaper",
         "Google DeepMind Aims to Measure AI Reliability - Brief IA"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Policy & Regulation: OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
-        "Industry & Funding: Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan - TradingView",
-        "Research & Open Source: Google DeepMind Researcher Voices AI Safety Concerns - Wisevoter",
-        "Models & Products: Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports - Dealroom",
-        "Policy & Regulation: LAUSD Blocks Google’s AI Overview Despite New AI Policy - LAmag"
-      ],
-      "stories": [
-        {
-          "category": "Policy & Regulation",
-          "title": "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
-          "summary": "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue DD News",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWTZuNFRvQkI3c3VuSEJac1d2X3hYeERxYUhzZVhwWXVCQ0FpbFl6VlFHc29DemdiVzJ5MmhLUVh6cldxNm5DeGxvYzg5dGlMWWxyUFhNVHVDbkVDcURhd2FfbXZ4bEdvdW5FTjdUQ1dWbHRlMG91RGxxVlJUT0JfQzRmcEd3em1GVjdQNFBkVmN0U1lKakpWN1hFRFI2MEZpS212NmIyeUZjNjFtQWkydngyR2RnUjhlbmthT3dn?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan - TradingView",
-          "summary": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan TradingView",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG83SGxLLTlUNUNuOGJwcTV3T1oyZ042YUIxUUNwLS05eXU0MDVxY2hlWDJQYjBKLUJxb3YtUGs5dzFkZ21ISFY0cmhRTEZWUnZEcVdqY0UwRURpQVdLVDUtdW5BaUxqTVJtMlYxNlZUSktiR1BHNnZHbHlPaUMyaGRkYVhKWk1ydWlwcjIwZkp1SHVjZmZFdkR4d2FkZmkxTlJYTUNYVjJvenJwazVYTTlHUXlITEZoOHFLNWt4Mmo?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Google DeepMind Researcher Voices AI Safety Concerns - Wisevoter",
-          "summary": "Google DeepMind Researcher Voices AI Safety Concerns Wisevoter",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFNGYTk4Ui10bVBZeGt3elJQY1VSR1g2Y2NmWFMtTlZENWVZRXlQdlNqdE5NVWRFSXRUbFVrd2huTENiOUhWS2dtQmsyQU9XX0NKdHhYRlZzUDhYWC1GaEFwU0ZRaFk4YW5yY0dCMWJRX3h0ZUNycFVicS1tcDRNQ2k3ZS10MUZFQmN2Zw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports - Dealroom",
-          "summary": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports Dealroom",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5"
-        },
-        {
-          "category": "Policy & Regulation",
-          "title": "LAUSD Blocks Google’s AI Overview Despite New AI Policy - LAmag",
-          "summary": "LAUSD Blocks Google’s AI Overview Despite New AI Policy LAmag",
-          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
-          "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHg2T09iaURrWGVzdFFYWkVvNHpLZFRocVNPNHBxQURWVmpiLWZzR3NZRnlwamdWNzJCWVRrWHV0bWR5eFdUZDd1LVdrMC1xZjNXQlREaUVrUGFwZ0xXQm1DYkZBelNTUjVsdEJGRXVMQlpoVm1kb1IxWV9tN2l0SjBxMGtVTloyQk54MEc3R01jNHBZS0M3WURYVmJpREtKSmc?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Anthropic Retains 80% of Researchers as Meta Talent Flow Lags - www.tokenpost.com",
-          "summary": "Anthropic Retains 80% of Researchers as Meta Talent Flow Lags www.tokenpost.com",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tN1Zxam5kV21oS3d6YUlkOVVHZTBnY3RoVEhkaWthSFVpcDR5MWlrWVR0RXhjVkJxamM5cGxBRzZHVFpVcHJCWjZ4dk10dV9LMkFTMlludFdaRjA?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Anthropic keeps its researchers even as Meta dangles $100M offers - Crypto Briefing",
-          "summary": "Anthropic keeps its researchers even as Meta dangles $100M offers Crypto Briefing",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SOFFZTXF4OGstb1pqSGQyQlV5Si01azI1cy0tZXRTTkFUQ1BXOFRWSGM3MHVNaHRsRUFUb1IzY052Ul9pR0JibC05YUZVZDdaQlNKN1AzbksxRWRWMjh1N3ZHdWRlVVZaQUI4UldnYjRqZ0EyWkRzeVlUbFY?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Releases Mass Spectrometry AI Tools - Wisevoter",
-          "summary": "Google DeepMind Releases Mass Spectrometry AI Tools Wisevoter",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3VKZWtsWkdjRTU4aTVWQTBnYl9iN2Nham1VZ01aN1RybDI1NFNjRzY2TUM1U3JIbkRkUkZvbllKdnFhcUppcFJqNEpXcXhObUtMTkZrUm5WeWVtNnhFeWNDRnc5dUZUbE9sRU9kZFlYU1hkbnVnVlhaMnBVUTJaUUtmUDIxanRo?oc=5"
-        }
-      ],
-      "discordShort": [
-        "OpenAI, Microsoft executives’ quotes on AI training threaten copyright defense, news outlets argue - DD News",
-        "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan - TradingView",
-        "Google DeepMind Researcher Voices AI Safety Concerns - Wisevoter",
-        "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports - Dealroom",
-        "LAUSD Blocks Google’s AI Overview Despite New AI Policy - LAmag",
-        "Anthropic Retains 80% of Researchers as Meta Talent Flow Lags - www.tokenpost.com",
-        "Anthropic keeps its researchers even as Meta dangles $100M offers - Crypto Briefing",
-        "Google DeepMind Releases Mass Spectrometry AI Tools - Wisevoter"
       ]
     }
   ]
