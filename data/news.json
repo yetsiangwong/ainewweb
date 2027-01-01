@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2026-12-31T12:35:58+08:00"
+    "lastUpdated": "2027-01-01T12:51:13+08:00"
   },
   "issues": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "Policy & Regulation: White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline - AI Weekly",
+        "Models & Products: The rise of AI agents in 2026: How Meta, OpenAI, Google and Anthropic are changing the future of artificial intelligence - Zee Business",
+        "Industry & Funding: Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - NewsBreak: Local News & Alerts",
+        "Policy & Regulation: Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
+        "AI Companies: OpenAI, Anthropic, and Meta Call on External Auditors - Brief IA"
+      ],
+      "stories": [
+        {
+          "category": "Policy & Regulation",
+          "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline - AI Weekly",
+          "summary": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline AI Weekly",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "The rise of AI agents in 2026: How Meta, OpenAI, Google and Anthropic are changing the future of artificial intelligence - Zee Business",
+          "summary": "The rise of AI agents in 2026: How Meta, OpenAI, Google and Anthropic are changing the future of artificial intelligence Zee Business",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVFlxMGUzd0tQc25UVTN6OWZKWldRV1Z3VlBiMHI1MHFJcUJWb2hpZmJUQU95U3M5dWFpU3U3Q3E3NExfVmxaek85c2pvWTlIR2h2eHYzY1JoMXdkUFNiXzVBNkQwWFZFVktjbllnUXVZSWJWdjNHZEdUSURVaHgwMTFqQk50UzVpU0pVQ1JhSG1JQVFKNE84YTcxMnl5VnQ1bm1yT1dLWkF6LTZER3hoSE1EbjU1VElqY21HUUd6M0trZk1maUxnM0dDOUF4bW5iU0ItNW1SNFgwblZZeGlKdGlFTWxnZWotb1RoZDV4YmdyWEpCTWc?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - NewsBreak: Local News & Alerts",
+          "summary": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers NewsBreak: Local News & Alerts",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcWM0QWFmUUVFVFZlNEMzYTk0MVhaaFJBNkIybVk4YUxkbkRJeU5UemhYZjNkWjdoNG9zRVpUNDRUTC1oRkFEQWI1TWNzRi1mV0ZLNVJKZEtJTXI0cDZLWG1tdlFGMko3ZF9pV01GcTJyZEpzWnJCbmtEX0IwaDZSdkdkcmEzMV9feEhxWHN0T21YQ3didlVMRFhEb3paZ1V5ZXByeUpZZUxidUtGRzRmcFVta3o3VHpZQkpwNDR5dHNMOWxJSWNPVV9EXzhLQXhBck11ZVVLZl9WTHhIbWR4N3FnTFd4MFU?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
+          "summary": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch Yahoo Tech",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjN1WjZJbkxpUmcwRWtKa3gyOG9FWURCUUJ4cTFveVQ3NkxpWHgzZnlFWXFtdWxKZ3JMa1pjMzlfbEtyWmx0N3lTWWJkaUo4SGhTSGVOSUUyVGw4NEx1ZkZtVFpuS3R6NUs1TllPZ09RenVnUm95dTg5akRoNGtyTzJNakpwbVd3VVpLdW8ycmk3M1I3U21PS3hR?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI, Anthropic, and Meta Call on External Auditors - Brief IA",
+          "summary": "OpenAI, Anthropic, and Meta Call on External Auditors Brief IA",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0QybnRubi1IZ0pnZWEzc1d3cktUdVY2VjNtd0kweXBlZmgwd3UxblJvNVBMOURNaVlUcnlYSDdNUjBMSEljbGI2bDd3NHNfXzYwZEVZVXFKNFJVRS1kR09OaHM2eDNEdmNyNTR0ZG5ZN3JZdkR5aDFBblpTcW9QYTJYa0pMVGZxSTJhQllBSzB4OXVKS1hoNlV3?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival - shattered.io",
+          "summary": "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival shattered.io",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQjZDNWhQbWQ0MkFVQVNWQUJrR2N0R0x1QzN3TXpVbWwteThJcUY5dnlhTzhmUkM4WHJjTVJmZWptTXFoMGdjcWM3OFYxcDJDa2hXS2lJaEhQdjBZZGZfcW9WSENrbjdZdlBvSFlyYko3V3NWUF9fSDYxa0U?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Chamath Palihapitiya Sees Potential ‘Massive Impact’ on Markets From AI Rules, Flags ‘Rival Networks’ Backed by Anthropic, OpenAI and Meta - NewsBreak: Local News & Alerts",
+          "summary": "Chamath Palihapitiya Sees Potential ‘Massive Impact’ on Markets From AI Rules, Flags ‘Rival Networks’ Backed by Anthropic, OpenAI and Meta NewsBreak: Local News & Alerts",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQM1hZd3cyUjI4aC1DOEZ6LTFicEVaaENZVkItZWNlUDIwSGE1WFdmeEk2NTQtSFh6dkhRLVoxTkdVMkkzMXUtSTR0WlA0RFFxbm03SWR3TWl1OTZqTDhmalo4aXFZTWd1c25GTTZiZGk3Ml9WQUE2bDRYSWpRNEgtcEl3c1NCMHMzMC1yMGlESkJvZm5hc2swZmVSdXZHQzJXTTVxUjYwenhpM1pDUUVLWk9HVjJxZkk5RGxrSEg5MUE0NVljZF9jeUJ1bUNibzEwZzBWWGgzem90OHNCSWZzT0lOcnBQUEhlUDFyYlFlLXJ2UjFMeFdwY2ZGUzZJc093ei1xbDRDVjNvVVlodWVwUWw5SjZ2MFE?oc=5"
+        },
+        {
+          "category": "Models & Products",
+          "title": "Google DeepMind Rolls Out Cryptanalysis Guardrails on Gemini Models to Protect Encryption Standards + Video - Howl.Link",
+          "summary": "Google DeepMind Rolls Out Cryptanalysis Guardrails on Gemini Models to Protect Encryption Standards + Video Howl.Link",
+          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
+          "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXbDE3RXBnVTBkNFVwX1dRS1lPNk9FaFNONW54Zkd2SC01aGlxVzNzUnUxTFpIVkxPdHNV?oc=5"
+        }
+      ],
+      "discordShort": [
+        "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline - AI Weekly",
+        "The rise of AI agents in 2026: How Meta, OpenAI, Google and Anthropic are changing the future of artificial intelligence - Zee Business",
+        "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - NewsBreak: Local News & Alerts",
+        "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
+        "OpenAI, Anthropic, and Meta Call on External Auditors - Brief IA",
+        "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival - shattered.io",
+        "Chamath Palihapitiya Sees Potential ‘Massive Impact’ on Markets From AI Rules, Flags ‘Rival Networks’ Backed by Anthropic, OpenAI and Meta - NewsBreak: Local News & Alerts",
+        "Google DeepMind Rolls Out Cryptanalysis Guardrails on Gemini Models to Protect Encryption Standards + Video - Howl.Link"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Risk, Safety & Copyright: OpenAI, Google, Meta and Anthropic CEOs to testify before US Congress amid AI safety concerns: Check details - Digit",
@@ -2404,86 +2484,6 @@
         "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star - BigGo Finance",
         "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
         "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
-        "AI Companies: Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
-        "Models & Products: Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
-        "Industry & Funding: Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
-        "AI Companies: Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
-          "summary": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs The Decoder",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
-          "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
-          "summary": "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms www.tokenpost.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BRHZlcEN4YWVkcS1IRmRKNHA4NDhDVWFPLXJsY0ZDMUpnMzRqS2RmbUN2WDhTWWpLdzFFS25uVzk5dW4wUXF6Tlc5SmZWdHNnVlpRSzdPT1F0RTg?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
-          "summary": "Google News: global AI reported this AI-related development within the latest monitoring window.",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times",
-          "summary": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News Hindustan Times",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tVMk4xTTdqanZ2SHVLVUZWTGxZZmFSZDJxWGx4bk5zMjRQVnBrOHEweWZYd3VudzFmQlluM1J5dnp4Xzh1QV85ZU1oemFvWEtWM1N0bmZBek5aTmhveXJmbGpiZGl6ZDNiQi1ZVG1iSFY5MUZQLXJqS3J5Wm90ODNNdVJWRE4xQWZMYUNCbk8wT05yTXJ2OTBsV0hWbk5JTVZVNFZBaFh0T2pyNHphQk15Ni1WT29RNXUtRmZBQWtETUR0SGQta21vVTNGUmNITUFOOURtb2ZYbHpPNGhZVkNuaXRkWXRlcHdGUtIB8gFBVV95cUxQT2RwakxwVFEzUWpwdVdrWlVoYXNvMC1jLTNyRUJHSXFPMDZjLUllT3ZVaDRta0FGdTlFQVNCdnNrX0JfX1p3aWsydEM4cVBfTzlyWnZGQjAzVmh1WHNGVi1TdUtpQ05walBiNWl2NW9VcmhlWUJkNlVhRUZ6cE9uU3JuOUhPYlRva3BwWXp3YkV3RG9sUlYzZWl3dnRyOFVhbGpyaklSWmJVd2dPWnZGN1doTWRyMmw5NkZ5Q2J4c2wzSVlVdW45dE9seHN1M2xtX2xmU04wekRxeC1zUWNnNXprUVpiTWJuUVlhNVJBOGh6QQ?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training - PPC Land",
-          "summary": "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training PPC Land",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2F4M29XNF9iTFctUHIyUzdfb2tkdDhqU21hdjdYUlhhbF9hMlluY0YzdkJzQVJVYlM3ZVFKZ3JiSDlodDZSeXVYMTdNd1BfV2xKVmNGYTFRTjRTVWdtYXFWVXN4UVlKaXpaeFhiMk9xb3djVERUWnlUS3lNU0dtbzZBT2FkZ0xrcUkzZmJyY3dtWUtra3c?oc=5"
-        },
-        {
-          "category": "Research & Open Source",
-          "title": "Japan's JERA Targets Meta and Anthropic With AI Data Centers - Coinpaper",
-          "summary": "Japan's JERA Targets Meta and Anthropic With AI Data Centers Coinpaper",
-          "whyItMatters": "Research and open-source work often signals where the next product wave or safety debate will move.",
-          "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmc2LV9HeWFEN0h6bW1USk9kdVBrZ3VYWTBVbm00a1I0dy1xMFM2N1VSdHNWeWtBbXdrM1VyUmtZbmdwSGZxcVZvNFVYUmhEVS0tYkpPcnRGOHUzLVpwTW5MenVfR2ZNcDVDS3hqdmpqS3d0eGRMTkZxdTlYM05zZjZCOFZZMS1ueldNMEhFckt6YzIwZ3Voa2tCc0FTLXk3UnlRTQ?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google DeepMind Aims to Measure AI Reliability - Brief IA",
-          "summary": "Google DeepMind Aims to Measure AI Reliability Brief IA",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1k2QlZYUDVPZ1Q1UlB6NVBsSGc2LVdZcUlkRDNqWE1OcFFxOW9CUE9SWXNBVEMxUkZSc2ZjaFZZOVpkTDduN2JFVzlEWGhkOS14QVFlUWhvNEpkR2pRRmsyYnBUcjNkMjI2WVBrRGdaSmQtYXUxVGhqZmJEWG94ZW45bEotZ2s?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
-        "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others - Yahoo Tech",
-        "Google DeepMind Uses AI Agents to Redesign Quantum Algorithms - www.tokenpost.com",
-        "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
-        "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News - Hindustan Times",
-        "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training - PPC Land",
-        "Japan's JERA Targets Meta and Anthropic With AI Data Centers - Coinpaper",
-        "Google DeepMind Aims to Measure AI Reliability - Brief IA"
       ]
     }
   ]
