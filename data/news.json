@@ -3,12 +3,92 @@
     "title": "AI Signal Daily",
     "subtitle": "A presentation-ready global AI news briefing, updated daily at 08:00 Malaysia time.",
     "timezone": "Asia/Kuala_Lumpur",
-    "lastUpdated": "2027-01-01T12:51:13+08:00"
+    "lastUpdated": "2027-01-02T12:20:11+08:00"
   },
   "issues": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "label": "Today",
+      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
+      "highlights": [
+        "AI Companies: New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha - The Times of India",
+        "Policy & Regulation: OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. - International Business Times",
+        "Industry & Funding: New York's RAISE Act Takes Effect January 1, Putting OpenAI, Anthropic, Google, and Meta Under New AI Rules - Gadget Review",
+        "Industry & Funding: New York State’s RAISE Act goes into effect today: What it means for OpenAI, Anthropic, Google, Meta and - The Times of India",
+        "AI Companies: OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today: Here's - Times Now"
+      ],
+      "stories": [
+        {
+          "category": "AI Companies",
+          "title": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha - The Times of India",
+          "summary": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha The Times of India",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOU1lILXNZX1c3R3ctRE80U0M0d0hXTHdBY3JzbVFmNGc0Umk4ZGpOWVV2VllyYjNCa3JKR0dVdzBnbk50SFF3RXRidXJWUW9uRGtmVUpnMkZPSVlibzBJU3JxM0dmZTFTT3dKckhGdWQzcl96T2ppZ3J3S1c5bjd2MklLMUhMNHdzQTJRSXRrZXplNV9VTW1fcDlZUGNCNmxwRmItcW5ZZG0tcEdwVFVsaW5OX1RudDhsd3NnRTVzZXd4R3VzejBueHRVSGVCalM0SjRXT2pCMWgydlFadWItaWxJMTlqYVJaR2UzR1lveVByYjdWZ2wySVdOV2xTbC04eW1IQldYcGhaNFgtbFVJdkpnYS1QMnFHa0JVZjR4c0JOY2RtLXM5YUpwa2xaNW1TWGItdE1IVlZwM0cxMUJ6c1FsblZ0aTI4MkZCV0hsUk0tQ3ZNeDlr0gHcAkFVX3lxTE9oS2F5NGgzTkNNUXpuaE02bFp1OFE4RzRBQVplNXl3Mmd6U1A5aGVpQkFxdVZBdk43cXBab1JMX2ROMEpBS1JHbFptUldLa0dZMEZ2OExiQ3RhMmVzNE9QM0IzdTluMHZpVHZ2b3lUWGU2Rmllc1EzalFUanJaMDlubG81VlVMc1dMVS14U0lNYl9BUUVOdFpOR3E1aVFBaW9CSFBDSG9lZVU3VU1JSURCQkxHZTdjX00wd3pXZk1OQ2ZVUVN5QURDdEtOMXFmT2VYaHNqWWhTbWRvSTYwVkh0bWR1NHRoeFd4SVUtcndKeWlKUjRxRkQ5TW15ZEtHYW9xS0J1c1FUaHBIc0ZEajJRTWVFb05HMEhOWXpzNlNlekk4TDh5TnZIZFRlb05jYjRqdjUtRnFkLUVoSnh6aFpPdVVNbHkxSlc0aVlFbEY5MFZ2S2FTZmlYWFlqYQ?oc=5"
+        },
+        {
+          "category": "Policy & Regulation",
+          "title": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. - International Business Times",
+          "summary": "OpenAI, Google And Meta Are Now On A 72-Hour Clock.",
+          "whyItMatters": "Policy choices can quickly change compliance duties, product release plans and cross-border AI deployment.",
+          "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BR0ZxVnVzQlhpY3k0TW9IcEVPZnc5aUJMUzFmeTN1cUFtMEZxaXM0WktoLTdTYnowNDdYbFFna09CQ0k2SzZsdERad1VKSEdaMzMySlVCZTd1bzRleFNabG9vOWNwT0hMaTY2WXNXZDFhNTU1cmtrSVFB?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "New York's RAISE Act Takes Effect January 1, Putting OpenAI, Anthropic, Google, and Meta Under New AI Rules - Gadget Review",
+          "summary": "New York's RAISE Act Takes Effect January 1, Putting OpenAI, Anthropic, Google, and Meta Under New AI Rules Gadget Review",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUlSR2hyOGVxNDRYWFR0c1NEbm50M1prT1M1Zm9nM29qWmVLVWV1WU1hVzVwSHdLc3gtQ3JVNWV0cGlyYzFxUzRaMURid2NaOHNRQy1EZFlDOWJpekd3aDhEbldtN3FtSkF4M1ltMnlHSlhrNjNsOWpiMS14b0VRVzB3c0MtSmlMZEVzX2V1cVZTc1lDQUlfTE5aeTk2cjBld1pVMTFUNGktRFVTTjBraFpmNE5ZTUV5WTdhcFFSTGl3VkpINmliQ1hHaw?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "New York State’s RAISE Act goes into effect today: What it means for OpenAI, Anthropic, Google, Meta and - The Times of India",
+          "summary": "New York State’s RAISE Act goes into effect today: What it means for OpenAI, Anthropic, Google, Meta and The Times of India",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNekFEcHdGLTh6eVZyR0FXMWNCWWxpSXhQWE8zNWtzSnNrYndfZVNORWVoWEk0SHVNM2ZKbV9xdFoyTmhOV3Fnck9MV25BWTdoQmpSMndEaVVEVHZjcnZ1eTNqaWQ4VmEzZmhJTEdyZTZnQi0xTUxZTk5WVU53eVhaTEhILTNObUNfZzdfdlphUHVwUGZTcDlyNzNoVWhJbXhJT3dXRUFxZUl2bG1fZEJfYUZ2Z1hPVGpLOG5DODMwemdvaWJBS1llSkF0T0UwM2FRVjljY1NQckxvYkowb2lwWkZhLUp0dGZSV3N6clV3UVhVYXVuUkFRZTdZdzhKbHMwb0JkRDY5RUFrME5QMkQ0TloxRGxOZGJNVDU4WjNoQktLTW9rN2pnYtIBrgJBVV95cUxOa1RJNjUtWjg0SU8wZVcyTXlZeTVDbWR3OGpQdHd5c2ZneE56eFBCNWdOYkYzMU1HSWhDS0JuVTRjTk5zOVJtdDdkNzlVejBDRkpHSlA0MWJRQ2lJUFVWQ2hqR2h2S3BVV0RSTGI1dVZ3RDJvanQ2c2VlSFlsRHdmQ016RVNQUGN4QV9GUUQ5VTY0Rl9qTXB3ZXdYc3VocW5xMFQ0cFdmMUtydmxPUTdiOUYwb1hjaTg1ZS1VamxubjVLRklDVXVpMVEzaEVfLXhfWm5CbThCaUVPYm94UTlsWFVBN3ZON0pnNnR0LXJyeGxzT08zMnZCSzlTZklXMjFjOElZT2Fjd3BnU3JlLTA2Q0xCanp2ZzYtMWdTZDl1Zm1BZ051M3ZKbXVtMnBoQQ?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today: Here's - Times Now",
+          "summary": "OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today: Here's Times Now",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdVZ2UUVNOWY5YmZYOWc0NG1vTGhTZ2hQZG96VXpYOTFEQm5SdER6OGRNWndmUnNVVjdCUDNTQXN0VEtNQWtqMGswMWVxdDVKVDlBaEtxR2pSME1KSGRoaFV5SjRqWG5LYk81WUNzb0ctYVZSZzMxcFhMX0h4UGw0XzNsSHktWmowbTZsbzBObDJnSXRBSDU3WjgwTnJaLXFhSGVxOXluVl9ydVp0NkN1bVRjUEdjMndfNVowa0l2MkJJeDhxQXBPWEJCNThzOXZjbWIwSlljNnNrVVFBMjdlcTg0em9NRWdzT25rRi01ck1DdGdlbk0zSjk0TlJMNEpERC05LTJ30gGLAkFVX3lxTE5uYTJIM3cxUWFjcy1zYzJWQ1dKWEpXV3FLM3JFazFXWFpuTWsyS296OU9jNXQ2UU9NeGF6TTEwamd4b0V0Q0VVN1RnaUMwbVpZNkxMaUFmOU5qaWk1ZjhBVjRPWWpWRGktVVc3MVR6cTJOdWRieEtTWHVOcWd4WjRIQm9qOXZFNzBCbWE3WXlNdXM4ZFhIOGxLNGhQRnF5akRuS05VbExjN1ZIT1BaN2pQdVpDb05iM2lMcXQzV1liYWRlTVlIdTlDTml5UnNzVGRpS3ZqcFcxOTVORHg2dDdidnhITEMxNnVFQnFXbjJSWUVFUkY0eV9KZ3padTNNM2JpdmlDSFdSbmxqQQ?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "OpenAI, Anthropic, Google, Meta and Others Face New York RAISE Act Starting Jan. 1 - TradingView",
+          "summary": "OpenAI, Anthropic, Google, Meta and Others Face New York RAISE Act Starting Jan.",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQU05UFZEQVAxb2ZvTnVjaHhjQk9lTzdvV3V4VFZRZVU4R1c0QURfaGl0NFltRzJDNHVtZkZ4azBiU0FjNUxxTHdqZ21wMkZDU2FEdzNLVE5OSDd3VkQxbkVTY2U0WmpmN2MtS3lEczNLTHZQU2dsSk5iTEJ4TFNQMUpNNVYwdlR4S2JMZi1wSU1BcnVMLXpXREo2czNLNjhJYVFXeGc2RkNpVnZmZ0lfV1lUM1IyMGE4cnVWdkhBYk81TEF5cExySS1GS1VTU3pPTnFHOTZLclg?oc=5"
+        },
+        {
+          "category": "Industry & Funding",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+          "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan.",
+          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
+          "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
+        },
+        {
+          "category": "AI Companies",
+          "title": "Bernie Sanders Urges OpenAI, Anthropic and Meta to Pause Advanced AI Development - TechRepublic",
+          "summary": "Bernie Sanders Urges OpenAI, Anthropic and Meta to Pause Advanced AI Development TechRepublic",
+          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
+          "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDl2ZjFaY2pSN3lBVjI0U0lDelY3SVZhSlVHcl94MGpBejl4MXhqYlRuNzdtVUN1QkxZQzh1SlZGQnpXZk56OVVVeU1RbVRVRC16OVhxa0l5TzV6VW01RFY4SW8wRkw3MEVQbS1QaDhWR2VWX2s3aHBDbUs1MHhZZ1J0NnlvS2Ut?oc=5"
+        }
+      ],
+      "discordShort": [
+        "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha - The Times of India",
+        "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. - International Business Times",
+        "New York's RAISE Act Takes Effect January 1, Putting OpenAI, Anthropic, Google, and Meta Under New AI Rules - Gadget Review",
+        "New York State’s RAISE Act goes into effect today: What it means for OpenAI, Anthropic, Google, Meta and - The Times of India",
+        "OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today: Here's - Times Now",
+        "OpenAI, Anthropic, Google, Meta and Others Face New York RAISE Act Starting Jan. 1 - TradingView",
+        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+        "Bernie Sanders Urges OpenAI, Anthropic and Meta to Pause Advanced AI Development - TechRepublic"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Archive",
       "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
       "highlights": [
         "Policy & Regulation: White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline - AI Weekly",
@@ -2404,86 +2484,6 @@
         "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks - BigGo Finance",
         "Anthropic delays the training of its latest AI model over safety concerns - PBS",
         "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling - TradingView"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "label": "Archive",
-      "status": "Auto-updated from RSS and news feeds. Recheck primary sources before using any item as a formal citation.",
-      "highlights": [
-        "Models & Products: Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
-        "Models & Products: Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
-        "Models & Products: Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
-        "AI Companies: Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
-        "Industry & Funding: Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance"
-      ],
-      "stories": [
-        {
-          "category": "Models & Products",
-          "title": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
-          "summary": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals Livemint",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWNaOHR3TENCMHprVTBDZWhab3h2WEhpMzBHSEl0QzZaSkhKeHlPeGRUY0hCUE1WYkRZcDhIb0RjVUl4a2JfSjd3SEtYVDhyb1lQejRUcm9TR1hkSDFIbkpxSXk4dU5ZX3RrVmh4MnlWVXNORmFoRzk3T1ZRbTRWWTFuUGc0cU9IZkxJM2Y5YTlaOVd6Slp1cERSRHQ4U0VZd09vbC1BM2Q2U1BlRDZOYkpsbnZMcUt3N2Vkck5LR0M0T1hHakRhUUZqcWg4bTBFVjVxTENzWjUzcVnSAeABQVVfeXFMTU81d0x1ZnZWRW1EaEs2WTBOTTg0NjV5ZFc3YkkxeC1LSHU0TVJfOVptSVhLbEpRRnRkUkFGYUlZR1ZKNUVYWnVjdFhDZno5MjMxV0VfYlhkUnMxR1dKUWFLUkdnczB4VU9HYlY5UFFZcW1DZEF5RE83aV9maEZhZzVIQkxfMUd6bTlXcnNDSUFpamR3SE5MZjVwNkJZN0J1VS01c0xvX0hEQW90TVZxSjhVOVprNDZPeUd6cWpXLWZIcDNCSTNXYldUWmhwMEpLd0ZBNUNnNFdpNVZWUkRYcTc?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
-          "summary": "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions Inkorr",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Q9IByAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Qw?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
-          "summary": "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement www.tokenpost.com",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TklGblc4LV9aTEE1RDRxbXVhZE8tWExYQ2VsTHZEUm4zRTdvdElSN3phLTZwbFhaaXRISjVyU3RaQ0lvZ1F6MTJveS1qaFdJcmdDSzdhbXU2aVE?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
-          "summary": "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes Traders Union",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlV5NlFEY2luY3JHTEJ0cEV1dWpFRnRFRlVIeTZBLUxwSVFXdTdEaXpubDNTT2g1VEo1NEg2T3ZUOXJlcTZ1ZFJlU1Z0OTRFTUN5X21PMXA1VTNTWVc1Yjd2ckM0MVhtNVdMRUhwMGtGbEZDZ2hWb2F4bk1TZkU0X3FLWEdlSXFYQThWdEtURHQzZDg?oc=5"
-        },
-        {
-          "category": "Industry & Funding",
-          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance",
-          "summary": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins Yahoo Finance",
-          "whyItMatters": "Funding and infrastructure moves reveal where companies expect real AI demand and return on investment.",
-          "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlA3TFNkdjVlSEdwT0xzS29pLUNsR3p2WW5xRlFmbVpGTC0zdTgzN0JOUVhEZlhEQ19tSG44b1FGMENma1lNMm0yaDBBV1U0VUsyZlZ2bE9sMFExQ2VBQ0RCZDREZ1BRazRjVGRxc2JzaHRvS1pCNW9jbldNeGNpb2pIb2V6cFZCNVdBbHBKemFQU2dsaElXUA?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star - BigGo Finance",
-          "summary": "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star BigGo Finance",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oWko4MGJWNTFQaUx1SUtURHBxODFTX0lnTHhZUDZ3ZEJqaUVsTS1vQzVPczFaQXQ1bDh1dTNSd1o2eFFQeXBzZE1qbHRJT0dvSG1sRVNKREh1VUc1VWFZRXJucDlxRy1KdENacU1QbHBKOFVfR2c?oc=5"
-        },
-        {
-          "category": "Models & Products",
-          "title": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
-          "summary": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much Startup Fortune",
-          "whyItMatters": "Model and product releases shape the competitive baseline for developers, enterprises and everyday AI users.",
-          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5"
-        },
-        {
-          "category": "AI Companies",
-          "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance",
-          "summary": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself BigGo Finance",
-          "whyItMatters": "Company strategy affects the products, pricing and platform choices available to the market.",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5"
-        }
-      ],
-      "discordShort": [
-        "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals - Livemint",
-        "Koray Kavukcuoglu Appointed Head of Google DeepMind as Google Launches Four New Gemini Language Model Versions - Inkorr",
-        "Google DeepMind Leader Links Recent Model Gains to Recursive Self-Improvement - www.tokenpost.com",
-        "Google's AI self-improvement drives recent breakthroughs, DeepMind chief notes - Traders Union",
-        "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins - Yahoo Finance",
-        "Google DeepMind's New Chief Speaks Out: Securing the AI Frontier Is the \"Priority Zero,\" AGI Remains the North Star - BigGo Finance",
-        "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
-        "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself - BigGo Finance"
       ]
     }
   ]
